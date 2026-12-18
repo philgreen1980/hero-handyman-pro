@@ -698,23 +698,6 @@ export default function PricingHub() {
                 everything upfront, and stand behind our work.
               </p>
             </div>
-
-            {/* Video suggestion */}
-            <div className="mt-6 bg-amber-900/40 border border-amber-600/30 rounded-xl p-5 flex gap-3">
-              <Lightbulb className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-              <div>
-                <p className="text-sm font-semibold text-amber-300 mb-1">
-                  🎥 Suggested Video: "What to Ask Before Hiring a Handyman"
-                </p>
-                <p className="text-sm text-amber-200/70">
-                  A short 2–3 minute video of Phil walking through the 5
-                  questions every homeowner should ask before hiring any
-                  contractor would perform extremely well here. Topics: Are you
-                  insured? Do you provide written estimates? Do you warranty your
-                  work? Can I see references? Will you pull permits if needed?
-                </p>
-              </div>
-            </div>
           </div>
         </section>
 
@@ -882,20 +865,6 @@ export default function PricingHub() {
                   )}
                 </div>
               ))}
-            </div>
-
-            {/* Video placeholder — owner to upload */}
-            <div className="mt-6 bg-gray-50 border border-gray-200 rounded-xl p-5 flex gap-3">
-              <Lightbulb className="h-5 w-5 text-gray-400 shrink-0 mt-0.5" />
-              <div>
-                <p className="text-sm font-semibold text-gray-600 mb-1">
-                  🎥 Video Coming Soon: "Before &amp; After Project Walkthrough"
-                </p>
-                <p className="text-sm text-gray-500">
-                  Phil will walk through a completed project — showing the before
-                  condition, the work done, and the finished result. Check back soon.
-                </p>
-              </div>
             </div>
           </div>
         </section>
