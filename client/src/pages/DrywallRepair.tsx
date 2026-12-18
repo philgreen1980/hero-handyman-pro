@@ -270,7 +270,7 @@ export default function DrywallRepair() {
             {[
               { step: "1", title: "Contact & Photos", desc: "Call, text, or fill out our contact form. Send a few photos of the damage — we can usually give you a ballpark estimate before we even visit. Most drywall repairs are quoted same-day." },
               { step: "2", title: "Scheduling", desc: "We offer same-day and next-day appointments across Metro East Illinois and West St. Louis County. We give you a specific arrival window — not a 4-hour guessing game." },
-              { step: "3", title: "Assessment On-Site", desc: "Phil will inspect the damage, confirm the repair scope, and give you a firm written quote before any work begins. No surprises." },
+              { step: "3", title: "Assessment On-Site", desc: "We inspect the damage, confirm the repair scope, and give you a firm written quote before any work begins. No surprises." },
               { step: "4", title: "Repair & Texture Match", desc: "We complete the patch, apply joint compound in multiple coats as needed, sand smooth, and apply texture to match your existing wall. Most repairs are completed in a single visit." },
               { step: "5", title: "Priming & Paint-Ready", desc: "We prime the repaired area so it's ready for paint. If you'd like us to paint to match, just ask — we can often do that in the same visit." },
               { step: "6", title: "Cleanup & Walkthrough", desc: "We protect your floors and furniture throughout the job, and clean up completely when we're done. We'll walk you through the repair before we leave to make sure you're satisfied." },
@@ -336,12 +336,12 @@ export default function DrywallRepair() {
         <div className="max-w-[1120px] mx-auto">
           <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Homeowners Choose Hero Handyman Pro for Drywall Repair</h2>
           <p className="text-gray-600 mb-8 max-w-2xl">
-            We're a local handyman service based in the Metro East — not a national franchise. When you call us, you're talking to Phil, the owner, who has been doing drywall and home repairs in the greater St. Louis area for over 35 years.
+            We're a local handyman service based in the Metro East — not a national franchise. Phil, the owner, has been doing drywall and home repairs in the greater St. Louis area for over 35 years.
           </p>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { title: "Local & Accountable", desc: "We live and work in the Metro East. Our reputation in Edwardsville, O'Fallon, and Chesterfield is everything to us." },
-              { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises, no middlemen." },
+              { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
               { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices after the job is done." },
               { title: "Texture Matching Expertise", desc: "We match knockdown, orange peel, skip-trowel, and smooth finishes so repairs blend seamlessly with your existing walls." },
               { title: "Clean Jobsite", desc: "We protect your floors and furniture and clean up completely when we're done. No drywall dust left behind." },
@@ -394,7 +394,7 @@ export default function DrywallRepair() {
                 <Link href="/blog/common-home-repairs-after-winter-illinois/"><span className="text-teal-700 hover:underline cursor-pointer">Most Common Home Repairs After Winter</span></Link>
                 <Link href="/blog/home-maintenance-tips-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">Home Maintenance Tips for Metro East IL</span></Link>
                 <Link href="/blog/2026-handyman-costs-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">2026 Handyman Costs in Metro East IL</span></Link>
-                <Link href="/projects/"><span className="text-teal-700 hover:underline cursor-pointer">View Completed Projects</span></Link>
+                <Link href="/reviews/"><span className="text-teal-700 hover:underline cursor-pointer">Read Customer Reviews</span></Link>
               </div>
             </div>
           </div>

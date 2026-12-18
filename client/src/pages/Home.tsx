@@ -644,7 +644,7 @@ export default function Home() {
                 {[
                   { icon: "💰", title: "15% Off Labor", desc: "Members receive 15% off labor on every visit." },
                   { icon: "⚡", title: "Priority Scheduling", desc: "Members move to the front of the line. Same-day and next-day slots are reserved for members first." },
-                  { icon: "🏠", title: "Free Annual Home Walk-Through", desc: "Once a year, Phil walks your home to spot small issues before they become expensive repairs." },
+                  { icon: "🏠", title: "No Deposit to Book a Visit", desc: "Members skip the $69 refundable deposit for on-site visits." },
                 ].map((benefit, i) => (
                   <div key={i} className="flex gap-4 items-start">
                     <div className="text-2xl shrink-0 mt-0.5">{benefit.icon}</div>
@@ -672,7 +672,7 @@ export default function Home() {
                   { label: "Savings on $400 of labor", value: "$60" },
                   { label: "Covers its cost after", value: "About $650 of labor" },
                   { label: "Priority scheduling", value: "Included" },
-                  { label: "Annual home walk-through", value: "Included" },
+                  { label: "Deposit to book a visit", value: "None" },
                 ].map((row, i) => (
                   <div key={i} className="flex justify-between items-center py-2 border-b border-amber-100 last:border-0">
                     <span className="text-gray-600 text-sm">{row.label}</span>
@@ -1124,17 +1124,6 @@ export default function Home() {
                 </p>
                 <span className="text-teal-700 text-sm font-semibold mt-4 inline-block">Read more &rarr;</span>
               </div>
-            </Link>
-          </div>
-
-          {/* Projects Gallery Link */}
-          <div className="mt-8 bg-white border border-gray-200 rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center gap-3">
-            <div>
-              <span className="text-sm font-semibold text-gray-900">See Our Work</span>
-              <p className="text-sm text-gray-600 mt-0.5">Browse completed projects from homes across Metro East IL and St. Louis — deck repairs, drywall, doors, and more.</p>
-            </div>
-            <Link href="/projects/" className="text-sm font-semibold text-teal-800 hover:underline whitespace-nowrap sm:ml-auto flex-shrink-0">
-              View project gallery →
             </Link>
           </div>
 

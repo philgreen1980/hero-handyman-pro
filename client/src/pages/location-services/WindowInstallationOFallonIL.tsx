@@ -86,10 +86,10 @@ export default function WindowInstallationOFallonIL() {
                   O'Fallon's climate puts real stress on windows. Hot, humid summers push heat through single-pane and older double-pane glass, while cold Illinois winters create drafts around frames that have shifted or lost their seal. If your energy bills have been climbing or you can feel air movement near your windows on a cold day, replacement windows are one of the highest-return home improvements you can make.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Hero Handyman Pro installs replacement windows throughout O'Fallon (62269) and the surrounding Scott AFB corridor. Phil handles the full installation — measuring the existing rough opening, removing the old window, preparing the frame, installing the new unit with proper shimming and flashing, insulating the cavity, and finishing the interior and exterior trim. You're left with a clean, tight installation, not just a window dropped into a hole.
+                  Hero Handyman Pro installs replacement windows throughout O'Fallon (62269) and the surrounding Scott AFB corridor. Our team handles the full installation — measuring the existing rough opening, removing the old window, preparing the frame, installing the new unit with proper shimming and flashing, insulating the cavity, and finishing the interior and exterior trim. You're left with a clean, tight installation, not just a window dropped into a hole.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  The estimate visit is free. Phil will measure each window, assess the condition of the existing frames and sills, and give you a written quote that covers materials, labor, and cleanup. No pressure, no upselling to products you don't need.
+                  The estimate visit is free. We'll measure each window, assess the condition of the existing frames and sills, and give you a written quote that covers materials, labor, and cleanup. No pressure, no upselling to products you don't need.
                 </p>
               </div>
 
@@ -123,17 +123,17 @@ export default function WindowInstallationOFallonIL() {
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Window Types We Install</h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Hero Handyman Pro installs all standard residential window types. The most common replacement in O'Fallon homes is the double-hung window — both sashes tilt in for easy cleaning, and they're available in dozens of sizes to fit existing rough openings without structural modification. For homes with casement windows, picture windows, or sliding windows, Phil can source and install the appropriate replacement unit to match the existing style.
+                  Hero Handyman Pro installs all standard residential window types. The most common replacement in O'Fallon homes is the double-hung window — both sashes tilt in for easy cleaning, and they're available in dozens of sizes to fit existing rough openings without structural modification. For homes with casement windows, picture windows, or sliding windows, we can source and install the appropriate replacement unit to match the existing style.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  For homeowners interested in bay or bow windows, garden windows, or specialty shapes, Phil can handle those installations as well. These projects typically require more lead time for ordering and may involve minor framing work, which will be reflected in the written estimate.
+                  For homeowners interested in bay or bow windows, garden windows, or specialty shapes, we can handle those installations as well. These projects typically require more lead time for ordering and may involve minor framing work, which will be reflected in the written estimate.
                 </p>
               </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Serving O'Fallon and Nearby Communities</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Hero Handyman Pro serves all of O'Fallon, IL (62269) including neighborhoods near Scott Air Force Base, Shiloh, Mascoutah, Belleville, and Fairview Heights. Phil can typically schedule an estimate within 24–48 hours of your call, and most window installations are completed in a single day.
+                  Hero Handyman Pro serves all of O'Fallon, IL (62269) including neighborhoods near Scott Air Force Base, Shiloh, Mascoutah, Belleville, and Fairview Heights. We can typically schedule an estimate within 24–48 hours of your call, and most window installations are completed in a single day.
                 </p>
               </div>
 
@@ -201,7 +201,7 @@ export default function WindowInstallationOFallonIL() {
             Ready to Replace Your Windows in O'Fallon?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8">
-            Get a free, written estimate. Phil responds within 24 hours and most installations are completed in a single day.
+            Get a free, written estimate. We respond within 24 hours and most installations are completed in a single day.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact/">

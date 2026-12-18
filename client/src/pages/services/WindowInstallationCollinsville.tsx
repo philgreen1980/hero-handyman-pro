@@ -112,10 +112,10 @@ export default function WindowInstallationCollinsville() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-center">What's Included in Every Window Installation</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Hero Handyman Pro handles every phase of the window replacement process. Phil starts by measuring each existing rough opening to confirm the correct replacement size, then removes the old window and disposes of it. He prepares the frame — addressing any rot, moisture damage, or out-of-square conditions before the new unit goes in. The new window is shimmed level and plumb, flashed properly to prevent water intrusion, and the cavity is insulated before the interior and exterior trim is finished. You're left with a clean, tight installation, not just a window dropped into a hole.
+              Hero Handyman Pro handles every phase of the window replacement process. Our technician starts by measuring each existing rough opening to confirm the correct replacement size, then removes the old window and disposes of it. Next comes the frame — addressing any rot, moisture damage, or out-of-square conditions before the new unit goes in. The new window is shimmed level and plumb, flashed properly to prevent water intrusion, and the cavity is insulated before the interior and exterior trim is finished. You're left with a clean, tight installation, not just a window dropped into a hole.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              For Collinsville homeowners replacing multiple windows, Phil can typically complete a whole-house installation in one to two days depending on the number of units and any frame repairs needed. The estimate will specify the timeline so you know what to expect before work begins.
+              For Collinsville homeowners replacing multiple windows, we can typically complete a whole-house installation in one to two days depending on the number of units and any frame repairs needed. The estimate will specify the timeline so you know what to expect before work begins.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-muted/20 rounded-lg p-6">

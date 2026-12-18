@@ -129,7 +129,7 @@ export default function CarpentryServicesOFallon() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why O'Fallon Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                Good carpentry is about precision and patience — two things Phil has refined over 35+ years of working in O'Fallon and the Metro East. Every cut is measured twice, every joint is tight, and every finished surface is ready for paint.
+                Good carpentry is about precision and patience — standards Phil built over 35+ years of working in O'Fallon and the Metro East. Every cut is measured twice, every joint is tight, and every finished surface is ready for paint.
               </p>
               <div className="space-y-4">
                 {[

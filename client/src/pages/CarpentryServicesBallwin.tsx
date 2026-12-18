@@ -104,14 +104,14 @@ export default function CarpentryServicesBallwin() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Ballwin Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                Phil has been doing carpentry work in Ballwin and West County for over 35 years. He understands the construction details of each era of Ballwin's housing stock — the trim profiles, the framing methods, and the common failure points — and he does the work himself without subcontractors.
+                Phil has been doing carpentry work in Ballwin and West County for over 35 years. He understands the construction details of each era of Ballwin's housing stock — the trim profiles, the framing methods, and the common failure points.
               </p>
               <div className="space-y-4">
                 {[
                   { title: "Profile matching", desc: "We source or mill trim to match existing profiles — not just the closest thing at the hardware store." },
                   { title: "Full rot assessment", desc: "We identify the full extent of rot before starting, so the repair scope is accurate." },
                   { title: "Proper priming & finishing", desc: "Exterior carpentry is primed on all sides before installation to prevent future rot." },
-                  { title: "No subcontractors", desc: "Phil does the work himself — consistent quality and accountability every time." },
+                  { title: "No subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices." },
                 ].map((item, i) => (
                   <div key={i} className="flex gap-3">

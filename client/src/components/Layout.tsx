@@ -266,7 +266,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Star className="h-6 w-6 fill-amber-400 text-amber-400 shrink-0" />
             <div>
               <p className="font-bold text-base">Save 15% on Labor — Hero Membership Club</p>
-              <p className="text-white/80 text-sm">Priority scheduling · 15% off labor · Free annual home assessment</p>
+              <p className="text-white/80 text-sm">Priority scheduling · 15% off labor · No deposit to book a visit</p>
             </div>
           </div>
           <div className="flex gap-3 shrink-0">

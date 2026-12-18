@@ -296,6 +296,9 @@ async function startServer() {
     // Rapid Repair Pro old brand references → redirect to About page
     "/blog/rapid-repair-pro/": "/about/",
     "/blog/rapid-repair-pro": "/about/",
+    // Dec 2026: project gallery retired
+    "/projects": "/reviews/",
+    "/projects/": "/reviews/",
     // GBP page trailing-slash redirects
     "/gbp/ofallon": "/gbp/ofallon-il/",
     "/gbp/ofallon-il": "/gbp/ofallon-il/",

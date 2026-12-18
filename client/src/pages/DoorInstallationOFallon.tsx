@@ -129,7 +129,7 @@ export default function DoorInstallationOFallon() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why O'Fallon Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                Door installation looks simple but requires precision — a door that's not level or plumb will bind, stick, and wear unevenly. Phil brings 35+ years of carpentry experience to every door installation in O'Fallon, ensuring it's done right the first time.
+                Door installation looks simple but requires precision — a door that's not level or plumb will bind, stick, and wear unevenly. Our own technicians do the work, backed by Phil's 35+ years of carpentry experience.
               </p>
               <div className="space-y-4">
                 {[

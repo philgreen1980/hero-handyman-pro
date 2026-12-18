@@ -147,13 +147,13 @@ export default function DoorRepairBallwin() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Ballwin Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                Phil has been repairing and installing doors in Ballwin and West County for over 35 years. He knows the common issues in each neighborhood and the door brands popular in Ballwin's construction eras — and he does the work himself, without subcontractors.
+                Phil has been repairing and installing doors in Ballwin and West County for over 35 years. He knows the common issues in each neighborhood and the door brands popular in Ballwin's construction eras.
               </p>
               <div className="space-y-4">
                 {[
                   { title: "Honest assessment first", desc: "We'll tell you whether repair or replacement is the right call before any work begins." },
                   { title: "Proper shimming & leveling", desc: "Every door is set plumb and level regardless of how out-of-square the opening is." },
-                  { title: "No subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises." },
+                  { title: "No subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices." },
                   { title: "Same-day availability", desc: "For urgent door repairs, we offer same-day and next-day appointments." },
                 ].map((item, i) => (

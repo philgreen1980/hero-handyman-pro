@@ -1241,16 +1241,6 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
     canonicalUrl: "https://www.herohandymanpro.com/reviews/deck-building/",
   },
 
-  // ── Projects ──────────────────────────────────────────────────────────────
-  "/projects/": {
-    title: "Handyman Project Gallery | St. Louis & Metro East",
-    description: "Real project photos from Hero Handyman Pro — deck repairs, drywall patches, door installations, and carpentry across St. Louis & Metro East. See the quality before you call.",
-    h1: "Handyman Project Gallery",
-    bodySnippet: "Hero Handyman Pro project gallery — deck repairs, drywall patches, door installations, and carpentry across St. Louis, MO and Metro East Illinois. Call 800-741-6056.",
-    canonicalUrl: "https://www.herohandymanpro.com/projects/",
-    keywords: "handyman project gallery, home repair photos, deck repair photos",
-  },
-
   // ── Contact ───────────────────────────────────────────────────────────────
   "/contact/": {
     title: "Contact Us | Free Estimate in 24 Hours",

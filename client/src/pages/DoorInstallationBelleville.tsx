@@ -107,7 +107,7 @@ export default function DoorInstallationBelleville() {
                 Belleville's older neighborhoods — particularly those near West Main Street, Mascoutah Avenue, and the historic downtown district — have homes where original doors are decades old and no longer performing well. Swollen frames, drafty thresholds, and hardware that's worn out are all common. In newer areas like the subdivisions off Frank Scott Parkway, the requests tend to be upgrades: solid-core interior doors, storm door additions, and entry door replacements.
               </p>
               <p className="text-gray-600 mb-6">
-                Phil has served Belleville and St. Clair County for over 35 years. He does the work himself — no subcontractors — and takes the time to ensure every door is plumb, properly shimmed, and sealed before he leaves.
+                Phil has served Belleville and St. Clair County for over 35 years. Our own technicians do the work and make sure every door is plumb, properly shimmed, and sealed before they leave.
               </p>
               <div className="space-y-3">
                 {[

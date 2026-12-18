@@ -588,7 +588,7 @@ export default function PricingHub() {
                 {
                   title: "Hero Membership Club",
                   detail:
-                    "Members save 15% on labor for every job, get priority scheduling, and receive annual home maintenance check-ins. The membership covers its cost after about $650 of labor in a year.",
+                    "Members save 15% on labor for every job, get priority scheduling, and skip the deposit for on-site visits. The membership covers its cost after about $650 of labor in a year.",
                 },
                 {
                   title: "Clear Access to Work Area",
@@ -1044,8 +1044,8 @@ export default function PricingHub() {
                   </h3>
                   <p className="text-white/80 mb-4 leading-relaxed">
                     Our membership program gives you 15% off labor on every
-                    project, priority scheduling, and an annual home maintenance
-                    check-in. It covers its cost after about $650 of labor
+                    project, priority scheduling, and on-site visits with no
+                    deposit. It covers its cost after about $650 of labor
                     in a year.
                   </p>
                   <Link href="/membership/">

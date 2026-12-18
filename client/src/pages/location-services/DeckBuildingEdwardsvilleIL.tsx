@@ -89,7 +89,7 @@ export default function DeckBuildingEdwardsvilleIL() {
                   Phil has built and repaired decks throughout Edwardsville, including neighborhoods near SIUE, the Goshen Road corridor, and the newer developments off Troy Road and Route 157. He's familiar with the City of Edwardsville permit process, understands the soil conditions in Madison County that affect footing depth and post sizing, and knows which HOA covenants in communities like Plum Creek and Autumn Ridge require specific railing styles or material approvals.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  The estimate visit is free and comes with no sales pressure. Phil will measure your space, discuss your goals and budget, and give you a written quote before any work begins. Most Edwardsville deck projects are scheduled within one to two weeks of estimate approval.
+                  The estimate visit is free and comes with no sales pressure. We'll measure your space, discuss your goals and budget, and give you a written quote before any work begins. Most Edwardsville deck projects are scheduled within one to two weeks of estimate approval.
                 </p>
               </div>
 
@@ -129,14 +129,14 @@ export default function DeckBuildingEdwardsvilleIL() {
                   Hero Handyman Pro manages every phase of the project. That includes the permit application with the City of Edwardsville, excavating and pouring concrete footings to the required 42-inch frost depth, framing the substructure with properly sized joists and beams, installing the decking surface, building the railing system to current IRC code, and constructing any stairs needed to reach grade. The project ends with a thorough cleanup — no debris left behind.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  For homeowners adding a deck to an existing concrete patio or tying into an existing structure, Phil can design a build that integrates cleanly with what's already there. If you're replacing an old deck, he can handle the demolition and haul-away as part of the project scope.
+                  For homeowners adding a deck to an existing concrete patio or tying into an existing structure, we can design a build that integrates cleanly with what's already there. If you're replacing an old deck, we can handle the demolition and haul-away as part of the project scope.
                 </p>
               </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Serving Edwardsville and Nearby Communities</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Hero Handyman Pro serves all of Edwardsville, IL (62025) including Glen Carbon, Maryville, Troy, Collinsville, and the surrounding Madison County communities. Phil can typically schedule an estimate within 24–48 hours of your call.
+                  Hero Handyman Pro serves all of Edwardsville, IL (62025) including Glen Carbon, Maryville, Troy, Collinsville, and the surrounding Madison County communities. We can typically schedule an estimate within 24–48 hours of your call.
                 </p>
               </div>
 
@@ -204,7 +204,7 @@ export default function DeckBuildingEdwardsvilleIL() {
             Ready to Build Your Deck in Edwardsville?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8">
-            Get a free, written estimate for your deck project. Phil responds within 24 hours.
+            Get a free, written estimate for your deck project. We respond within 24 hours.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact/">

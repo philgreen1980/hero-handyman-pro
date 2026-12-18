@@ -129,12 +129,12 @@ export default function DrywallRepairOFallon() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why O'Fallon Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                We're a local handyman service based in the Metro East — not a national franchise. When you call us, you're talking to Phil, the owner, who has been doing drywall and home repairs in O'Fallon and the surrounding area for over 35 years.
+                We're a local handyman service based in the Metro East — not a national franchise. Phil, the owner, has been doing drywall and home repairs in O'Fallon and the surrounding area for over 35 years.
               </p>
               <div className="space-y-4">
                 {[
                   { title: "Local & Accountable", desc: "We live and work in the Metro East. Our reputation in O'Fallon is everything to us." },
-                  { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises." },
+                  { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices." },
                   { title: "Clean Jobsite", desc: "We protect your floors and furniture and clean up completely when we're done." },
                 ].map((item, i) => (

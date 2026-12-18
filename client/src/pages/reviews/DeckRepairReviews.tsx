@@ -60,10 +60,10 @@ export default function DeckRepairReviews() {
               The reviews below were left on our Google profiles by homeowners who hired us for deck work, from replacing worn boards to staining and repairs.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Deck repair is one of those jobs where the difference between a handyman who knows what he's doing and one who doesn't shows up quickly. A board replacement that doesn't account for the underlying joist condition, or a railing repair that doesn't address the post footing, will fail again within a season or two. Phil's approach is to assess the full structure before quoting, so the repair addresses the actual problem rather than just the visible symptom.
+              Deck repair is one of those jobs where the difference between a handyman who knows what he's doing and one who doesn't shows up quickly. A board replacement that doesn't account for the underlying joist condition, or a railing repair that doesn't address the post footing, will fail again within a season or two. Our approach is to assess the full structure before quoting, so the repair addresses the actual problem rather than just the visible symptom.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              If your deck has soft spots, wobbly railings, rotted fascia, or boards that have pulled away from the framing, call for a free inspection. Phil will walk the deck, identify what needs to be done, and give you a written estimate before any work begins.
+              If your deck has soft spots, wobbly railings, rotted fascia, or boards that have pulled away from the framing, call for a free inspection. We'll walk the deck, identify what needs to be done, and give you a written estimate before any work begins.
             </p>
           </div>
         </div>

@@ -294,7 +294,7 @@ export default function BellevilleHomeRepairs() {
               { label: "Handyman vs. Contractor: Which Do You Need?", href: "/blog/handyman-vs-contractor-metro-east-il/" },
               { label: "Home Maintenance Tips for Metro East IL", href: "/blog/home-maintenance-tips-metro-east-il/" },
               { label: "Edwardsville IL Home Repair Guide", href: "/blog/home-repairs-edwardsville-il/" },
-              { label: "View Completed Projects", href: "/projects/" },
+              { label: "Read Customer Reviews", href: "/reviews/" },
             ].map(link => (
               <Link key={link.href} href={link.href}>
                 <span className="inline-block border border-gray-300 text-gray-700 hover:border-[#0f766e] hover:text-[#0f766e] font-medium px-4 py-2 rounded-full text-sm cursor-pointer transition-colors">

@@ -86,10 +86,10 @@ export default function WindowInstallationEdwardsvilleIL() {
                   Edwardsville has a mix of housing stock that spans several decades — from mid-century ranches near downtown to newer construction in subdivisions along Troy Road and Route 157. Older homes often have original wood-frame windows that have long since lost their seal, while newer homes sometimes have builder-grade windows that underperform in Madison County's climate extremes. In both cases, replacement windows deliver a meaningful improvement in comfort and energy efficiency.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Hero Handyman Pro installs replacement windows throughout Edwardsville (62025) and the surrounding Madison County communities. Phil handles the complete installation — measuring the existing rough opening, removing the old window and disposing of it, preparing the frame, installing the new unit with proper shimming and flashing, insulating the cavity, and finishing the interior and exterior trim. The result is a tight, weatherproof installation that performs correctly from day one.
+                  Hero Handyman Pro installs replacement windows throughout Edwardsville (62025) and the surrounding Madison County communities. Our team handles the complete installation — measuring the existing rough opening, removing the old window and disposing of it, preparing the frame, installing the new unit with proper shimming and flashing, insulating the cavity, and finishing the interior and exterior trim. The result is a tight, weatherproof installation that performs correctly from day one.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  The estimate is free and comes with no obligation. Phil will assess each window, note any frame damage or rot that needs to be addressed before installation, and give you a written quote covering materials, labor, and cleanup. Most Edwardsville window installations are completed in a single day.
+                  The estimate is free and comes with no obligation. We'll assess each window, note any frame damage or rot that needs to be addressed before installation, and give you a written quote covering materials, labor, and cleanup. Most Edwardsville window installations are completed in a single day.
                 </p>
               </div>
 
@@ -123,17 +123,17 @@ export default function WindowInstallationEdwardsvilleIL() {
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Window Types We Install in Edwardsville</h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The most common replacement in Edwardsville homes is the double-hung window — both sashes tilt in for easy cleaning, and they're available in a wide range of sizes to fit existing rough openings without structural modification. For homes with casement, sliding, or picture windows, Phil sources and installs the appropriate replacement to match the existing style and opening size.
+                  The most common replacement in Edwardsville homes is the double-hung window — both sashes tilt in for easy cleaning, and they're available in a wide range of sizes to fit existing rough openings without structural modification. For homes with casement, sliding, or picture windows, we source and install the appropriate replacement to match the existing style and opening size.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  For homeowners interested in bay windows, bow windows, or specialty shapes, Phil can handle those installations as well. These projects typically require more lead time for ordering and may involve minor framing work, which will be detailed in the written estimate before any work begins.
+                  For homeowners interested in bay windows, bow windows, or specialty shapes, we can handle those installations as well. These projects typically require more lead time for ordering and may involve minor framing work, which will be detailed in the written estimate before any work begins.
                 </p>
               </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Serving Edwardsville and Nearby Communities</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Hero Handyman Pro serves all of Edwardsville, IL (62025) including Glen Carbon, Maryville, Troy, Collinsville, and the surrounding Madison County communities. Phil can typically schedule an estimate within 24–48 hours of your call.
+                  Hero Handyman Pro serves all of Edwardsville, IL (62025) including Glen Carbon, Maryville, Troy, Collinsville, and the surrounding Madison County communities. We can typically schedule an estimate within 24–48 hours of your call.
                 </p>
               </div>
 
@@ -201,7 +201,7 @@ export default function WindowInstallationEdwardsvilleIL() {
             Ready to Replace Your Windows in Edwardsville?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8">
-            Get a free, written estimate. Phil responds within 24 hours and most installations are completed in a single day.
+            Get a free, written estimate. We respond within 24 hours and most installations are completed in a single day.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact/">

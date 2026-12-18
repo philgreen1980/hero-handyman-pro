@@ -64,7 +64,7 @@ export default function HandymanServices() {
   const processSteps = [
     { number: "1", title: "Request an estimate", desc: "Tell us about your project and we'll provide a clear, upfront quote." },
     { number: "2", title: "Approve the plan", desc: "Review the scope and pricing before we start any work." },
-    { number: "3", title: "Professional repairs", desc: "Phil completes your project efficiently, cleanly, and correctly." },
+    { number: "3", title: "Professional repairs", desc: "Our technician completes your project efficiently, cleanly, and correctly." },
     { number: "4", title: "Final walkthrough", desc: "We ensure you're satisfied before we consider the job done." }
   ];
 
@@ -206,11 +206,11 @@ export default function HandymanServices() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                We're a local handyman service based in the Metro East — not a national franchise. Phil, the owner, does the work himself. That means you get consistent quality, someone who stands behind every job with his name on it, and no strangers in your home.
+                We're a local handyman service based in the Metro East — not a national franchise. Our own technicians do the work, and Phil, the owner, stands behind every job.
               </p>
               <div className="space-y-4">
                 {[
-                  { title: "No Subcontractors", desc: "Phil does the work himself — consistent quality, no surprises." },
+                  { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees." },
                   { title: "Same-Day Availability", desc: "Urgent repairs? We offer same-day and next-day appointments." },
                   { title: "Insured & Bonded", desc: "Fully insured for your protection and peace of mind." },
