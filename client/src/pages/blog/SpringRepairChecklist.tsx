@@ -55,7 +55,7 @@ const faqSchema = {
       "name": "How much does a spring handyman inspection cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hero Handyman Pro offers free phone and photo estimates for spring repair projects. For a detailed on-site walkthrough and written punch list, we charge a nominal assessment fee that is credited toward the final project cost."
+        "text": "Hero Handyman Pro offers free phone and photo estimates for spring repair projects. For an on-site visit, we ask for a $69 refundable deposit. It comes off your job if you hire us, and we refund it if you don't."
       }
     },
     {

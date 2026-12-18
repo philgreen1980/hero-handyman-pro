@@ -83,7 +83,7 @@ const faqSchema = {
       "name": "Do handymen charge a trip fee in Metro East IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some handymen charge a $50–$100 trip or assessment fee, especially for small jobs. Hero Handyman Pro offers free phone and photo estimates, and we only charge a trip fee for detailed on-site assessments for larger projects — which is credited toward the final invoice."
+        "text": "Some handymen charge a $50–$100 trip or assessment fee, especially for small jobs. Hero Handyman Pro offers free phone and photo estimates. For an on-site visit, we ask for a $69 refundable deposit. It comes off your job if you hire us, and we refund it if you don't."
       }
     }
   ]

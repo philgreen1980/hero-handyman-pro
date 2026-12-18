@@ -54,7 +54,7 @@ export default function StLouisHandyman() {
   const faqs = [
     {
       question: "Do you provide free estimates in St. Louis?",
-      answer: "Yes — we provide clear, detailed estimates at no charge. Many projects can be estimated from photos, and we're happy to schedule a free in-home consultation for larger or more complex work. We respond to all requests within 24 hours."
+      answer: "Yes. Call us at 800-741-6056 or fill out the contact form. We can do a free video assessment, or come out to see the work in person. A $69 refundable deposit holds an on-site visit. It comes off your job if you hire us, and we refund it if you don't."
     },
     {
       question: "How soon can you start my project in St. Louis?",

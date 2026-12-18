@@ -81,7 +81,7 @@ const faqSchema = {
       name: "Do you charge for estimates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. We provide free estimates for all projects. For larger jobs, we may do a brief on-site visit to give you an accurate quote. For smaller repairs, we can often quote by phone or text based on photos.",
+        text: "No. Video assessments are free, and so is our on-site estimate. We ask for a $69 refundable deposit to hold an on-site appointment. If you approve the work, it comes off your job. If you don't, we refund it within one business day. The deposit isn't refunded for a missed visit or a cancellation with less than 24 hours' notice.",
       },
     },
     {
@@ -278,7 +278,7 @@ const faqs = [
   {
     question: "Do you charge for estimates?",
     answer:
-      "No. We provide free estimates for all projects. For larger jobs, we may do a brief on-site visit to give you an accurate quote. For smaller repairs, we can often quote by phone or text based on photos.",
+      "No. Video assessments are free, and so is our on-site estimate. We ask for a $69 refundable deposit to hold an on-site appointment. If you approve the work, it comes off your job. If you don't, we refund it within one business day. The deposit isn't refunded for a missed visit or a cancellation with less than 24 hours' notice.",
   },
   {
     question: "What's included in a handyman project price?",

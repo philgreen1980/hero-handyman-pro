@@ -48,7 +48,7 @@ export default function BellevilleHandyman() {
   const faqs = [
     {
       q: "Do you provide free estimates in Belleville?",
-      a: "Yes, we provide clear, upfront estimates. Many projects can be estimated from photos, and we're happy to schedule an in-home visit for more complex work. There's no obligation and no pressure."
+      a: "Yes. Call us at 800-741-6056 or fill out the contact form. We can do a free video assessment, or come out to see the work in person. A $69 refundable deposit holds an on-site visit. It comes off your job if you hire us, and we refund it if you don't."
     },
     {
       q: "How quickly can you start my project in Belleville?",

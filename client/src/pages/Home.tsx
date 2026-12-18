@@ -310,6 +310,11 @@ export default function Home() {
                   </Button>
                 </a>
               </div>
+
+              {/* Estimate + refundable deposit note */}
+              <p className="text-sm text-[#2B2B2B] mb-3 max-w-xl">
+                <strong>Free estimates. Firm prices.</strong> Start with a free video assessment, or have us come out. A $69 refundable deposit holds your on-site appointment. Hire us and it comes off your job. If you don't, we refund it.
+              </p>
               <p className="text-sm text-gray-500">
                 Tell us about your project in a few clicks — we strive to respond immediately.
               </p>
@@ -1336,7 +1341,7 @@ export default function Home() {
               },
               {
                 q: "How do I get a free estimate from Hero Handyman Pro?",
-                a: "You can get a free estimate by filling out the contact form on this page, calling us at 800-741-6056, or emailing info@herohandymanpro.com. Describe your project and we'll respond within 2 hours during business hours with a clear, upfront estimate. No obligation."
+                a: "Call 800-741-6056, fill out the form on this page, or email info@herohandymanpro.com. For many small repairs, we can start with a free video assessment. For an on-site visit, a $69 refundable deposit holds your appointment. It comes off your job if you hire us, and we refund it if you don't. Please give us 24 hours' notice if you need to cancel."
               },
               {
                 q: "Is Hero Handyman Pro the same as Rapid Repair Pro?",
@@ -1650,7 +1655,7 @@ export default function Home() {
           { "@type": "Question", "name": "What areas does Hero Handyman Pro serve?", "acceptedAnswer": { "@type": "Answer", "text": "We serve the Greater St. Louis area including St. Louis city and county, Ballwin, Chesterfield, Des Peres, Kirkwood, Fenton, St. Charles, and O'Fallon MO. In Illinois we serve O'Fallon IL, Edwardsville, Collinsville, Belleville, Glen Carbon, Maryville, Shiloh, and Swansea." } },
           { "@type": "Question", "name": "How much does a handyman cost in St. Louis?", "acceptedAnswer": { "@type": "Answer", "text": "Most handyman jobs in the St. Louis area range from $75–$300 for small repairs, $300–$800 for mid-size projects, and $800–$2,500+ for larger jobs. We provide transparent, upfront pricing before any work begins." } },
           { "@type": "Question", "name": "Can Hero Handyman Pro help with VA home modifications?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We are experienced with VA home modification projects including grab bar installation, ramp construction, door widening for wheelchair access, and other accessibility upgrades for veterans and seniors." } },
-          { "@type": "Question", "name": "How do I get a free estimate from Hero Handyman Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Fill out the contact form on this page, call 800-741-6056, or email info@herohandymanpro.com. We respond within 2 hours during business hours with a clear, upfront estimate. No obligation." } },
+          { "@type": "Question", "name": "How do I get a free estimate from Hero Handyman Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Call 800-741-6056, fill out the form on this page, or email info@herohandymanpro.com. For many small repairs, we can start with a free video assessment. For an on-site visit, a $69 refundable deposit holds your appointment. It comes off your job if you hire us, and we refund it if you don't. Please give us 24 hours' notice if you need to cancel." } },
           { "@type": "Question", "name": "Is Hero Handyman Pro the same as Rapid Repair Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hero Handyman Pro was formerly known as Rapid Repair Pro. Same owner, same team, same commitment to quality — just a new name." } }
         ]
       })}} />
