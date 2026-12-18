@@ -16,7 +16,6 @@ const projects = [
       "A homeowner in the Reserves subdivision noticed several deck boards had gone soft over the winter. Phil replaced 14 boards, reinforced two joists that had surface rot, and re-sealed the entire deck surface. The job took one full day. The homeowner noted the deck now feels more solid than when it was originally built.",
     scope: ["14 deck boards replaced", "Two joists sistered and reinforced", "Full deck surface re-sealed", "Hardware upgraded to stainless steel"],
     outcome: "Deck passed a bounce test and looks brand new. Homeowner avoided a full rebuild — savings estimated at $3,200.",
-    testimonial: { name: "Mark & Lisa T.", stars: 5 },
   },
   {
     id: 2,
@@ -29,7 +28,6 @@ const projects = [
       "A slow leak behind the bathroom wall in an older Edwardsville home had caused a 2x3 ft section of drywall to buckle and grow mold. Phil cut out the damaged section, treated the framing with antimicrobial primer, installed new drywall, taped and mudded the seams, and matched the existing orange-peel texture. The repair is invisible.",
     scope: ["Damaged drywall removed and disposed", "Framing treated with antimicrobial primer", "New drywall installed and finished", "Texture matched to existing wall"],
     outcome: "Repair is completely invisible. Homeowner had the room repainted the following week and could not tell where the damage had been.",
-    testimonial: { name: "Christine B.", stars: 5 },
   },
   {
     id: 3,
@@ -42,7 +40,6 @@ const projects = [
       "The original 1980s steel entry door on a Belleville ranch home had a broken threshold, a warped frame, and a gap at the bottom that let cold air in. Phil removed the old door and frame, shimmed and leveled the rough opening, installed a new pre-hung fiberglass door, and added a matching full-view storm door. The homeowner reported their heating bill dropped noticeably the following month.",
     scope: ["Old door and frame removed", "Rough opening shimmed and squared", "Pre-hung fiberglass door installed", "Full-view storm door added", "New threshold and weatherstripping"],
     outcome: "No more drafts. Homeowner estimated $40/month savings on heating based on their utility bill comparison.",
-    testimonial: { name: "Patricia L.", stars: 5 },
   },
   {
     id: 4,
@@ -55,7 +52,6 @@ const projects = [
       "A Collinsville homeowner had a front porch railing that had rotted at the base posts and was no longer code-compliant. Phil removed the old railing, replaced the three post bases with new pressure-treated lumber and post anchors set in concrete, and rebuilt the top and bottom rails with composite material that will not rot. The new railing is solid and meets current IRC code for height and baluster spacing.",
     scope: ["Old railing removed", "Three post bases replaced with new PT lumber", "Post anchors set in concrete", "Composite rails and balusters installed", "Painted to match existing trim"],
     outcome: "Railing is code-compliant and solid. Homeowner's insurance inspector approved the repair on their next visit.",
-    testimonial: { name: "Greg N.", stars: 5 },
   },
   {
     id: 5,
@@ -68,7 +64,6 @@ const projects = [
       "A Glen Carbon homeowner bought four new ceiling fans for their bedrooms and living room but did not want to deal with the wiring. Phil installed all four fans in a single afternoon, including upgrading two of the junction boxes to fan-rated boxes that could handle the weight and vibration. All fans were balanced and tested before Phil left.",
     scope: ["4 ceiling fans installed", "2 junction boxes upgraded to fan-rated", "All wiring connections inspected and secured", "Fans balanced and tested"],
     outcome: "All four fans installed in 4.5 hours. Homeowner noted the living room fan made a noticeable difference in comfort within the first week.",
-    testimonial: { name: "Tom H.", stars: 5 },
   },
   {
     id: 6,
@@ -81,7 +76,6 @@ const projects = [
       "A Chesterfield homeowner had a dripping bathroom faucet and a toilet that ran continuously. Phil replaced the faucet with a new brushed nickel model the homeowner had purchased, rebuilt the toilet fill valve and flapper, and re-caulked the base of the toilet. The running toilet had been wasting an estimated 200 gallons per day.",
     scope: ["Bathroom faucet replaced", "Toilet fill valve and flapper rebuilt", "Supply lines replaced with braided stainless", "Toilet base re-caulked"],
     outcome: "No more drips or running water. Homeowner's water bill dropped by $22 the following month.",
-    testimonial: { name: "Steve M.", stars: 5 },
   },
   {
     id: 7,
@@ -94,7 +88,6 @@ const projects = [
       "A Ballwin homeowner was preparing to sell their home and had a punch list of trim repairs: two door casings that had pulled away from the wall, a section of baseboard damaged during a furniture move, and several nail pops in the crown molding throughout the main floor. Phil addressed all items in one visit, caulked and touched up paint, and the home passed its pre-listing inspection.",
     scope: ["Two door casings re-secured and caulked", "Baseboard section replaced and painted", "Crown molding nail pops filled and touched up", "All repairs caulked and painted to match"],
     outcome: "Home passed pre-listing inspection. Realtor noted the repairs made a significant difference in the home's presentation.",
-    testimonial: { name: "Jennifer K.", stars: 5 },
   },
   {
     id: 8,
@@ -107,7 +100,6 @@ const projects = [
       "A Fairview Heights homeowner had a wooden privacy fence gate that had sagged and no longer latched. The hinge post had rotted at the base. Phil dug out the old post, set a new 4x4 pressure-treated post in concrete, rebuilt the gate frame with new lumber, re-hung the gate, and installed a new self-closing spring hinge and latch. The gate now swings freely and latches securely.",
     scope: ["Rotted hinge post removed and replaced", "New 4x4 PT post set in concrete", "Gate frame rebuilt with new lumber", "Self-closing spring hinge installed", "New latch hardware installed"],
     outcome: "Gate swings freely and latches on the first try. Homeowner noted it is better than when the fence was originally installed.",
-    testimonial: { name: "David R.", stars: 5 },
   },
 ];
 
@@ -242,11 +234,8 @@ export default function Projects() {
                     <span className="text-sm text-muted-foreground">{project.outcome}</span>
                   </div>
 
-                  {/* Testimonial + Link */}
-                  <div className="flex items-center justify-between pt-1">
-                    <p className="text-sm font-bold font-heading text-primary/70 uppercase tracking-wide">
-                      — {project.testimonial.name}
-                    </p>
+                  {/* Link */}
+                  <div className="flex items-center justify-end pt-1">
                     <Link href={project.serviceHref}>
                       <span className="inline-flex items-center gap-1 text-secondary font-bold text-sm uppercase tracking-wide hover:underline cursor-pointer">
                         View Service <ArrowRight className="h-3.5 w-3.5" />

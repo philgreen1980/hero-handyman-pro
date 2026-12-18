@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Check, Star, MapPin } from "lucide-react";
@@ -72,15 +73,15 @@ export default function CityPage() {
 
           {/* Local Reviews */}
           <section>
-            <h2 className="text-3xl font-heading font-bold text-primary mb-6">What O'Fallon Neighbors Say</h2>
+            <h2 className="text-3xl font-heading font-bold text-primary mb-6">What Our Customers Are Saying</h2>
             <div className="bg-muted/30 p-6 rounded-lg border border-border">
               <div className="flex gap-1 text-secondary mb-4">
                 {[1, 2, 3, 4, 5].map((star) => (
                   <Star key={star} className="h-5 w-5 fill-current" />
                 ))}
               </div>
-              <p className="italic text-lg mb-4">"We had a list of small repairs that had been piling up for months. Hero Handyman came out to our house in the Reserves, gave us a fair quote, and knocked it all out in one day. Fantastic service!"</p>
-              <p className="font-bold font-heading uppercase tracking-wide text-primary">- Mark & Lisa T., O'Fallon, IL</p>
+              <p className="italic text-lg mb-4">"{g.rachelRodgers.text}"</p>
+              <p className="font-bold font-heading uppercase tracking-wide text-primary">- {g.rachelRodgers.name}, Google review, {g.rachelRodgers.date}</p>
             </div>
           </section>
         </div>

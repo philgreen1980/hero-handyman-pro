@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -36,20 +37,7 @@ export default function StLouisHandyman() {
     "University City and Clayton"
   ];
 
-  const testimonials = [
-    {
-      text: "Hero Handyman repaired our deck and fixed several interior issues. Professional and reliable from start to finish.",
-      author: "St. Louis Homeowner"
-    },
-    {
-      text: "They completed our punch list quickly and efficiently. Great communication and quality work.",
-      author: "St. Louis Homeowner"
-    },
-    {
-      text: "Highly recommend Hero Handyman. They showed up on time, worked clean, and did excellent work.",
-      author: "St. Louis Homeowner"
-    }
-  ];
+  const testimonials = [g.careyKrieger, g.janBlassie, g.tomBrinker];
 
   const faqs = [
     {
@@ -430,7 +418,7 @@ export default function StLouisHandyman() {
                 </div>
                 <div>
                   <h4 className="font-bold text-[#0b1220] mb-1">Bundle repairs to save on trip fees</h4>
-                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> let you bundle multiple small repairs into one visit, saving on scheduling fees and getting everything done at once.</p>
+                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> let you bundle multiple small repairs into one visit and get everything done at once.</p>
                 </div>
               </div>
             </div>
@@ -443,7 +431,7 @@ export default function StLouisHandyman() {
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#0b1220]">
-              What St. Louis Homeowners Are Saying
+              What Our Customers Are Saying
             </h2>
           </div>
 
@@ -456,7 +444,7 @@ export default function StLouisHandyman() {
                   ))}
                 </div>
                 <p className="text-[#374151] mb-4 italic">"{testimonial.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.name}, Google review, {testimonial.date}</p>
               </div>
             ))}
           </div>

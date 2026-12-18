@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Check, Phone, Star, Wrench, DollarSign, ArrowRight, Zap } from "lucide-react";
@@ -319,24 +320,20 @@ export default function CeilingFanService() {
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Homeowners Are Saying</h2>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Our Customers Are Saying</h2>
             <div className="flex items-center justify-center gap-2 text-[#ff5b00]">
               {[...Array(5)].map((_, j) => <Star key={j} className="h-5 w-5 fill-[#ff5b00]" />)}
               <span className="text-[#4b5563] ml-2">4.8 average · 460 Google reviews</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { text: "Installed three ceiling fans in one afternoon. Clean work, no mess left behind, and he even paired the remotes for us. Highly recommend.", author: "Amy B., O'Fallon IL" },
-              { text: "My fan was wobbling terribly. Hero Handyman diagnosed a loose blade bracket and fixed it in 20 minutes. Saved me from buying a new fan.", author: "Tom K., Edwardsville IL" },
-              { text: "Had a vaulted ceiling — other handymen wouldn't touch it. Hero Handyman came out, installed a downrod fan, and it looks great.", author: "Lisa M., St. Louis MO" },
-            ].map((t, i) => (
+            {[g.tammyTvetene, g.jennyPenrod, g.debbieDudzik].map((t, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="flex gap-1 mb-3">
                   {[...Array(5)].map((_, j) => <Star key={j} className="h-4 w-4 fill-[#ff5b00] text-[#ff5b00]" />)}
                 </div>
                 <p className="text-[#374151] italic mb-4">"{t.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {t.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {t.name}, Google review, {t.date}</p>
               </div>
             ))}
           </div>

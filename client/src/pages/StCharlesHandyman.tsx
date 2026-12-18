@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -24,20 +25,7 @@ export default function StCharlesHandyman() {
     "Weldon Spring border areas"
   ];
 
-  const testimonials = [
-    {
-      text: "Hero Handyman did excellent work on our deck repair. Professional, on time, and reasonably priced.",
-      author: "St. Charles Homeowner"
-    },
-    {
-      text: "They completed our home repair punch list quickly and efficiently. Great communication throughout.",
-      author: "St. Charles Homeowner"
-    },
-    {
-      text: "Highly recommend Hero Handyman. Quality work and excellent customer service.",
-      author: "St. Charles Homeowner"
-    }
-  ];
+  const testimonials = [g.careyKrieger, g.janBlassie, g.joshuaSindel];
 
   const faqs = [
     {
@@ -363,7 +351,7 @@ export default function StCharlesHandyman() {
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#0b1220]">
-              What St. Charles Homeowners Are Saying
+              What Our Customers Are Saying
             </h2>
           </div>
 
@@ -376,7 +364,7 @@ export default function StCharlesHandyman() {
                   ))}
                 </div>
                 <p className="text-[#374151] mb-4 italic">"{testimonial.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.name}, Google review, {testimonial.date}</p>
               </div>
             ))}
           </div>

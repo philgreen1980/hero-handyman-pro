@@ -258,7 +258,7 @@ export default function HandymanCosts2026() {
             The single best way to reduce your handyman bill is to bundle jobs. If you have three or four small repairs — a drywall patch, a sticky door, a loose railing, and a ceiling fan swap — scheduling them in a single visit cuts the per-job cost significantly because you're not paying for separate mobilization and setup time each time.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Our <Link href="/membership/" className="text-[#ff5b00] font-semibold hover:underline">Hero Membership Club</Link> takes this further: members save 15% on every job, get priority scheduling, and receive a free annual home walk-through to catch small issues before they become expensive ones. For homeowners who use handyman services more than twice a year, the membership pays for itself on the first job.
+            Our <Link href="/membership/" className="text-[#ff5b00] font-semibold hover:underline">Hero Membership Club</Link> takes this further: members save 15% on labor for every job, get priority scheduling, and receive a free annual home walk-through to catch small issues before they become expensive ones. The membership covers its cost after about $650 of labor in a year.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Finally, don't wait. The most expensive handyman repair is always the one that was deferred too long. A $150 drywall patch ignored for a year of moisture intrusion becomes a $700 water-damage repair. A $400 deck board replacement ignored for two seasons becomes a full deck rebuild.

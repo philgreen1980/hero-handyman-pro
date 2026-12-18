@@ -48,7 +48,7 @@ export default function BrandPreview() {
       >
         <Star className="h-4 w-4 fill-white shrink-0" />
         <span>
-          <strong>Save 15% on Every Job</strong> — Join the Hero Membership Club.{" "}
+          <strong>Save 15% on Labor, Every Job</strong> — Join the Hero Membership Club.{" "}
           <a href="/membership/" className="underline hover:opacity-80 font-bold">
             Learn More &amp; Sign Up →
           </a>

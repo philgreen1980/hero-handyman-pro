@@ -1487,7 +1487,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
     title: "VIP Handyman Membership – Priority Scheduling & Discounts",
     description: "Get priority scheduling, discounted repairs, and ongoing home maintenance with our handyman membership. Perfect for homeowners who want peace of mind.",
     h1: "VIP Handyman Membership",
-    bodySnippet: "Hero Handyman Pro VIP membership — priority scheduling, 15% discount on all services, no scheduling fees. St. Louis & Metro East IL. Call 800-741-6056.",
+    bodySnippet: "Hero Handyman Pro VIP membership — priority scheduling, 15% off labor, no deposit to book a visit. St. Louis & Metro East IL. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/membership/",
   },
   "/dashboard/membership/": {

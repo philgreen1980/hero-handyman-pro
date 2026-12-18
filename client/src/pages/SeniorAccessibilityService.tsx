@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Check, Heart, Phone, DollarSign, Star, ShieldCheck, ArrowRight } from "lucide-react";
@@ -347,24 +348,20 @@ export default function SeniorAccessibilityService() {
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Families Are Saying</h2>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Our Customers Are Saying</h2>
             <div className="flex items-center justify-center gap-2 text-[#ff5b00]">
               {[...Array(5)].map((_, j) => <Star key={j} className="h-5 w-5 fill-[#ff5b00]" />)}
               <span className="text-[#4b5563] ml-2">4.8 average · 460 Google reviews</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { text: "Phil installed grab bars and a comfort-height toilet for my 82-year-old father. He was patient, explained everything, and the work is solid. Dad feels much safer now.", author: "Linda K., Edwardsville IL" },
-              { text: "We needed threshold ramps and lever handles throughout the house for my wife's walker. Hero Handyman did it all in one day. Professional and reasonably priced.", author: "Robert M., O'Fallon IL" },
-              { text: "I was nervous about having workers in the house with my elderly mother. They were incredibly respectful and kind. The grab bars look great and feel rock solid.", author: "Susan T., Belleville IL" },
-            ].map((t, i) => (
+            {[g.tomRobichau, g.careyKrieger, g.johnnyAmos].map((t, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="flex gap-1 mb-3">
                   {[...Array(5)].map((_, j) => <Star key={j} className="h-4 w-4 fill-[#ff5b00] text-[#ff5b00]" />)}
                 </div>
                 <p className="text-[#374151] italic mb-4">"{t.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {t.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {t.name}, Google review, {t.date}</p>
               </div>
             ))}
           </div>

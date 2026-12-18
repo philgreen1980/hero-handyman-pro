@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -28,23 +29,7 @@ export default function GlenCarbonHandyman() {
     "Established neighborhoods near Glen Carbon Village Hall"
   ];
 
-  const testimonials = [
-    {
-      text: "Hero Handyman repaired our deck in Glen Carbon and it looks great. They replaced the rotted boards, fixed the railing, and stained everything to match. Professional, on time, and fair pricing.",
-      author: "Susan R., Glen Carbon IL",
-      service: "Deck Repair"
-    },
-    {
-      text: "They completed our home repair punch list in one visit — drywall patch, a sticking door, and a ceiling fan installation. Efficient, clean, and highly professional.",
-      author: "Tom W., Glen Carbon IL",
-      service: "Home Repairs"
-    },
-    {
-      text: "Highly recommend Hero Handyman. Phil's team replaced our front door and the difference in security and energy efficiency is noticeable. Will definitely use them again.",
-      author: "Amy C., Glen Carbon IL",
-      service: "Door Installation"
-    }
-  ];
+  const testimonials = [g.tammyTvetene, g.reneeKleiser, g.jennyPenrod];
 
   const faqs = [
     {
@@ -387,7 +372,7 @@ export default function GlenCarbonHandyman() {
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#0b1220]">
-              What Glen Carbon Homeowners Are Saying
+              What Our Customers Are Saying
             </h2>
           </div>
 
@@ -400,7 +385,7 @@ export default function GlenCarbonHandyman() {
                   ))}
                 </div>
                 <p className="text-[#374151] mb-4 italic">"{testimonial.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {testimonial.name}, Google review, {testimonial.date}</p>
               </div>
             ))}
           </div>
@@ -453,7 +438,7 @@ export default function GlenCarbonHandyman() {
                 </div>
                 <div>
                   <h4 className="font-bold text-[#0b1220] mb-1">Bundle repairs to save on trip fees</h4>
-                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> and <Link href="/membership/" className="text-[#ff5b00] hover:underline">membership plan</Link> let you bundle multiple small repairs into one visit, saving on scheduling fees and getting everything done at once.</p>
+                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> and <Link href="/membership/" className="text-[#ff5b00] hover:underline">membership plan</Link> let you bundle multiple small repairs into one visit and get everything done at once.</p>
                 </div>
               </div>
             </div>

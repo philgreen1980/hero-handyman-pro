@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Star, Quote, Phone, ArrowLeft, CheckCircle } from "lucide-react";
@@ -5,72 +6,9 @@ import SEO from "@/components/SEO";
 import { trackPhoneClick, trackCTAClick } from "@/lib/analytics";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
-const reviews = [
-  {
-    name: "Sarah M.",
-    location: "O'Fallon, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Multi-item home repair punch list",
-    review: "I had a long list of small repairs piling up — a sticky door, a cracked outlet cover, a leaky bathroom faucet, and drywall patching from where we'd had a pipe fixed. Phil knocked them all out in a single afternoon. Professional, tidy, and priced fairly. He even swept up before leaving. Highly recommend!"
-  },
-  {
-    name: "James R.",
-    location: "St. Louis, MO",
-    rating: 5,
-    date: "February 2026",
-    project: "Drywall patching & light fixture installation",
-    review: "Fixed my drywall and installed two new light fixtures in one afternoon. The drywall patch is completely invisible — he matched the texture perfectly. He even swept up after himself, which most contractors skip. Will absolutely call again for the next project."
-  },
-  {
-    name: "Emily T.",
-    location: "Edwardsville, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "General home maintenance",
-    review: "Finally a handyman who shows up on time! Phil confirmed the appointment the evening before, arrived exactly when he said, and worked efficiently through everything on my list. Great communication from booking to completion. I've already scheduled a second visit."
-  },
-  {
-    name: "Linda K.",
-    location: "Collinsville, IL",
-    rating: 5,
-    date: "January 2026",
-    project: "Drywall repair after plumbing work",
-    review: "Had a large drywall patch needed after a plumber fixed a pipe behind the wall. Phil matched the texture perfectly — you genuinely cannot tell there was ever a hole there. He cleaned up completely before leaving. Couldn't be happier."
-  },
-  {
-    name: "Robert S.",
-    location: "Belleville, IL",
-    rating: 5,
-    date: "February 2026",
-    project: "Squeaky stair, drywall holes & ceiling fan",
-    review: "Called on a Monday, Phil was there Tuesday morning. Fixed a squeaky stair, patched two drywall holes, and installed a new ceiling fan — all in about 3 hours. Excellent value for the quality of work."
-  },
-  {
-    name: "Karen W.",
-    location: "Glen Carbon, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Recurring home maintenance",
-    review: "I've used Hero Handyman Pro three times now. Each time Phil is on time, communicates clearly about what he's doing and why, and the work is always done right the first time. My go-to for any home repair in Glen Carbon."
-  },
-  {
-    name: "David H.",
-    location: "Fenton, MO",
-    rating: 5,
-    date: "January 2026",
-    project: "Pre-sale home punch list",
-    review: "Needed several punch-list items done before listing my house. Phil completed everything on the list in one visit and even pointed out a few things I hadn't noticed that could have come up in inspection. Great attention to detail — the house sold quickly."
-  },
-  {
-    name: "Nancy P.",
-    location: "St. Charles, MO",
-    rating: 4,
-    date: "February 2026",
-    project: "Bathroom exhaust fan, towel bar & ceiling patch",
-    review: "Very happy with the work. Phil fixed our bathroom exhaust fan, replaced a broken towel bar, and patched a small hole in the ceiling. Took a little longer than expected but the quality was excellent and he was upfront about the extra time needed."
-  },
-];export default function HandymanReviews() {
+const reviews = [g.tammyTvetene, g.jasonKempf, g.rachelRodgers, g.debbieDudzik, g.careyKrieger, g.jesseZaretsky, g.barbMohn, g.nick];
+
+export default function HandymanReviews() {
   const seo = useSeoRoute();
   return (
     <div className="min-h-screen bg-white">
@@ -89,7 +27,7 @@ const reviews = [
               Handyman Service Reviews — St. Louis & Metro East
             </h1>
             <p className="text-xl text-teal-50 mb-8">
-              Real reviews from homeowners across O'Fallon, Edwardsville, Belleville, St. Louis, and surrounding communities.
+              Reviews from our Google profiles, in our customers' own words.
             </p>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex">
@@ -121,14 +59,14 @@ const reviews = [
           <div className="grid gap-8">
             {reviews.map((review, index) => (
               <div key={index} className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-teal-700 transition-colors">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{review.name}</h3>
-                    <p className="text-gray-600">{review.location}</p>
+                    <p className="text-gray-600">Google review, {review.profile} profile</p>
                   </div>
                   <div className="flex flex-col items-end">
                     <div className="flex mb-1">
-                      {[...Array(review.rating)].map((_, i) => (
+                      {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 fill-orange-500 text-orange-500" />
                       ))}
                     </div>
@@ -140,7 +78,7 @@ const reviews = [
                 </div>
                 <div className="relative">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-teal-200" />
-                  <p className="text-gray-700 leading-relaxed pl-6">{review.review}</p>
+                  <p className="text-gray-700 leading-relaxed pl-6">{review.text}</p>
                 </div>
               </div>
             ))}
@@ -176,7 +114,7 @@ const reviews = [
         <div className="container max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for your project? Get a free quote in 24 hrs.</h2>
           <p className="text-xl text-teal-50 mb-8">
-            Join 47+ satisfied homeowners who trusted Hero Handyman Pro with their home repairs.
+            Tell us what you need. We'll give you a clear, firm price before any work starts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/booking/">

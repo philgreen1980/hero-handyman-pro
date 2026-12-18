@@ -71,7 +71,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="bg-amber-500 text-amber-950 text-sm font-semibold py-2 px-4 flex items-center justify-center gap-3 relative">
           <Star className="h-4 w-4 fill-amber-950 shrink-0" />
           <span>
-            <strong>Save 15% on Every Job</strong> — Join the Hero Membership Club.{" "}
+            <strong>Save 15% on Labor</strong> — Join the Hero Membership Club.{" "}
             <a href="/membership/" className="underline hover:text-amber-800 font-bold">
               Learn More &amp; Sign Up →
             </a>
@@ -265,8 +265,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-3">
             <Star className="h-6 w-6 fill-amber-400 text-amber-400 shrink-0" />
             <div>
-              <p className="font-bold text-base">Save 15% on Every Job — Hero Membership Club</p>
-              <p className="text-white/80 text-sm">Priority scheduling · 15% off all labor · Free annual home assessment</p>
+              <p className="font-bold text-base">Save 15% on Labor — Hero Membership Club</p>
+              <p className="text-white/80 text-sm">Priority scheduling · 15% off labor · Free annual home assessment</p>
             </div>
           </div>
           <div className="flex gap-3 shrink-0">
@@ -278,7 +278,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </a>
             <a href="/membership/">
               <Button className="bg-amber-500 hover:bg-amber-400 text-amber-950 font-bold">
-                Join Now — 15% Off
+                Join Now
               </Button>
             </a>
           </div>
@@ -386,7 +386,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   Customer Reviews
                 </Link>
                 <Link href="/membership/" className="block hover:text-gray-300 transition-colors">
-                  Membership — Save 15%
+                  Membership — 15% Off Labor
                 </Link>
                 <Link href="/handyman-pricing/" className="block hover:text-gray-300 transition-colors">
                   Handyman Pricing Guide

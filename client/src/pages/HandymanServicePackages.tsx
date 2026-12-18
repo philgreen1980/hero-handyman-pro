@@ -331,7 +331,7 @@ export default function HandymanServicePackages() {
               Save More with the Hero Handyman Pro Membership
             </h2>
             <p className="text-xl mb-8 text-teal-50">
-              Members receive priority scheduling, discounted package pricing, and added convenience on every visit. In many cases, the membership pays for itself on the first service call.
+              Members receive priority scheduling, discounted package pricing, and added convenience on every visit. Members also get 15% off labor.
             </p>
             <Link href="/membership/">
               <Button size="lg" className="bg-white text-teal-700 hover:bg-teal-50 font-bold text-lg h-14 px-8">
