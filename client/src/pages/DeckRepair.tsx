@@ -296,40 +296,35 @@ export default function DeckRepair() {
       {/* Project Examples */}
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-gray-900">Recent Deck Repair Projects</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl">Real deck repairs completed by Hero Handyman Pro across Metro East Illinois and West St. Louis County.</p>
+          <h2 className="text-3xl font-bold mb-3 text-gray-900">Typical Deck Repair Jobs</h2>
+          <p className="text-gray-600 mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
                 title: "Rotted Deck Boards & Railing Repair",
-                desc: "A homeowner near Scott Air Force Base had 8 rotted deck boards and a wobbly corner post. We removed all soft boards, replaced with pressure-treated 5/4 decking, re-secured the post with a new post base and structural screws, and replaced the top rail section. The deck was safe and solid for summer use within one day."
+                desc: "We remove the soft boards, replace them with pressure-treated decking, re-secure loose posts with proper hardware and replace damaged rail sections."
               },
               {
-                city: "Edwardsville, IL",
                 title: "Ledger Board Replacement",
-                desc: "An Edwardsville homeowner noticed the deck pulling slightly away from the house. Inspection revealed the original ledger board had been installed without proper flashing, allowing water to wick behind it for years. We removed the ledger, treated the rim joist, installed new pressure-treated ledger with proper through-bolts and aluminum flashing, and re-secured all joist hangers. A repair that prevented a potential deck collapse."
+                desc: "A deck pulling away from the house often means the ledger board was installed without flashing and has been taking on water. We treat the rim joist, install a new ledger with through-bolts and flashing, and re-secure the joist hangers."
               },
               {
-                city: "Belleville, IL",
                 title: "Full Staircase Replacement",
-                desc: "A Belleville homeowner had a 12-step deck staircase with rotted stringers and treads that had become dangerous. We removed the entire stair assembly, built new pressure-treated stringers to current code, installed new treads and risers, and added a compliant handrail. The new stairs are solid, safe, and match the existing deck aesthetic."
+                desc: "When stringers and treads are rotted, patching is not safe. We remove the stairs, build new pressure-treated stringers to code, and add new treads, risers and a compliant handrail."
               },
               {
-                city: "Collinsville, IL",
                 title: "Composite Deck Board Replacement",
-                desc: "A Collinsville homeowner had a 10-year-old composite deck where several boards had warped and one had cracked through. We sourced matching composite boards from the original manufacturer, removed the damaged sections, and installed replacements with hidden fasteners. The repair is invisible and the deck is back to its original condition."
+                desc: "Warped or cracked composite boards can often be swapped without redoing the deck. We match the board as closely as current stock allows and install it with matching fasteners."
               },
               {
-                city: "Glen Carbon, IL",
                 title: "Post Base Rot & Structural Repair",
-                desc: "Two corner posts on a Glen Carbon deck had rotted at the base where they met the concrete footings — a common failure point when posts are set directly in concrete without proper standoffs. We sistered new posts alongside the originals, installed adjustable post bases to keep wood off the concrete, and reinforced the beam connections. The deck is now structurally sound for another 20 years."
+                desc: "Posts set directly in concrete tend to rot at the base. We replace or reinforce the post, add a post base that keeps the wood off the concrete, and tighten the beam connections."
               },
             ].map((project, i) => (
               <div key={i} className="border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-2 mb-3">
                   <MapPin className="w-4 h-4 text-teal-600" />
-                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-gray-900 mb-3">{project.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{project.desc}</p>

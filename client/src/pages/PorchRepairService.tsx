@@ -196,15 +196,15 @@ export default function PorchRepairService() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold mb-4 text-teal-700">Recent Project: O'Fallon Porch Floor Replacement</h3>
+              <h3 className="text-2xl font-bold mb-4 text-teal-700">Typical Job: Porch Floor Replacement</h3>
               <p className="text-gray-700 mb-4">
-                A homeowner in O'Fallon contacted us after noticing their front porch floor felt "spongy" when they walked on it. When we inspected it, we found that water had been pooling against the house (due to clogged gutters), causing the rim joist and several floor joists to rot. The porch was structurally unsafe.
+                A porch floor that feels "spongy" usually means the framing below is rotting, not only the boards. Clogged gutters and missing flashing are common causes.
               </p>
               <p className="text-gray-700 mb-4">
-                We removed the old porch decking, replaced the rotted rim joist and three floor joists, installed new pressure-treated decking, and added proper flashing to prevent future water intrusion. We also recommended they clean their gutters regularly to prevent the issue from recurring. Total cost: $2,400.
+                We remove the old decking, replace rotted rim and floor joists, install new pressure-treated decking, and add flashing to keep water out.
               </p>
               <p className="text-gray-700 font-semibold">
-                Result: The porch is now structurally sound and safe for the family to use. The homeowner avoided a $6,000+ quote from a contractor who wanted to rebuild the entire porch foundation unnecessarily.
+                What it costs: structural porch repairs typically run $1,500 to $4,000. Catching it early can keep it to a surface repair at $500 to $1,500.
               </p>
             </div>
 

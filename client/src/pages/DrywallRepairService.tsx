@@ -452,7 +452,7 @@ export default function DrywallRepairService() {
                   <DollarSign className="h-5 w-5 text-[#ff5b00] flex-shrink-0" />
                   <div>
                     <p className="font-semibold text-white text-sm">Drywall Repair Cost Guide — O'Fallon IL</p>
-                    <p className="text-[#9ca3af] text-xs">Typical prices, real project examples, and what affects cost</p>
+                    <p className="text-[#9ca3af] text-xs">Typical prices, common jobs, and what affects cost</p>
                   </div>
                 </Link>
                 <Link href="/handyman-pricing/" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl p-4 transition-colors">

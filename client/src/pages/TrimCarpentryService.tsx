@@ -163,15 +163,15 @@ export default function TrimCarpentryService() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold mb-4 text-teal-700">Recent Project: Edwardsville Crown Molding Installation</h3>
+              <h3 className="text-2xl font-bold mb-4 text-teal-700">Typical Job: Crown Molding in Two Rooms</h3>
               <p className="text-gray-700 mb-4">
-                A homeowner in Edwardsville wanted to add crown molding to their living room and dining room to give the space a more finished, upscale look. They had gotten quotes from two contractors: one for $2,800 and another for $3,200. Both seemed high for what should be a straightforward job.
+                Living and dining rooms are where homeowners most often add crown molding. Two average rooms take roughly 120 linear feet.
               </p>
               <p className="text-gray-700 mb-4">
-                We installed 120 linear feet of 4.5-inch crown molding in both rooms, including coping the inside corners for seamless joints and caulking all gaps. The home had 9-foot ceilings, which makes crown molding installation more challenging (you need scaffolding instead of a ladder). We also painted the molding to match the existing trim. Total cost: $1,850.
+                We cope the inside corners for tight joints, fasten to framing, fill and caulk the gaps, and can paint the molding to match your trim. Ceilings over 8 feet take longer because we work from staging instead of a ladder.
               </p>
               <p className="text-gray-700 font-semibold">
-                Result: The homeowner saved nearly $1,000 compared to contractor quotes, and the crown molding looks professionally installed. The coped joints are tight, the paint is smooth, and the room feels much more elegant.
+                What it costs: MDF trim typically runs $8-12 per foot installed and hardwood $15-25. For 120 feet of MDF, that is about $960 to $1,440 before painting.
               </p>
             </div>
 

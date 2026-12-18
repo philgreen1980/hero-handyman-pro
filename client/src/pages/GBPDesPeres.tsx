@@ -13,26 +13,26 @@ const desperesProjects: ProjectPair[] = [
   {
     beforeSrc: "/images/door-before-stcharles.webp",
     afterSrc: "/images/door-after-stcharles.webp",
-    beforeAlt: "Old damaged front door with peeling paint and torn weatherstripping – West St. Louis County",
-    afterAlt: "New navy blue fiberglass front door with sidelights installed – West St. Louis County",
+    beforeAlt: "Old damaged front door with peeling paint and torn weatherstripping – St. Charles MO",
+    afterAlt: "New navy blue fiberglass front door with sidelights installed – St. Charles MO",
     caption: "Front door replacement",
-    city: "West St. Louis County",
+    city: "St. Charles, MO",
   },
   {
     beforeSrc: "/images/drywall-before-stlouis.webp",
     afterSrc: "/images/drywall-after-stlouis.webp",
-    beforeAlt: "Water-damaged ceiling with large brown stain and cracked drywall – West St. Louis MO",
-    afterAlt: "Repaired and freshly painted ceiling, smooth and stain-free – West St. Louis MO",
+    beforeAlt: "Water-damaged ceiling with large brown stain and cracked drywall – St. Louis MO",
+    afterAlt: "Repaired and freshly painted ceiling, smooth and stain-free – St. Louis MO",
     caption: "Water-damaged ceiling drywall repair",
-    city: "West St. Louis, MO",
+    city: "St. Louis, MO",
   },
   {
     beforeSrc: "/images/carpentry-before-belleville.webp",
     afterSrc: "/images/carpentry-after-belleville.webp",
-    beforeAlt: "Damaged door casing trim with peeling paint – Chesterfield MO area",
-    afterAlt: "Freshly repaired and painted door casing trim – Chesterfield MO area",
+    beforeAlt: "Damaged door casing trim with peeling paint – Belleville IL",
+    afterAlt: "Freshly repaired and painted door casing trim – Belleville IL",
     caption: "Interior trim & carpentry repair",
-    city: "Chesterfield, MO",
+    city: "Belleville, IL",
   },
 ];
 
@@ -314,8 +314,8 @@ export default function GBPDesPeres() {
       {/* ── Before/After Project Gallery ── */}
       <LazyProjectGallery
         projects={desperesProjects}
-        title="Recent Projects in West St. Louis"
-        subtitle="Before-and-after results from homes in Chesterfield, Des Peres, Kirkwood, and surrounding West County communities."
+        title="Some of Our Work"
+        subtitle="Before-and-after photos from our jobs across Metro East Illinois and the St. Louis area."
       />
 
       {/* ── Why West St. Louis Homeowners Choose Us ── */}

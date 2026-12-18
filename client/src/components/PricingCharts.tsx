@@ -4,7 +4,6 @@
  *
  * 1. PriceRangeChart      — horizontal bar chart showing low/high ranges per service
  * 2. StandardVsComplexChart — grouped vertical bar chart: standard vs complex cost
- * 3. RealProjectCostChart   — horizontal bar chart of 4 real project examples
  */
 
 import {
@@ -213,114 +212,6 @@ export function StandardVsComplexChart() {
       </ResponsiveContainer>
       <p className="text-xs text-center text-gray-400 mt-2">
         Example midpoint estimates — your project may vary. Free estimates available.
-      </p>
-    </div>
-  );
-}
-
-/* ─────────────────────────────────────────────
-   3. REAL PROJECT COST BREAKDOWN CHART
-   Horizontal bars for 4 real project examples
-   ───────────────────────────────────────────── */
-
-const realProjectData = [
-  {
-    project: "Drywall — Water Damage\n(O'Fallon, IL)",
-    cost: 680,
-    label: "$680",
-    color: "#0d9488",
-  },
-  {
-    project: "Deck Repair — 3 Boards\n+ Railing (Belleville)",
-    cost: 950,
-    label: "$950",
-    color: "#0891b2",
-  },
-  {
-    project: "Door Install — 2 Ext.\nDoors (Edwardsville)",
-    cost: 1100,
-    label: "$1,100",
-    color: "#7c3aed",
-  },
-  {
-    project: "Fence Repair — 40 ft\nWood (Swansea, IL)",
-    cost: 750,
-    label: "$750",
-    color: "#f97316",
-  },
-];
-
-interface ProjectTooltipProps {
-  active?: boolean;
-  payload?: Array<{ payload: { project: string; label: string } }>;
-}
-
-function ProjectTooltip({ active, payload }: ProjectTooltipProps) {
-  if (active && payload && payload.length) {
-    const d = payload[0].payload;
-    return (
-      <div className="bg-white border border-gray-200 rounded-lg shadow-lg px-4 py-3 text-sm">
-        <p className="font-semibold text-gray-800 mb-1 whitespace-pre-line">{d.project}</p>
-        <p className="text-teal-700 font-bold">{d.label} total</p>
-      </div>
-    );
-  }
-  return null;
-}
-
-// Format Y-axis labels — strip newlines for axis display
-function formatProjectLabel(value: string) {
-  return value.replace(/\n/g, " ").substring(0, 24) + (value.length > 24 ? "…" : "");
-}
-
-export function RealProjectCostChart() {
-  return (
-    <div className="w-full">
-      <h3 className="text-base font-semibold text-gray-700 mb-1 text-center">
-        Real Project Costs — Recent Hero Handyman Pro Jobs
-      </h3>
-      <p className="text-xs text-gray-400 text-center mb-4">
-        Actual invoiced amounts from completed projects in St. Louis &amp; Metro East.
-      </p>
-      <ResponsiveContainer width="100%" height={260}>
-        <BarChart
-          layout="vertical"
-          data={realProjectData}
-          margin={{ top: 4, right: 70, left: 170, bottom: 4 }}
-        >
-          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#e5e7eb" />
-          <XAxis
-            type="number"
-            tickFormatter={(v) => `$${v}`}
-            tick={{ fontSize: 11, fill: "#6b7280" }}
-            axisLine={false}
-            tickLine={false}
-            domain={[0, 1400]}
-          />
-          <YAxis
-            type="category"
-            dataKey="project"
-            tickFormatter={formatProjectLabel}
-            tick={{ fontSize: 11, fill: "#374151" }}
-            axisLine={false}
-            tickLine={false}
-            width={168}
-          />
-          <Tooltip content={<ProjectTooltip />} cursor={{ fill: "rgba(20,184,166,0.06)" }} />
-          <Bar dataKey="cost" radius={[0, 4, 4, 0]} isAnimationActive>
-            {realProjectData.map((entry, index) => (
-              <Cell key={`cell-${index}`} fill={entry.color} />
-            ))}
-            <LabelList
-              dataKey="label"
-              position="right"
-              style={{ fontSize: 12, fontWeight: 600, fill: "#374151" }}
-            />
-          </Bar>
-        </BarChart>
-      </ResponsiveContainer>
-      <p className="text-xs text-center text-gray-400 mt-2">
-        All estimates are free. Your project cost depends on scope, materials, and access.
       </p>
     </div>
   );

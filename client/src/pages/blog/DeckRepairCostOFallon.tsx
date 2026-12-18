@@ -325,16 +325,16 @@ export default function DeckRepairCostOFallon() {
           </p>
         </section>
 
-        {/* Real Project Example */}
+        {/* Typical job */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">Real Deck Repair Project in O'Fallon</h2>
+          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">What a Typical O'Fallon Deck Repair Includes</h2>
           <div className="bg-[#0b1220] text-white rounded-xl p-6">
             <p className="text-gray-300 leading-relaxed mb-4">
-              Recently, Hero Handyman Pro repaired a rear deck for a homeowner near Regency Park in O'Fallon. The deck had soft spots, a wobbly railing section, and two stair stringers that had begun to separate from the frame.
+              A common call is a 15- to 25-year-old deck with soft spots, a wobbly railing section and stairs that have started to separate from the frame.
             </p>
-            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The project included:</p>
+            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The work usually includes:</p>
             <ul className="space-y-2">
-              {["Replacing six rotted deck boards", "Rebuilding one railing section to code", "Reinforcing two joists that had begun to separate", "Repairing both stair stringers", "Finishing with a semi-transparent stain to match the original color"].map((step) => (
+              {["Replacing the rotted deck boards", "Rebuilding loose railing sections to code", "Reinforcing joists that have begun to separate", "Repairing stair stringers", "Staining to match, if you want it"].map((step) => (
                 <li key={step} className="flex items-center gap-2 text-sm text-gray-200">
                   <CheckCircle className="h-4 w-4 text-[#0f766e] shrink-0" />
                   {step}
@@ -342,7 +342,7 @@ export default function DeckRepairCostOFallon() {
               ))}
             </ul>
             <p className="text-gray-300 text-sm mt-4 italic">
-              The entire project was completed in two days. The homeowner avoided a full deck replacement by addressing the damage early.
+              Fixing damage early is usually much cheaper than replacing the deck.
             </p>
           </div>
         </section>

@@ -150,18 +150,18 @@ export default function HandymanFairviewHeightsIL() {
         </div>
       </section>
 
-      {/* Real Project Examples */}
+      {/* Typical jobs and prices */}
       <section className="py-16 px-6 bg-white border-t border-[#e5e7eb]">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Recent Project Examples in Fairview Heights, IL</h2>
-            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">Real jobs, real prices. Here's what recent work has looked like for Fairview Heights homeowners.</p>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Typical Jobs and Prices in Fairview Heights, IL</h2>
+            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">What Fairview Heights homeowners can expect to pay for common repairs.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Exterior Rot Repair — 1978 Ranch Home near Lincoln Trail", desc: "Fascia board and two window sills replaced on 1978 ranch home, primed and painted to match.", cost: "$420" },
-              { title: "Drywall Repair — Settling Crack in Hallway", desc: "Two settling cracks in hallway of 1982 home, patched, textured, and painted to match existing finish.", cost: "$190" },
-              { title: "Interior Door Adjustment — Sticking Bedroom Door", desc: "Planed and re-hung sticking bedroom door in older ranch home, new strike plate installed.", cost: "$125" },
+              { title: "Exterior Rot Repair", desc: "Rotted fascia boards or window sills replaced, primed and painted to match.", cost: "$400–$1,000" },
+              { title: "Settling Cracks in Drywall", desc: "Cracks patched, textured and painted to match the existing wall.", cost: "$150–$350" },
+              { title: "Sticking Door Adjustment", desc: "Door planed or re-hung, with the strike plate adjusted or replaced.", cost: "$75–$200" },
             ].map((project, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="text-[#ff5b00] font-bold text-2xl mb-2">{project.cost}</div>
@@ -170,7 +170,7 @@ export default function HandymanFairviewHeightsIL() {
               </div>
             ))}
           </div>
-          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Prices shown are representative examples. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
+          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Typical price ranges. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
         </div>
       </section>
 

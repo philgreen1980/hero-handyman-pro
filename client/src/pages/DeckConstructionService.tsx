@@ -162,15 +162,15 @@ export default function DeckConstructionService() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold mb-4 text-teal-700">Recent Project: Belleville 12x16 Deck Build</h3>
+              <h3 className="text-2xl font-bold mb-4 text-teal-700">Typical Job: 12x16 Deck Build</h3>
               <p className="text-gray-700 mb-4">
-                A homeowner in Belleville wanted to add a deck off their back door to create an outdoor entertaining space. They had a concrete patio that was cracked and uneven, and they wanted something more functional and attractive. They got quotes from three contractors ranging from $8,500 to $12,000.
+                A 12x16 deck off the back door is one of the most common sizes we are asked about. It fits a table, a grill and a few chairs, and it can go over a cracked patio if the footings are done right.
               </p>
               <p className="text-gray-700 mb-4">
-                We built a 12x16-foot deck using pressure-treated lumber for the frame and composite decking for the surface (low maintenance, no splinters, won't rot). We included a 36-inch-wide staircase down to the yard, composite railings with aluminum balusters, and proper ledger board attachment with through-bolts and flashing. Total cost: $7,200.
+                A typical build has a pressure-treated frame, composite or pressure-treated decking, a staircase to the yard, code-compliant railings, and a ledger board attached with through-bolts and flashing.
               </p>
               <p className="text-gray-700 font-semibold">
-                Result: The homeowner saved over $1,300 compared to the lowest contractor quote, and the deck is built to code with a 10-year warranty on materials. They now have a beautiful outdoor space for grilling and entertaining.
+                What it costs: at our typical $35-55 per square foot installed, a 12x16 deck runs about $6,700 to $10,600. Materials, height and railings move the price.
               </p>
             </div>
 

@@ -199,11 +199,10 @@ export default function CeilingFanCollinsville() {
 
         {/* Project Example */}
         <section className="mb-10 bg-blue-50 border border-blue-100 rounded-xl p-6">
-          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Recent Collinsville Project: 4-Fan Installation</h2>
-          <p className="text-gray-700 leading-relaxed mb-3">
-            A homeowner in Collinsville purchased a 1980s ranch home and wanted ceiling fans installed in all four bedrooms, none of which had existing overhead fixtures. We installed fan-rated ceiling boxes in each room, ran wiring from the existing switch loops, and installed four 52" ceiling fans with remote controls. All four rooms were completed in a single day. The homeowner noted the house felt noticeably cooler within the first week of summer.
+          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Typical Collinsville Job: Bedroom Fan Installation</h2>
+          <p className="text-gray-700 leading-relaxed">
+            Many older ranch homes have no overhead fixtures in the bedrooms. Where a room has a usable switch loop, we can install a fan-rated ceiling box and hang the fan. If a room needs a new circuit, that part goes to a licensed electrician, and we'll tell you before any work starts.
           </p>
-          <p className="text-gray-600 text-sm italic">— Collinsville, IL</p>
         </section>
 
         {/* Neighborhoods */}

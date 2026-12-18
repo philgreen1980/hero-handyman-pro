@@ -289,25 +289,17 @@ export default function FaucetRepairService() {
           </div>
           <div className="grid md:grid-cols-2 gap-8 mb-10">
             <div className="bg-white rounded-2xl p-8 border border-[#e5e7eb]">
-              <h3 className="text-xl font-bold text-[#0b1220] mb-3">Real Project: Collinsville Kitchen Faucet Leak</h3>
+              <h3 className="text-xl font-bold text-[#0b1220] mb-3">Typical Job: Dripping Kitchen Faucet</h3>
               <p className="text-[#4b5563] mb-4">
-                A homeowner in Collinsville called about a kitchen faucet that had been dripping for weeks. What started as an annoyance had turned into a problem — water was pooling under the sink and damaging the cabinet bottom.
+                A kitchen faucet that drips for weeks can do more than annoy you. Water pools under the sink and damages the cabinet bottom.
               </p>
               <p className="text-[#4b5563] mb-4">
-                After inspection, we found a worn cartridge (common in single-handle faucets after 5–7 years of use in hard-water areas) and a loose supply line connection. We replaced the cartridge, tightened the supply lines, and repaired the water-damaged cabinet with a moisture-resistant patch. The repair took 90 minutes.
+                The usual cause is a worn cartridge, which is common in single-handle faucets after 5–7 years with our hard water. We replace the cartridge, check and tighten the supply lines, and look for cabinet damage while we're under there.
               </p>
               <div className="bg-[#f9fafb] rounded-xl p-4 border border-[#e5e7eb]">
-                <div className="flex justify-between text-sm mb-1">
-                  <span className="text-[#4b5563]">Cartridge replacement</span>
-                  <span className="font-bold text-[#0b1220]">$195</span>
-                </div>
-                <div className="flex justify-between text-sm mb-1">
-                  <span className="text-[#4b5563]">Supply line tightening</span>
-                  <span className="font-bold text-[#0b1220]">$45</span>
-                </div>
-                <div className="flex justify-between text-sm border-t border-[#e5e7eb] pt-2 mt-2">
-                  <span className="font-bold text-[#0b1220]">Total</span>
-                  <span className="font-bold text-[#ff5b00]">$320</span>
+                <div className="flex justify-between text-sm">
+                  <span className="font-bold text-[#0b1220]">Typical price</span>
+                  <span className="font-bold text-[#ff5b00]">$125–$300</span>
                 </div>
               </div>
             </div>

@@ -200,11 +200,10 @@ export default function DoorRepairSwansea() {
 
         {/* Project Example */}
         <section className="mb-10 bg-blue-50 border border-blue-100 rounded-xl p-6">
-          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Recent Swansea Project: Front Door Replacement</h2>
-          <p className="text-gray-700 leading-relaxed mb-3">
-            A homeowner in Swansea called us after their original 1978 steel front door had developed a significant draft and the deadbolt was difficult to operate. The door frame had shifted slightly over the decades, causing the door to bind at the top and leave a gap at the bottom threshold. We removed the old door and frame, installed a new pre-hung fiberglass entry door, shimmed and secured the new frame, added new weatherstripping and an adjustable threshold, and installed a new deadbolt and handle set. The homeowner noted an immediate difference in comfort and security.
+          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Typical Swansea Job: Front Door Replacement</h2>
+          <p className="text-gray-700 leading-relaxed">
+            Original steel front doors from the 1970s and 80s tend to get drafty, and the frame shifts until the door binds at the top and gaps at the bottom. We remove the old door and frame, install a new pre-hung entry door, shim it square, and add new weatherstripping, an adjustable threshold and a deadbolt.
           </p>
-          <p className="text-gray-600 text-sm italic">— Swansea, IL</p>
         </section>
 
         {/* Neighborhoods */}

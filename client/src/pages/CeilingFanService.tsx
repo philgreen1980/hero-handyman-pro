@@ -273,40 +273,35 @@ export default function CeilingFanService() {
       {/* Project Examples */}
       <section className="py-16 px-6 bg-[#f9fafb]">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-[#0b1220]">Recent Ceiling Fan Projects</h2>
-          <p className="text-[#4b5563] mb-10 max-w-2xl">Real ceiling fan installations completed by Hero Handyman Pro across Metro East Illinois and West St. Louis County.</p>
+          <h2 className="text-3xl font-bold mb-3 text-[#0b1220]">Typical Ceiling Fan Jobs</h2>
+          <p className="text-[#4b5563] mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
-                title: "3-Fan Installation in New Construction",
-                desc: "A new homeowner in O'Fallon needed three ceiling fans installed in the master bedroom, living room, and sunroom. All three locations had existing fan-rated boxes with proper wiring. We installed all three fans in a single afternoon, including a remote-controlled model in the living room and a damp-rated fan for the sunroom. Total job time: 3.5 hours."
+                title: "Several Fans in One Visit",
+                desc: "Bedrooms, living room and sunroom all need fans. Where each room already has a fan-rated box and working wiring, we can usually install several fans in one visit. Sunrooms and covered porches need a damp-rated fan."
               },
               {
-                city: "Edwardsville, IL",
                 title: "Vaulted Ceiling Fan Installation",
-                desc: "An Edwardsville homeowner had a 14-foot vaulted ceiling in their great room and wanted a ceiling fan but had been told by others it was too complicated. We installed a 52-inch fan with an 18-inch downrod, bringing the blade height to a safe 9 feet, and ran the wiring from the existing light fixture box. The homeowner was thrilled — the room is now comfortable in both summer and winter."
+                desc: "High and sloped ceilings need a downrod long enough to bring the blades to a safe, useful height, plus an angled mount. We measure first so you buy the right fan and downrod."
               },
               {
-                city: "Collinsville, IL",
                 title: "Wobbling Fan Diagnosis & Repair",
-                desc: "A Collinsville homeowner had a ceiling fan that wobbled so badly it was shaking the light kit loose. We diagnosed the issue as two blade brackets that had bent slightly over time, causing uneven blade pitch. We replaced the blade brackets, re-balanced all five blades with a balancing kit, and tightened the canopy mounting. The fan now runs smoothly on all three speeds."
+                desc: "A wobble usually comes from bent blade brackets, uneven blades or a loose canopy mount. We find the cause, replace bent brackets, balance the blades and tighten the mounting."
               },
               {
-                city: "Belleville, IL",
                 title: "Smart Fan Installation with App Control",
-                desc: "A Belleville homeowner wanted to upgrade their bedroom fan to a smart model compatible with their Alexa system. We removed the old fan, installed a new smart ceiling fan with a Wi-Fi module, connected it to their home network, and configured the Alexa skill. The homeowner can now control fan speed and light dimming by voice or app."
+                desc: "We remove the old fan, install the new one, connect it to your Wi-Fi and check that speed and light controls work by app or voice."
               },
               {
-                city: "Glen Carbon, IL",
                 title: "Fan Box Upgrade & Installation",
-                desc: "A Glen Carbon homeowner wanted to add a ceiling fan to a room that only had a standard light fixture. The existing junction box was not fan-rated. We installed an expandable fan brace kit through the existing hole without opening the ceiling, replaced the box with a fan-rated unit, ran the wiring, and installed the new fan. No drywall repair needed."
+                desc: "Many light fixture boxes are not rated to hold a fan. We can often fit a fan-rated brace and box through the existing hole, without opening the ceiling."
               },
             ].map((project, i) => (
               <div key={i} className="border border-[#e5e7eb] rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow bg-white">
                 <div className="flex items-center gap-2 mb-3">
                   <Zap className="w-4 h-4 text-[#ff5b00]" />
-                  <span className="text-xs font-semibold text-[#ff5b00] uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-[#ff5b00] uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-[#0b1220] mb-3">{project.title}</h3>
                 <p className="text-[#4b5563] text-sm leading-relaxed">{project.desc}</p>

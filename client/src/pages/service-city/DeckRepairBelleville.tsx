@@ -199,11 +199,10 @@ export default function DeckRepairBelleville() {
 
         {/* Project Example */}
         <section className="mb-10 bg-amber-50 border border-amber-100 rounded-xl p-6">
-          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Recent Belleville Project: Railing Replacement & Board Repair</h2>
-          <p className="text-gray-700 leading-relaxed mb-3">
-            A homeowner in west Belleville contacted us after noticing their deck railing had significant wobble and two boards near the steps had gone soft. We found the railing posts had rotted at the base where they attached to the rim joist — a common failure point on older pressure-treated decks. We replaced all four corner posts, installed new composite balusters, replaced the two rotted deck boards, and re-secured the stair stringer that had begun to pull away from the house. The deck is now solid, safe, and ready for summer entertaining.
+          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Typical Belleville Job: Railing Replacement & Board Repair</h2>
+          <p className="text-gray-700 leading-relaxed">
+            On older pressure-treated decks, railing posts often rot at the base where they attach to the rim joist, and boards near the steps go soft first. We replace the rotted posts and boards, repair or replace the balusters, and check that the stair stringers are still tight to the house.
           </p>
-          <p className="text-gray-600 text-sm italic">— West Belleville, IL</p>
         </section>
 
         {/* Neighborhoods */}

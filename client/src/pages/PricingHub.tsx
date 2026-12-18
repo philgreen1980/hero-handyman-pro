@@ -26,7 +26,7 @@ import {
   Home,
 } from "lucide-react";
 import { usePhone } from "@/contexts/PhoneContext";
-import { PriceRangeChart, StandardVsComplexChart, RealProjectCostChart } from "@/components/PricingCharts";
+import { PriceRangeChart, StandardVsComplexChart } from "@/components/PricingCharts";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
 // ─── SEO ──────────────────────────────────────────────────────────────────────// ─── Schema ───────────────────────────────────────────────────────────────────
@@ -36,7 +36,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "Handyman Pricing Guide for St. Louis & Metro East IL (2026)",
   description:
-    "Transparent handyman pricing guide covering drywall repair, deck repair, door installation, ceiling fans, and more. Real pricing ranges, real project examples, and honest answers about what affects cost.",
+    "Transparent handyman pricing guide covering drywall repair, deck repair, door installation, ceiling fans, and more. Real pricing ranges, typical jobs, and honest answers about what affects cost.",
   datePublished: "2026-05-23",
   dateModified: "2026-05-23",
   author: {
@@ -196,36 +196,36 @@ const pricingTable = [
   },
 ];
 
-const realProjects = [
+const typicalJobs = [
   {
-    title: "Water-Damaged Ceiling Repair — O'Fallon, IL",
+    title: "Water-Damaged Ceiling Repair",
     description:
-      "A homeowner in O'Fallon had a 3×4 ft ceiling section damaged after a slow roof leak. We removed the damaged drywall, treated for mold prevention, installed new drywall, matched the existing orange-peel texture, and primed. The homeowner painted.",
-    cost: "$485",
-    time: "Half day",
+      "We remove the damaged drywall, treat the framing, install new drywall, match the texture and prime it. Size, texture and painting drive the price.",
+    cost: "$450–$1,500+",
+    time: "One to two visits",
     icon: <Home className="h-5 w-5 text-teal-600" />,
   },
   {
-    title: "Deck Board Replacement — Edwardsville, IL",
+    title: "Deck Board Replacement",
     description:
-      "12 deck boards were rotted on a 12×16 pressure-treated deck. We replaced all 12 boards with matching PT lumber, re-secured loose railings, and re-drove all fasteners. No structural damage found.",
-    cost: "$620",
-    time: "Full day",
+      "We replace rotted boards with matching pressure-treated lumber and re-secure loose fasteners. If we find rot in the framing, we show you before going further.",
+    cost: "$300–$800",
+    time: "Usually one day",
     icon: <Hammer className="h-5 w-5 text-teal-600" />,
   },
   {
-    title: "3-Door Interior Install — Belleville, IL",
+    title: "Interior Door Installation",
     description:
-      "A homeowner renovating their hallway needed three interior prehung doors installed with new casing trim. We installed all three doors, shimmed and plumbed each, installed trim, and adjusted hardware. Painting was done by the homeowner.",
-    cost: "$780",
-    time: "Full day",
+      "We install a pre-hung or slab door, shim it plumb, and adjust the hardware. The price is for labor on one door.",
+    cost: "$150–$400 per door",
+    time: "Usually one visit",
     icon: <Wrench className="h-5 w-5 text-teal-600" />,
   },
   {
-    title: "Punch List Before Home Sale — St. Louis, MO",
+    title: "Punch List Before a Home Sale",
     description:
-      "A seller needed 11 items addressed before listing: drywall patches (×4), door adjustments (×3), caulking, a ceiling fan swap, a leaky faucet, and exterior trim touch-up. We completed everything in one visit.",
-    cost: "$950",
+      "Drywall patches, door adjustments, caulking, a fan swap, a leaky faucet and trim touch-up, handled together in one visit where possible.",
+    cost: "$500–$900",
     time: "Full day",
     icon: <CheckCircle className="h-5 w-5 text-teal-600" />,
   },
@@ -343,7 +343,7 @@ export default function PricingHub() {
             <p className="text-lg md:text-xl text-white/85 mb-8 max-w-3xl leading-relaxed">
               Most contractors hide their prices. We don't. This guide gives you
               real pricing ranges, honest explanations of what drives costs up or
-              down, and real project examples — so you can make a confident
+              down, and typical job prices — so you can make a confident
               decision before you ever call us.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -397,7 +397,7 @@ export default function PricingHub() {
                 ["#factors-down", "What keeps costs lower"],
                 ["#expensive-vs-cheap", "Expensive vs. cheap contractors"],
                 ["#pricing-table", "Typical price ranges by service"],
-                ["#real-projects", "Real project examples with pricing"],
+                ["#typical-jobs", "Typical jobs with pricing"],
                 ["#hidden-costs", "Hidden costs to watch for"],
                 ["#payment", "Payment & financing options"],
                 ["#worth-it", "Is it worth hiring a pro?"],
@@ -826,22 +826,22 @@ export default function PricingHub() {
           </div>
         </section>
 
-        {/* ── SECTION 7: REAL PROJECTS ── */}
-        <section id="real-projects" className="py-16 bg-gray-50">
+        {/* ── SECTION 7: TYPICAL JOBS ── */}
+        <section id="typical-jobs" className="py-16 bg-gray-50">
           <div className="container max-w-4xl">
             <div className="text-center mb-10">
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-                Real Projects with Real Pricing
+                Typical Jobs and What They Cost
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
-                These are actual jobs we've completed for homeowners in the St.
-                Louis and Metro East area. Names are omitted for privacy, but
-                the details and pricing are real.
+                These are common jobs with the price ranges we typically see in the
+                St. Louis and Metro East area. You get a firm price for your job
+                before any work starts.
               </p>
             </div>
 
             <div className="space-y-4">
-              {realProjects.map((project, i) => (
+              {typicalJobs.map((project, i) => (
                 <div
                   key={project.title}
                   className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm"
@@ -856,8 +856,8 @@ export default function PricingHub() {
                       <div className="bg-teal-50 p-2.5 rounded-xl">{project.icon}</div>
                       <div>
                         <h3 className="font-bold text-gray-900">{project.title}</h3>
-                        <div className="flex items-center gap-4 mt-1">
-                          <span className="text-lg font-bold text-teal-700">
+                        <div className="flex flex-wrap items-center gap-x-4 gap-y-0.5 mt-1">
+                          <span className="text-lg font-bold text-teal-700 whitespace-nowrap">
                             {project.cost}
                           </span>
                           <span className="text-sm text-gray-500 flex items-center gap-1">
@@ -882,11 +882,6 @@ export default function PricingHub() {
                   )}
                 </div>
               ))}
-            </div>
-
-            {/* Real Project Cost Chart */}
-            <div className="mt-8 bg-white border border-gray-100 rounded-2xl p-6 shadow-sm">
-              <RealProjectCostChart />
             </div>
 
             {/* Video placeholder — owner to upload */}

@@ -199,11 +199,10 @@ export default function DrywallRepairOFallon() {
 
         {/* Project Example */}
         <section className="mb-10 bg-blue-50 border border-blue-100 rounded-xl p-6">
-          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Recent O'Fallon Project: Water-Damaged Ceiling Repair</h2>
-          <p className="text-gray-700 leading-relaxed mb-3">
-            A homeowner in O'Fallon's Pheasant Run neighborhood called us after a second-floor bathroom leak left a 2-foot water stain and soft spot in the first-floor ceiling. We removed the damaged sheetrock, treated the exposed framing with a mold-inhibiting primer, installed new 5/8" drywall, applied two coats of joint compound, matched the existing orange peel texture, and repainted the ceiling to match. The repair was invisible and completed in two visits over three days — including dry time.
+          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Typical O'Fallon Job: Water-Damaged Ceiling Repair</h2>
+          <p className="text-gray-700 leading-relaxed">
+            A second-floor bathroom leak often leaves a stain and a soft spot in the ceiling below. Once the leak is fixed, we remove the damaged drywall, treat the framing with a mold-inhibiting primer, install new drywall, match the texture and repaint the ceiling. Most repairs like this take two visits so the compound can dry.
           </p>
-          <p className="text-gray-600 text-sm italic">— Pheasant Run neighborhood, O'Fallon IL</p>
         </section>
 
         {/* Neighborhoods */}
