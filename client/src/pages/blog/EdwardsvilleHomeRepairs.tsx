@@ -159,7 +159,7 @@ export default function EdwardsvilleHomeRepairs() {
             Deck repair is our most common call in Edwardsville. The combination of hot, humid summers and cold, wet winters creates ideal conditions for wood deterioration. Decks built in the 1990s and early 2000s — which represent a large portion of Edwardsville's housing stock — are now at or past the expected lifespan of the original pressure-treated lumber.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            We recently restored a deck in an Edwardsville home near the SIUE campus — the homeowner had noticed soft spots on the surface boards and wobbly railings. Our assessment found significant rot in three of the deck boards and two railing posts, with the rest of the structure in good condition. We replaced the damaged boards and posts, reinforced the remaining railing connections, and applied a penetrating wood sealer to protect against future moisture damage. The homeowner had a safe, solid deck for the summer season at a fraction of the cost of full replacement.
+            On a typical repair, we find soft surface boards and wobbly railings, with rot in a few boards and posts and the rest of the frame still sound. We replace the damaged boards and posts, reinforce the railing connections, and can seal the wood against moisture. That costs far less than a full replacement.
           </p>
           <p className="text-gray-700 leading-relaxed">
             If your deck is showing any signs of wear, spring is the right time to address it. <Link href="/handyman-services/deck-repair/" className="text-[#ff5b00] hover:underline font-medium">Deck repair</Link> before the summer season is always less expensive than emergency repairs after a failure.

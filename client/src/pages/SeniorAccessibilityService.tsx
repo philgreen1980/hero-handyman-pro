@@ -259,25 +259,25 @@ export default function SeniorAccessibilityService() {
         </div>
       </section>
 
-      {/* Real Project Example */}
+      {/* Example package */}
       <section className="py-16 px-6 bg-[#f9fafb]">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">Real Project: O'Fallon IL Bathroom Safety Upgrade</h2>
-            <p className="text-[#4b5563]">A typical full-bathroom accessibility package for a Metro East homeowner.</p>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">Example: Bathroom Safety Upgrade</h2>
+            <p className="text-[#4b5563]">An example package with typical prices. Yours depends on the bathroom and the fixtures you choose.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8 items-start">
             <div className="bg-white rounded-2xl p-8 border border-[#e5e7eb]">
-              <h3 className="text-xl font-bold text-[#0b1220] mb-4">The Situation</h3>
+              <h3 className="text-xl font-bold text-[#0b1220] mb-4">When Families Call Us</h3>
               <p className="text-[#4b5563] mb-4">
-                A family in O'Fallon called after their 78-year-old mother had a near-fall getting out of the shower. She lived alone and wanted to stay in her home, but the bathroom felt unsafe. Her daughter had researched grab bars online but wasn't sure which ones to buy or how to install them safely.
+                Often it's a close call getting out of the shower, or a parent who wants to stay in their own home but no longer feels safe in the bathroom. Families usually aren't sure which grab bars to buy or how to anchor them.
               </p>
               <p className="text-[#4b5563]">
-                We scheduled a same-week consultation, assessed the bathroom, and completed the full upgrade in one 4-hour visit.
+                We look at the bathroom, recommend what will help, and give you a firm price before any work starts.
               </p>
             </div>
             <div className="bg-white rounded-2xl p-8 border border-[#e5e7eb]">
-              <h3 className="text-xl font-bold text-[#0b1220] mb-4">What We Installed</h3>
+              <h3 className="text-xl font-bold text-[#0b1220] mb-4">What the Package Can Include</h3>
               <div className="space-y-2 mb-6">
                 {[
                   { item: "18\" grab bar beside toilet (stud-anchored)", cost: "$165" },
@@ -293,13 +293,10 @@ export default function SeniorAccessibilityService() {
                   </div>
                 ))}
                 <div className="flex justify-between items-center pt-3">
-                  <span className="font-bold text-[#0b1220]">Total Project Cost</span>
+                  <span className="font-bold text-[#0b1220]">Example Total</span>
                   <span className="text-[#ff5b00] font-bold text-lg">$1,385</span>
                 </div>
               </div>
-              <p className="text-[#6b7280] text-sm italic">
-                "The installer was patient and kind with my mother. She feels so much safer now. Worth every penny." — Daughter, O'Fallon IL
-              </p>
             </div>
           </div>
         </div>

@@ -293,68 +293,62 @@ export default function HandymanCosts2026() {
           </div>
         </section>
 
-        {/* Real Job Examples */}
+        {/* Typical jobs */}
         <section className="mb-10">
-          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">Real Job Examples: What Homeowners Actually Paid</h2>
+          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">Typical Jobs: What You Can Expect to Pay</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Numbers are more useful when they're attached to real situations. Here are a few recent jobs we completed in Metro East Illinois and West St. Louis County, with actual costs.
+            Numbers are more useful when they're attached to a specific job. These are common jobs with the price ranges we typically see in Metro East Illinois and West St. Louis County.
           </p>
           <div className="space-y-5">
             {[
               {
-                city: "O'Fallon, IL",
-                job: "Drywall hole from door handle",
-                detail: "12-inch hole in a hallway wall, textured finish to match existing orange-peel pattern.",
-                cost: "$185"
+                job: "Small drywall patch",
+                detail: "A doorknob-size hole in a hallway wall, textured to match.",
+                cost: "$150–$350"
               },
               {
-                city: "Edwardsville, IL",
                 job: "Deck board replacement",
-                detail: "14 rotted deck boards replaced on a 12×16 pressure-treated deck. No structural work needed.",
-                cost: "$620"
+                detail: "Rotted boards replaced on an average-size pressure-treated deck with sound framing.",
+                cost: "$300–$800"
               },
               {
-                city: "Ballwin, MO",
                 job: "Interior door installation",
-                detail: "Two interior doors hung in existing frames, including hardware installation and adjustment.",
-                cost: "$490"
+                detail: "One interior door hung, including hardware and adjustment. Labor only.",
+                cost: "$150–$400"
               },
               {
-                city: "Belleville, IL",
                 job: "Exterior trim rot repair",
-                detail: "Rotted fascia board and two window sill corners replaced and painted to match.",
-                cost: "$340"
+                detail: "Rotted fascia or window sills replaced and painted to match.",
+                cost: "$400–$1,000"
               },
               {
-                city: "Chesterfield, MO",
                 job: "Half-day punch list",
-                detail: "Ceiling fan swap, two drywall patches, sticky door adjustment, and a cabinet hinge repair — all in one 4-hour visit.",
-                cost: "$385"
+                detail: "Several small jobs in one visit, such as a fan swap, drywall patches and a sticking door.",
+                cost: "$250–$500"
               }
             ].map((example, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
                 <div className="flex items-start justify-between gap-4 flex-wrap">
                   <div className="flex-1">
-                    <p className="text-xs font-semibold text-teal-700 uppercase tracking-wide mb-1">{example.city}</p>
                     <p className="font-bold text-[#0b1220] text-base mb-1">{example.job}</p>
                     <p className="text-gray-600 text-sm">{example.detail}</p>
                   </div>
                   <div className="text-right shrink-0">
-                    <p className="text-xs text-gray-400 mb-0.5">Total cost</p>
+                    <p className="text-xs text-gray-400 mb-0.5">Typical price</p>
                     <p className="text-2xl font-bold text-[#ff5b00]">{example.cost}</p>
                   </div>
                 </div>
               </div>
             ))}
           </div>
-          <p className="text-xs text-gray-400 mt-4">Job costs shown are representative examples. Actual pricing depends on materials, scope, and site conditions. All estimates are free.</p>
+          <p className="text-xs text-gray-400 mt-4">These are typical price ranges. Actual pricing depends on materials, scope, and site conditions. All estimates are free.</p>
         </section>
 
         {/* Closing / Author Note */}
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-[#0b1220] mb-4">The Bottom Line</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Handyman pricing in Metro East Illinois in 2026 is reasonable when you work with someone who gives you a straight answer upfront. The ranges in this guide reflect real jobs we've completed in Edwardsville, O'Fallon, Belleville, Collinsville, and across the St. Louis metro area. Every project is different, but these numbers will help you budget realistically and avoid sticker shock.
+            Handyman pricing in Metro East Illinois in 2026 is reasonable when you work with someone who gives you a straight answer upfront. The ranges in this guide are typical for Edwardsville, O'Fallon, Belleville, Collinsville and the St. Louis metro area. Every project is different, but these numbers will help you budget realistically and avoid sticker shock.
           </p>
           <p className="text-gray-700 leading-relaxed">
             If you have a specific project in mind, the fastest way to get an accurate number is to send us a photo or give us a call. We respond within 24 hours, and there's never any obligation to book.

@@ -288,40 +288,35 @@ export default function DrywallRepair() {
       {/* Project Examples */}
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-gray-900">Recent Drywall Repair Projects</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl">Real jobs completed by Hero Handyman Pro for homeowners across Metro East Illinois and West St. Louis County.</p>
+          <h2 className="text-3xl font-bold mb-3 text-gray-900">Typical Drywall Repair Jobs</h2>
+          <p className="text-gray-600 mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
                 title: "Water-Damaged Ceiling Repair",
-                desc: "A homeowner in O'Fallon contacted us after a second-floor bathroom leak caused water staining and soft spots on the first-floor ceiling. We removed the damaged drywall section, confirmed the plumbing repair was complete, treated the framing with antimicrobial primer, installed new drywall, applied knockdown texture to match the surrounding ceiling, and repainted the entire ceiling panel. The repair was completed in one day and is completely invisible."
+                desc: "Once the leak is fixed, we cut out the soft drywall, check and treat the framing, install new drywall, match the texture and prime it. Painting the full ceiling hides the repair best."
               },
               {
-                city: "Edwardsville, IL",
-                title: "Settlement Cracks — Older Ranch Home",
-                desc: "An Edwardsville homeowner had multiple hairline cracks running from door corners and window frames — classic signs of normal foundation settling common in older ranch homes throughout Madison County. We opened each crack slightly, filled with flexible joint compound, applied fiberglass mesh tape, feathered the mud over a wide area, and matched the existing skip-trowel texture. The homeowner was preparing the home for sale and needed the repairs to pass inspection."
+                title: "Settlement Cracks in Older Homes",
+                desc: "Hairline cracks from door corners and window frames are common as a house settles. We open the crack, tape it, feather the mud over a wide area and match the texture."
               },
               {
-                city: "Collinsville, IL",
-                title: "Large Hole from HVAC Access",
-                desc: "An HVAC contractor had cut a 14×18 inch access hole in a Collinsville living room wall to reach ductwork. The homeowner needed it closed before a family event. We installed a backing board, cut and fit new drywall, taped and mudded in three coats, and matched the orange peel texture that's common in 1990s-era homes throughout the Collinsville area. The repair was completed in a single afternoon visit."
+                title: "Large Hole from Plumbing or HVAC Access",
+                desc: "Access holes cut by other trades need backing, new drywall, tape and several coats of compound. We then match the wall texture so the patch blends in."
               },
               {
-                city: "Belleville, IL",
                 title: "Nail Pops & Hairline Cracks",
-                desc: "A Belleville homeowner had 15–20 nail pops scattered across bedroom ceilings and walls — a common issue in homes built in the 1980s when drywall screws weren't yet standard. We re-secured each nail, countersunk a screw alongside it, filled and feathered the dimples, and spot-primed. We also addressed a series of hairline cracks along the ceiling perimeter that had developed from seasonal expansion and contraction common in the Midwest climate."
+                desc: "We re-secure the drywall with screws, fill and feather the dimples, and spot-prime. Seasonal movement in our climate makes these common."
               },
               {
-                city: "Glen Carbon, IL",
                 title: "Doorknob Impact Hole",
-                desc: "A Glen Carbon family had a doorknob punch-through in a hallway wall — a very common repair in homes with young kids. The hole was about 3 inches in diameter. We installed a California patch (a clean, professional method that requires no backing board for smaller holes), applied two coats of joint compound, sanded smooth, and matched the existing knockdown texture. The entire repair took under 90 minutes and was paint-ready the same day."
+                desc: "A doorknob-size hole is a quick patch. We fill it, sand it smooth, match the texture and can add a door stop so it does not happen again."
               },
             ].map((project, i) => (
               <div key={i} className="border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-2 mb-3">
                   <MapPin className="w-4 h-4 text-teal-600" />
-                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-gray-900 mb-3">{project.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{project.desc}</p>

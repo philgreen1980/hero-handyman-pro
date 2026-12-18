@@ -223,15 +223,15 @@ export default function ExteriorCarpentryService() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold mb-4 text-teal-700">Recent Project: Belleville Porch Column Replacement</h3>
+              <h3 className="text-2xl font-bold mb-4 text-teal-700">Typical Job: Porch Column Replacement</h3>
               <p className="text-gray-700 mb-4">
-                We recently worked with a homeowner in Belleville's historic district whose front porch columns were rotting at the base. The home was built in 1925, and the original wood columns had lasted nearly 100 years—but Illinois weather finally caught up with them.
+                Wood porch columns usually rot at the base first, where water sits. It's common on older homes across Belleville and the rest of the Metro East.
               </p>
               <p className="text-gray-700 mb-4">
-                We replaced all four porch columns with new pressure-treated posts wrapped in PVC trim for a traditional look that won't rot. We also repaired the porch floor where water damage had spread, and installed proper flashing to prevent future issues. The project took five days and cost $3,200.
+                We support the porch roof, replace the rotted columns with pressure-treated posts, and can wrap them in PVC trim for a traditional look that won't rot. We also repair damaged porch flooring and add flashing so the problem doesn't return.
               </p>
               <p className="text-gray-700 font-semibold">
-                Result: A structurally sound porch that maintains the home's historic character while using modern, rot-resistant materials.
+                What it costs: most exterior carpentry projects run $800 to $4,000+. The number of columns and the amount of hidden rot matter most.
               </p>
             </div>
 

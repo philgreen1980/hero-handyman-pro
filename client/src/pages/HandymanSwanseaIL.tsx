@@ -159,18 +159,18 @@ export default function HandymanSwanseaIL() {
         </div>
       </section>
 
-      {/* Real Project Examples */}
+      {/* Typical jobs and prices */}
       <section className="py-16 px-6 bg-white border-t border-[#e5e7eb]">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Recent Project Examples in Swansea, IL</h2>
-            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">Real jobs, real prices. Here's what recent work has looked like for Swansea homeowners.</p>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Typical Jobs and Prices in Swansea, IL</h2>
+            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">What Swansea homeowners can expect to pay for common repairs.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Drywall Repair — Post-War Home Near Downtown", desc: "Settling crack in living room wall of 1955 home, patched, textured, and painted to match original finish.", cost: "$195" },
-              { title: "Deck Railing Repair off Fullerton Road", desc: "3 posts re-secured, 4 balusters replaced, full railing tightened on 1997-built deck.", cost: "$280" },
-              { title: "Storm Door Installation — Route 159 Corridor", desc: "New Larson storm door installed on front entry with closer and handle hardware.", cost: "$310" },
+              { title: "Settling Cracks in Drywall", desc: "Cracks patched, textured and painted to match the existing wall.", cost: "$150–$350" },
+              { title: "Deck Railing Repair", desc: "Loose posts re-secured and damaged balusters replaced, priced per section.", cost: "$200–$600" },
+              { title: "Storm Door Installation", desc: "New storm door hung and adjusted, with closer and handle. Price is for labor.", cost: "$200–$450" },
             ].map((project, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="text-[#ff5b00] font-bold text-2xl mb-2">{project.cost}</div>
@@ -179,7 +179,7 @@ export default function HandymanSwanseaIL() {
               </div>
             ))}
           </div>
-          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Prices shown are representative examples. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
+          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Typical price ranges. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
         </div>
       </section>
 

@@ -221,7 +221,7 @@ export default function GBPEdwardsville() {
       <LazyProjectGallery
         projects={edwardsvilleProjects}
         title="Recent Projects Near Edwardsville"
-        subtitle="Before-and-after results from homes in Edwardsville, Glen Carbon, and Collinsville."
+        subtitle="Before-and-after photos from our jobs across Metro East Illinois and the St. Louis area."
       />
 
       {/* Testimonials Section */}

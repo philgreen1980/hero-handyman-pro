@@ -200,11 +200,10 @@ export default function FenceRepairEdwardsville() {
 
         {/* Project Example */}
         <section className="mb-10 bg-green-50 border border-green-100 rounded-xl p-6">
-          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Recent Edwardsville Project: Storm Damage Fence Repair</h2>
-          <p className="text-gray-700 leading-relaxed mb-3">
-            After a late-spring storm in Edwardsville, a homeowner near the Troy Road corridor had three fence sections blown down and two posts snapped at ground level. We removed the damaged sections, dug out the broken posts, set four new 4x4 pressure-treated posts in concrete, and re-built the three fence sections with matching cedar boards. We also re-hung the gate that had been knocked off its posts. The entire repair was completed over two days — one day for post setting and one day for fence rebuilding after the concrete cured.
+          <h2 className="text-xl font-bold text-[#0b1220] mb-3">Typical Edwardsville Job: Storm Damage Fence Repair</h2>
+          <p className="text-gray-700 leading-relaxed">
+            Strong storms snap posts at ground level and take fence sections down with them. We clear the damaged sections, dig out the broken posts, set new pressure-treated posts in concrete, and rebuild the sections with matching boards. Plan on two visits so the concrete can cure.
           </p>
-          <p className="text-gray-600 text-sm italic">— Edwardsville, IL</p>
         </section>
 
         {/* Neighborhoods */}

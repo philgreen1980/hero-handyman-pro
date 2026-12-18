@@ -240,15 +240,15 @@ export default function HomeRepairService() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold mb-4 text-teal-700">Recent Project: St. Louis Drywall Repair After Pipe Leak</h3>
+              <h3 className="text-2xl font-bold mb-4 text-teal-700">Typical Job: Ceiling Repair After a Pipe Leak</h3>
               <p className="text-gray-700 mb-4">
-                A homeowner in St. Louis' Tower Grove neighborhood called us after a slow leak from an upstairs bathroom had damaged the dining room ceiling. By the time they discovered it, there was a 3-foot section of sagging, water-stained drywall.
+                A slow leak from an upstairs bathroom often shows up as a sagging, stained patch on the ceiling below.
               </p>
               <p className="text-gray-700 mb-4">
-                We cut out the damaged drywall, verified the plumber had fixed the leak, and installed new drywall with proper texture matching. The home was built in 1920, so we had to match the existing plaster texture—a skill that's harder to find these days. We also repaired and repainted the ceiling. Total cost: $850.
+                Once the plumbing is fixed, we cut out the damaged section, install new drywall, match the texture, and prime and paint. Homes built before about 1950 often have plaster, which takes more work to match.
               </p>
               <p className="text-gray-700 font-semibold">
-                Result: You can't tell there was ever damage. The ceiling looks perfect, and the homeowner avoided a $3,000+ quote from a contractor who wanted to replace the entire ceiling.
+                What it costs: ceiling repairs with water damage typically run $450 to $1,500+, depending on the size of the area and the texture.
               </p>
             </div>
 
@@ -323,39 +323,34 @@ export default function HomeRepairService() {
       {/* More Project Examples */}
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-gray-900">More Recent Home Repair Projects</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl">Real jobs completed by Hero Handyman Pro across Metro East Illinois and the Greater St. Louis area.</p>
+          <h2 className="text-3xl font-bold mb-3 text-gray-900">More Typical Home Repair Jobs</h2>
+          <p className="text-gray-600 mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
-                title: "Multi-Item Punch List — New Home",
-                desc: "A new homeowner in O'Fallon had a 14-item punch list from their home inspection: squeaky stair treads, a sticking back door, two cracked outlet covers, a loose towel bar, a dripping bathroom faucet, and several small drywall dings from the move. We completed all 14 items in a single 6-hour visit. The homeowner had been dreading the list for months — it was done before lunch."
+                title: "Punch List for a New Home",
+                desc: "Home inspections leave a list: sticking doors, cracked outlet covers, loose towel bars, dripping faucets, drywall dings. We work through the list in as few visits as we can."
               },
               {
-                city: "Edwardsville, IL",
-                title: "Water Damage Repair After Roof Leak",
-                desc: "An Edwardsville homeowner had a roof leak repaired by a roofer but was left with a 4-foot water-stained ceiling in the living room. The drywall had softened in one corner. We removed the damaged section, installed new drywall, matched the existing knockdown texture, and repainted the entire ceiling to eliminate the stain line. The repair was invisible after painting."
+                title: "Ceiling Repair After a Roof Leak",
+                desc: "Once the roof is fixed, we cut out the softened drywall, install new, match the texture, seal the stain and paint the ceiling."
               },
               {
-                city: "Belleville, IL",
-                title: "Aging Home Maintenance Day",
-                desc: "An older couple in Belleville needed help with a growing list of deferred maintenance: a loose handrail on the front steps, a bathroom door that wouldn't latch, a cracked window sill, two stuck double-hung windows, and a dripping kitchen faucet. We completed everything in one visit and also identified a small section of rotting fascia board they hadn't noticed — we repaired that too."
+                title: "Deferred Maintenance Day",
+                desc: "Loose handrails, doors that will not latch, stuck windows and dripping faucets can be handled together in one visit. If we spot something else, we show you before we touch it."
               },
               {
-                city: "Collinsville, IL",
-                title: "Rental Property Turnover Repairs",
-                desc: "A Collinsville landlord needed a rental unit turned over between tenants: patch 6 drywall holes, repaint two rooms, replace two interior door knobs, fix a running toilet, and reinstall a towel bar. We completed the full turnover in two days, and the landlord had the unit re-listed within the week."
+                title: "Rental Property Turnover",
+                desc: "Between tenants we patch and paint walls, replace door hardware, fix running toilets and re-mount towel bars so the unit is ready to list."
               },
               {
-                city: "Glen Carbon, IL",
-                title: "Seasonal Maintenance Package",
-                desc: "A Glen Carbon homeowner enrolled in our maintenance membership and scheduled a seasonal visit. We replaced weatherstripping on three exterior doors, caulked around two bathroom tubs, tightened all cabinet hinges, lubricated garage door hardware, and replaced a cracked light switch cover. Small things that add up to a well-maintained home."
+                title: "Seasonal Maintenance Visit",
+                desc: "New weatherstripping, fresh caulk around tubs, tightened cabinet hinges and lubricated garage door hardware. Small jobs that keep a home in good shape."
               },
             ].map((project, i) => (
               <div key={i} className="border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow bg-white">
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-gray-900 mb-3">{project.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{project.desc}</p>

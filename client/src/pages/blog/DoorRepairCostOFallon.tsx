@@ -138,7 +138,7 @@ export default function DoorRepairCostOFallon() {
             How Much Does Door Repair Cost in O'Fallon IL?
           </h1>
           <p className="text-[#e5e7eb] text-lg mb-6 max-w-2xl">
-            Sticking door? Broken hardware? Frame rot? This guide covers what O'Fallon homeowners actually pay for door repairs and replacements in 2026 — with real project examples and no fluff.
+            Sticking door? Broken hardware? Frame rot? This guide covers what O'Fallon homeowners can expect to pay for door repairs and replacements in 2026 — with typical jobs and no fluff.
           </p>
           <div className="flex flex-wrap gap-3 text-sm">
             {["Written by Phil Green, Owner", "30+ Years Experience", "Serving O'Fallon & Metro East IL"].map((b) => (
@@ -315,64 +315,30 @@ export default function DoorRepairCostOFallon() {
         </div>
       </section>
 
-      {/* Real Project Example */}
+      {/* Typical job */}
       <section className="py-14 px-6 bg-[#0b1220] text-white">
         <div className="max-w-[860px] mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold mb-8">Real O'Fallon Door Project: What It Actually Cost</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-8">What a Typical Front Door Replacement Includes</h2>
           <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="bg-[#ff5b00] rounded-full px-4 py-1 text-sm font-bold uppercase tracking-wide">Completed Job</div>
-              <span className="text-[#9ca3af] text-sm">O'Fallon, IL — Regency Park neighborhood</span>
-            </div>
-            <h3 className="text-xl font-bold mb-4">Front Entry Door Replacement + Storm Door Install</h3>
             <p className="text-[#e5e7eb] mb-6">
-              A homeowner near Scott Air Force Base contacted us about a front door that had become increasingly difficult to close and lock. The original door — installed in 1998 — had a rotted bottom rail, a frame that had shifted out of plumb due to foundation settling, and weatherstripping that had completely failed. The deadbolt would only engage about half the time.
+              Many O'Fallon front doors from the 1990s have a rotted bottom rail, a frame that has shifted as the house settled, and weatherstripping that no longer seals. The deadbolt gets hard to turn, and the door gets hard to close.
             </p>
-            <div className="grid md:grid-cols-2 gap-6 mb-6">
-              <div>
-                <h4 className="font-bold text-[#ff5b00] mb-3">Work Performed</h4>
-                <ul className="space-y-2 text-[#e5e7eb] text-sm">
-                  {[
-                    "Removed original door and rotted frame sections",
-                    "Installed new fiberglass entry door (owner-supplied)",
-                    "Shimmed and plumbed new frame",
-                    "Installed new deadbolt and lever handle set",
-                    "Added new threshold and weatherstripping",
-                    "Installed new aluminum storm door",
-                    "Painted exterior trim to match",
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-start gap-2">
-                      <CheckCircle className="h-4 w-4 text-[#ff5b00] flex-shrink-0 mt-0.5" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h4 className="font-bold text-[#ff5b00] mb-3">Cost Breakdown</h4>
-                <div className="space-y-2 text-sm">
-                  {[
-                    { item: "Frame repair & prep", cost: "$280" },
-                    { item: "Door installation (owner-supplied door)", cost: "$350" },
-                    { item: "Hardware (deadbolt + lever set)", cost: "$145" },
-                    { item: "Threshold + weatherstripping", cost: "$95" },
-                    { item: "Storm door installation", cost: "$275" },
-                    { item: "Trim painting", cost: "$120" },
-                  ].map((row, i) => (
-                    <div key={i} className="flex justify-between border-b border-white/10 pb-2">
-                      <span className="text-[#e5e7eb]">{row.item}</span>
-                      <span className="font-bold text-white">{row.cost}</span>
-                    </div>
-                  ))}
-                  <div className="flex justify-between pt-2">
-                    <span className="font-bold text-[#ff5b00]">Total</span>
-                    <span className="font-bold text-[#ff5b00] text-lg">$1,265</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p className="text-[#9ca3af] text-sm italic">
-              Note: The homeowner supplied the fiberglass door ($650 from Home Depot), which is not included in the labor/materials total above. Full project cost including the door: ~$1,915.
+            <ul className="space-y-2 text-[#e5e7eb] text-sm mb-6">
+              {[
+                "Removing the old door and any rotted frame sections",
+                "Setting the new door and frame plumb and square",
+                "Installing the deadbolt and handle set",
+                "Adding a new threshold and weatherstripping",
+                "Painting the exterior trim to match, if needed",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <CheckCircle className="h-4 w-4 text-[#ff5b00] flex-shrink-0 mt-0.5" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="text-[#e5e7eb]">
+              <strong className="text-white">Typical price: $800 – $2,500+</strong>, depending on the door you choose and how much of the frame needs repair. Adding a storm door typically costs $200–$450 in labor.
             </p>
           </div>
         </div>

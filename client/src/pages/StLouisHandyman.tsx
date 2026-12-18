@@ -70,7 +70,7 @@ export default function StLouisHandyman() {
     },
     {
       question: "Do you offer a warranty on your work?",
-      answer: "Yes. All our labor comes with a workmanship warranty. If something we repaired fails due to our workmanship within the warranty period, we come back and fix it at no charge. Specific warranty terms are provided in writing with each estimate."
+      answer: "Yes. We offer a lifetime labor warranty on all completed projects. If something fails because of our workmanship, we come back and fix it at no charge. Normal wear and tear and damage caused by others are not covered, and materials carry the manufacturer's warranty."
     }
   ];
 

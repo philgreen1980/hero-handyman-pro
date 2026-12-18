@@ -13,18 +13,18 @@ const ofallonProjects: ProjectPair[] = [
   {
     beforeSrc: "/images/drywall-before-stlouis.webp",
     afterSrc: "/images/drywall-after-stlouis.webp",
-    beforeAlt: "Water-damaged ceiling with large brown stain and cracked drywall – O'Fallon IL area",
-    afterAlt: "Repaired and freshly painted ceiling, smooth and stain-free – O'Fallon IL area",
+    beforeAlt: "Water-damaged ceiling with large brown stain and cracked drywall – St. Louis MO",
+    afterAlt: "Repaired and freshly painted ceiling, smooth and stain-free – St. Louis MO",
     caption: "Water-damaged ceiling drywall repair",
-    city: "O'Fallon, IL",
+    city: "St. Louis, MO",
   },
   {
     beforeSrc: "/images/door-before-stcharles.webp",
     afterSrc: "/images/door-after-stcharles.webp",
-    beforeAlt: "Old damaged front door with peeling paint and torn weatherstripping – O'Fallon IL area",
-    afterAlt: "New navy blue fiberglass front door with sidelights installed – O'Fallon IL area",
+    beforeAlt: "Old damaged front door with peeling paint and torn weatherstripping – St. Charles MO",
+    afterAlt: "New navy blue fiberglass front door with sidelights installed – St. Charles MO",
     caption: "Front door replacement",
-    city: "O'Fallon, IL",
+    city: "St. Charles, MO",
   },
   {
     beforeSrc: "/images/carpentry-before-belleville.webp",
@@ -220,8 +220,8 @@ export default function GBPOFallon() {
       {/* Before/After Project Gallery */}
       <LazyProjectGallery
         projects={ofallonProjects}
-        title="Recent Projects Near O'Fallon"
-        subtitle="Before-and-after results from homes in O'Fallon, Belleville, and surrounding communities."
+        title="Some of Our Work"
+        subtitle="Before-and-after photos from our jobs across Metro East Illinois and the St. Louis area."
       />
 
       {/* Testimonials Section */}

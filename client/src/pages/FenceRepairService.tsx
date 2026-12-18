@@ -194,39 +194,34 @@ export default function FenceRepairService() {
       {/* Project Examples */}
       <section className="py-16 px-6 bg-[#f9fafb]">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-[#0b1220]">Recent Fence Repair Projects</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl">Real fence repairs completed by Hero Handyman Pro across Metro East Illinois.</p>
+          <h2 className="text-3xl font-bold mb-3 text-[#0b1220]">Typical Fence Repair Jobs</h2>
+          <p className="text-gray-600 mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
-                title: "3 Leaning Posts & Gate Repair",
-                desc: "A homeowner in O'Fallon had three privacy fence posts that had rotted at the base and were leaning significantly after a wet spring. The gate had also dropped and was dragging on the ground. We sistered new pressure-treated posts alongside the rotted ones, set them in concrete, removed the old posts, re-attached the fence boards, and re-hung the gate with new heavy-duty hinges and a self-closing latch. The fence line is now plumb and the gate swings and latches correctly."
+                title: "Leaning Posts & Gate Repair",
+                desc: "Posts rot at ground level and start to lean. We set new pressure-treated posts in concrete, re-attach the fence boards, and re-hang the gate so it swings and latches."
               },
               {
-                city: "Edwardsville, IL",
-                title: "Storm Damage — Full Section Replacement",
-                desc: "A severe thunderstorm pushed over an 18-foot section of a 6-foot privacy fence in Edwardsville. Two posts had snapped at grade and the fence boards were scattered across the yard. We removed the debris, extracted the broken post stumps, set two new posts in concrete, and installed new fence boards to match the existing cedar fence. The repair was completed within 48 hours of the storm."
+                title: "Storm Damage — Section Replacement",
+                desc: "We clear the debris, remove the broken post stumps, set new posts in concrete and rebuild the section to match the fence that is still standing."
               },
               {
-                city: "Belleville, IL",
                 title: "Vinyl Fence Panel Replacement",
-                desc: "A Belleville homeowner had two vinyl fence panels that had cracked after a vehicle backed into the fence. We sourced matching white vinyl panels and posts from the original manufacturer, removed the damaged sections, and installed the new panels. The repair blended seamlessly with the existing fence. Vinyl fence repairs require sourcing exact-match components — we have supplier relationships that make this possible."
+                desc: "Cracked vinyl panels have to be replaced with a matching profile. We identify the fence style, source the closest match available and swap the damaged panels."
               },
               {
-                city: "Collinsville, IL",
                 title: "Sagging Gate Rebuild",
-                desc: "A wood gate in Collinsville had been sagging for years — the original builder hadn't installed diagonal bracing, so the gate had racked over time. We removed the gate, rebuilt it with a proper diagonal tension rod, replaced the failing hinges with heavy-duty strap hinges, and re-hung it with a self-closing spring. The homeowner had been lifting the gate to open it for two years. Now it swings freely and latches on its own."
+                desc: "Gates without diagonal bracing sag over time. We rebuild or brace the gate, replace worn hinges with heavy-duty ones and re-hang it square."
               },
               {
-                city: "Glen Carbon, IL",
                 title: "Fence Staining & Sealing",
-                desc: "A Glen Carbon homeowner had a 10-year-old cedar fence that had never been stained. The wood was gray and weathered but structurally sound. We pressure-washed the fence, let it dry for 48 hours, replaced three cracked boards, and applied a semi-transparent cedar stain with UV protection. The fence looks like new and should last another 10+ years with periodic re-staining."
+                desc: "We wash the fence, let it dry, replace cracked boards and apply a stain with UV protection. Gray, weathered cedar is often still sound."
               },
             ].map((project, i) => (
               <div key={i} className="border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow bg-white">
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="text-xs font-semibold text-[#ff5b00] uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-[#ff5b00] uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-[#0b1220] mb-3">{project.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{project.desc}</p>

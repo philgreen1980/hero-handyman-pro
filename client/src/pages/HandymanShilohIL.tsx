@@ -234,18 +234,18 @@ export default function HandymanShilohIL() {
         </div>
       </section>
 
-      {/* Real Project Examples */}
+      {/* Typical jobs and prices */}
       <section className="py-16 px-6 bg-white border-t border-[#e5e7eb]">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Recent Project Examples in Shiloh, IL</h2>
-            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">Real jobs, real prices. Here's what recent work has looked like for Shiloh homeowners.</p>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-3">Typical Jobs and Prices in Shiloh, IL</h2>
+            <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">What Shiloh homeowners can expect to pay for common repairs.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Deck Board Replacement near Frank Scott Pkwy", desc: "16 deck boards replaced on 2003-built home, boards sanded and stained to match existing finish.", cost: "$560" },
-              { title: "Drywall Settling Crack — Shiloh Subdivision", desc: "Two settling cracks in hallway of 1998 home, patched, textured, and painted to match.", cost: "$185" },
-              { title: "Builder-Grade Door Replacement", desc: "Entry door replaced with steel insulated unit near Scott AFB corridor — new hardware and weatherstripping included.", cost: "$650" },
+              { title: "Deck Board Replacement", desc: "Worn or rotted deck boards replaced and fastened to sound framing.", cost: "$300–$800" },
+              { title: "Settling Cracks in Drywall", desc: "Cracks patched, textured and painted to match the existing wall.", cost: "$150–$350" },
+              { title: "Entry Door Replacement", desc: "Old door and frame replaced with a new insulated unit, including hardware and weatherstripping.", cost: "$800–$2,500+" },
             ].map((project, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="text-[#ff5b00] font-bold text-2xl mb-2">{project.cost}</div>
@@ -254,7 +254,7 @@ export default function HandymanShilohIL() {
               </div>
             ))}
           </div>
-          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Prices shown are representative examples. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
+          <p className="text-center text-[#4b5563] mt-6 text-sm italic">*Typical price ranges. Actual cost depends on scope, materials, and access. Free estimates always provided before work begins.</p>
         </div>
       </section>
 

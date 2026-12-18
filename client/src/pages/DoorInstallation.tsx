@@ -307,40 +307,35 @@ export default function DoorInstallation() {
       {/* Project Examples */}
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-gray-900">Recent Door Projects</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl">Real door installations and repairs completed by Hero Handyman Pro across Metro East Illinois and West St. Louis County.</p>
+          <h2 className="text-3xl font-bold mb-3 text-gray-900">Typical Door Jobs</h2>
+          <p className="text-gray-600 mb-10 max-w-2xl">These are typical examples of the work we do, not specific customers. Your price depends on size, materials and access.</p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                city: "O'Fallon, IL",
                 title: "Front Door Replacement",
-                desc: "A homeowner near downtown O'Fallon had a 25-year-old fiberglass entry door that had delaminated at the bottom and no longer sealed properly. We removed the old door and frame, installed a new pre-hung steel entry door with a multi-point lock system, shimmed the frame plumb in an out-of-square opening, installed new weatherstripping and threshold, and painted the exterior to match the trim. The homeowner reported a noticeable improvement in energy efficiency."
+                desc: "We remove the old door and frame, set a new pre-hung unit plumb and square, and install new weatherstripping, threshold and hardware. Out-of-square openings are common in older homes and take extra shimming."
               },
               {
-                city: "Edwardsville, IL",
                 title: "Sticking Interior Doors",
-                desc: "An Edwardsville homeowner had 4 interior doors that had started sticking after a wet spring — common in older homes with solid wood doors that swell seasonally. We planed each door on the binding edge, re-hung two that had dropped on their hinges, and adjusted the strike plates. All four doors now open and close smoothly through seasonal changes."
+                desc: "Doors swell in humid months and drop as hinges loosen. We re-hang or plane the door as needed and adjust the strike plate so it closes cleanly all year."
               },
               {
-                city: "Swansea, IL",
                 title: "Sliding Patio Door Repair",
-                desc: "A Swansea homeowner had a sliding patio door that had jumped its track and wouldn't slide properly. We removed the door panel, replaced the worn roller assemblies, cleaned and lubricated the track, and re-hung the door with proper tension adjustment. We also replaced the worn weatherstripping along the door bottom. The door now slides smoothly and seals completely."
+                desc: "A slider that drags usually needs new rollers and a clean track, not a new door. We also replace worn weatherstripping so it seals."
               },
               {
-                city: "Belleville, IL",
                 title: "Storm Door Installation",
-                desc: "A Belleville homeowner wanted a full-view storm door installed on their front entry to improve ventilation and protect the main door. We installed a retractable screen storm door, shimmed the frame for a plumb fit, adjusted the door closer for proper tension, and installed the latch hardware. The installation took about 3 hours and the homeowner was delighted with the result."
+                desc: "We square the frame, hang the storm door, and adjust the closer and latch so it shuts firmly without slamming."
               },
               {
-                city: "Collinsville, IL",
                 title: "Garage Entry Door Replacement",
-                desc: "A Collinsville homeowner needed to replace a hollow-core door between the garage and living space with a fire-rated solid-core door — required by code when an attached garage opens directly into the home. We installed a 20-minute fire-rated solid-core door with self-closing hinges and a proper fire-rated frame, bringing the home into compliance and significantly improving security between the garage and living area."
+                desc: "The door between an attached garage and the house usually has to meet fire-rating rules. We install a rated door and frame with self-closing hinges where code calls for them."
               },
             ].map((project, i) => (
               <div key={i} className="border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-2 mb-3">
                   <MapPin className="w-4 h-4 text-teal-600" />
-                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">{project.city}</span>
+                  <span className="text-xs font-semibold text-teal-700 uppercase tracking-wide">Typical job</span>
                 </div>
                 <h3 className="font-bold text-gray-900 mb-3">{project.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{project.desc}</p>

@@ -326,14 +326,14 @@ export default function DrywallRepairCostOFallon() {
           </p>
         </section>
 
-        {/* Real Project Example */}
+        {/* Typical job */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">Real Drywall Repair Project in O'Fallon</h2>
+          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">What a Typical O'Fallon Ceiling Repair Includes</h2>
           <div className="bg-[#0b1220] text-white rounded-xl p-6">
             <p className="text-gray-300 leading-relaxed mb-4">
-              Recently, Hero Handyman Pro repaired a water-damaged ceiling for a homeowner in O'Fallon after a second-floor plumbing leak caused staining, cracking, and sagging drywall.
+              A second-floor plumbing leak often leaves stained, cracked or sagging drywall on the ceiling below.
             </p>
-            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The project included:</p>
+            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The work usually includes:</p>
             <ul className="space-y-2">
               {["Removing damaged drywall", "Moisture inspection", "Texture matching", "Priming and repainting"].map((step) => (
                 <li key={step} className="flex items-center gap-2 text-sm text-gray-200">
@@ -343,7 +343,7 @@ export default function DrywallRepairCostOFallon() {
               ))}
             </ul>
             <p className="text-gray-300 text-sm mt-4 italic">
-              The homeowner was able to avoid a much larger replacement by addressing the issue early.
+              Dealing with it early can prevent a much larger replacement.
             </p>
           </div>
         </section>

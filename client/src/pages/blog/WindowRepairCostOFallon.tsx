@@ -10,7 +10,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How Much Does Window Repair Cost in O'Fallon IL?",
-  "description": "Window repair cost guide for O'Fallon, IL homeowners. Covers foggy glass, failed seals, broken hardware, sash replacement, and full window replacement — with local pricing and real project examples.",
+  "description": "Window repair cost guide for O'Fallon, IL homeowners. Covers foggy glass, failed seals, broken hardware, sash replacement, and full window replacement — with local pricing and typical jobs.",
   "datePublished": "2026-05-31",
   "dateModified": "2026-05-31",
   "author": {
@@ -342,20 +342,19 @@ export default function WindowRepairCostOFallon() {
           </p>
         </section>
 
-        {/* Real Project Example */}
+        {/* Typical job */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">Real Window Repair Project in O'Fallon</h2>
+          <h2 className="text-2xl font-bold text-[#0b1220] mb-4">What a Typical O'Fallon Window Repair Includes</h2>
           <div className="bg-[#0b1220] text-white rounded-xl p-6">
             <p className="text-gray-300 leading-relaxed mb-4">
-              Recently, Hero Handyman Pro helped a homeowner in O'Fallon's Hartmann Estates neighborhood address three windows that had become foggy and one that would no longer stay open. The home was built in 2001 with original double-pane vinyl windows.
+              Many O'Fallon homes built around 2000 still have their original double-pane vinyl windows. After 20-plus years, panes turn foggy, balance springs wear out and windows stop staying open.
             </p>
-            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The project included:</p>
+            <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The work usually includes:</p>
             <ul className="space-y-2">
               {[
-                "Replacing three failed insulated glass units (IGUs) — foggy panes cleared immediately",
-                "Replacing two worn balance springs on the window that wouldn't stay open",
-                "Refreshing weatherstripping on two additional windows showing early draft issues",
-                "Resealing exterior caulk around all four windows to prevent future moisture intrusion"
+                "Replacing failed insulated glass units (IGUs) to clear foggy panes: typically $200–$600",
+                "Replacing worn balance springs, locks or weatherstripping: typically $75–$250",
+                "Resealing exterior caulk to keep moisture out"
               ].map((step) => (
                 <li key={step} className="flex items-center gap-2 text-sm text-gray-200">
                   <CheckCircle className="h-4 w-4 text-[#0f766e] shrink-0" />
@@ -363,26 +362,6 @@ export default function WindowRepairCostOFallon() {
                 </li>
               ))}
             </ul>
-            <div className="mt-5 pt-4 border-t border-white/10">
-              <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">Project Cost Breakdown</p>
-              <div className="grid sm:grid-cols-2 gap-2 text-sm text-gray-300">
-                {[
-                  ["3 IGU replacements", "$480"],
-                  ["2 balance spring replacements", "$110"],
-                  ["Weatherstripping (2 windows)", "$90"],
-                  ["Exterior caulk and seal", "$75"],
-                  ["Total", "$755"],
-                ].map(([item, cost]) => (
-                  <div key={item} className={`flex justify-between px-3 py-1.5 rounded ${item === "Total" ? "bg-white/10 font-bold text-white" : ""}`}>
-                    <span>{item}</span>
-                    <span>{cost}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-            <p className="text-gray-300 text-sm mt-4 italic">
-              The homeowner avoided replacing all four windows (estimated at $3,200–$4,800) by addressing only the failed components. The repairs were completed in one day.
-            </p>
           </div>
         </section>
 
