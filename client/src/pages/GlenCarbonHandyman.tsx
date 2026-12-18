@@ -49,7 +49,7 @@ export default function GlenCarbonHandyman() {
   const faqs = [
     {
       question: "Do you provide free estimates in Glen Carbon?",
-      answer: "Yes, we provide clear, detailed estimates at no charge. Many projects can be estimated from photos sent via text or email. There's no obligation and no pressure."
+      answer: "Yes. Call us at 800-741-6056 or fill out the contact form. We can do a free video assessment, or come out to see the work in person. A $69 refundable deposit holds an on-site visit. It comes off your job if you hire us, and we refund it if you don't."
     },
     {
       question: "How quickly can you start my project in Glen Carbon?",

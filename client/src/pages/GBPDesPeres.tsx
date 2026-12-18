@@ -483,7 +483,7 @@ export default function GBPDesPeres() {
           },
           {
             question: "Do you offer free estimates for West St. Louis projects?",
-            answer: "Absolutely. We provide free, no-obligation estimates for all projects in West St. Louis County. Call us at (314) 931-3732 or fill out our contact form and we will schedule a convenient time to assess your project."
+            answer: "Yes. Call us at (314) 931-3732 or fill out the contact form. We can do a free video assessment, or come out to see the work in person. A $69 refundable deposit holds an on-site visit. It comes off your job if you hire us, and we refund it if you don't."
           },
           {
             question: "Are you insured and bonded to work in West St. Louis County?",
