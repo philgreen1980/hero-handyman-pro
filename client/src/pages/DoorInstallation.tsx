@@ -378,7 +378,7 @@ export default function DoorInstallation() {
               { title: "Proper Shimming & Leveling", desc: "Every door is set plumb and level regardless of how out-of-square the opening is." },
               { title: "Weatherstripping Included", desc: "We install or replace weatherstripping on all exterior doors for a tight, energy-efficient seal." },
               { title: "Hardware Installation", desc: "Locksets, deadbolts, hinges, and handles installed and adjusted correctly — no rattling, no misalignment." },
-              { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises, no middlemen." },
+              { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
               { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices after the job." },
               { title: "Same-Day Availability", desc: "Need it fixed fast? We offer same-day and next-day appointments for urgent door repairs." },
             ].map((item, i) => (
@@ -429,7 +429,7 @@ export default function DoorInstallation() {
                 <Link href="/blog/common-home-repairs-after-winter-illinois/"><span className="text-teal-700 hover:underline cursor-pointer">Most Common Home Repairs After Winter</span></Link>
                 <Link href="/blog/home-maintenance-tips-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">Home Maintenance Tips for Metro East IL</span></Link>
                 <Link href="/blog/2026-handyman-costs-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">2026 Handyman Costs in Metro East IL</span></Link>
-                <Link href="/projects/"><span className="text-teal-700 hover:underline cursor-pointer">View Completed Projects</span></Link>
+                <Link href="/reviews/"><span className="text-teal-700 hover:underline cursor-pointer">Read Customer Reviews</span></Link>
               </div>
             </div>
           </div>

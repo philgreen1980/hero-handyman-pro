@@ -107,7 +107,7 @@ export default function DoorInstallationBallwin() {
                 Ballwin is one of St. Louis County's most established West County communities, with a housing stock that spans several decades. Homes along Kehrs Mill Road and near the Ballwin Athletic Complex tend to be 1980s–1990s construction where original exterior doors are reaching the end of their service life. Newer subdivisions off Clayton Road have more recent builds where interior door upgrades are the more common request.
               </p>
               <p className="text-gray-600 mb-6">
-                Phil has been installing and repairing doors in Ballwin and West County for over 35 years. He does the work himself — no subcontractors — and takes the time to ensure every door is plumb, properly shimmed, and sealed before he leaves.
+                Phil has been installing and repairing doors in Ballwin and West County for over 35 years. Our own technicians do the work and make sure every door is plumb, properly shimmed, and sealed before they leave.
               </p>
               <div className="space-y-3">
                 {[

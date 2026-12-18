@@ -383,36 +383,6 @@ export default function VAHomeModifications() {
           </div>
         </section>
 
-        {/* ══ 6. SOCIAL PROOF ══════════════════════════════════════════════════ */}
-        <section className="py-16 px-6 bg-white">
-          <div className="max-w-[1120px] mx-auto">
-            <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">What Veterans & Families Are Saying</h2>
-              <div className="flex justify-center gap-1 text-amber-400 mt-2">
-                {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
-              </div>
-            </div>
-            <div className="grid md:grid-cols-3 gap-6">
-              {[
-                { name: "Robert H.", loc: "O'Fallon, IL", text: "They handled everything — the estimate, the VA paperwork coordination, and the installation. My wife can finally use our bathroom safely. Can't thank them enough." },
-                { name: "Linda M.", loc: "Edwardsville, IL", text: "My father is a Vietnam vet and needed a wheelchair ramp. Hero Handyman Pro was professional, fast, and genuinely cared. The ramp was done in one day." },
-                { name: "James T.", loc: "St. Louis, MO", text: "I was overwhelmed by the VA process. They walked me through everything and had a VA-ready estimate ready within two days. Highly recommend." },
-              ].map((r, i) => (
-                <div key={i} className="bg-gray-50 border border-gray-200 rounded-xl p-6">
-                  <div className="flex gap-1 text-amber-400 mb-3">
-                    {[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 fill-current" />)}
-                  </div>
-                  <p className="text-gray-700 italic mb-4">"{r.text}"</p>
-                  <div>
-                    <div className="font-bold text-gray-800">{r.name}</div>
-                    <div className="text-sm text-gray-400">{r.loc}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* ══ 7. STRONG CTA ════════════════════════════════════════════════════ */}
         <section className="py-16 px-6 bg-teal-700 text-white">
           <div className="max-w-[1120px] mx-auto text-center">

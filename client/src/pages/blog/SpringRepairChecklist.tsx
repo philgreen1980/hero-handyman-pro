@@ -332,7 +332,7 @@ export default function SpringRepairChecklist() {
                   { label: "Exterior Carpentry", href: "/carpentry-services/" },
                   { label: "Home Repair Service Packages", href: "/handyman-services/" },
                   { label: "Hero Membership Club", href: "/membership/" },
-                  { label: "View Completed Projects", href: "/projects/" },
+                  { label: "Read Customer Reviews", href: "/reviews/" },
                 ].map((link) => (
                   <Link key={link.href} href={link.href}>
                     <span className="block text-[#ff5b00] hover:underline text-sm font-medium py-1">→ {link.label}</span>

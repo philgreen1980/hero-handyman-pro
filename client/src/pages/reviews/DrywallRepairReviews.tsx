@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Star, Quote, Phone, ArrowLeft, CheckCircle } from "lucide-react";
@@ -5,56 +6,9 @@ import SEO from "@/components/SEO";
 import { trackPhoneClick, trackCTAClick } from "@/lib/analytics";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
-const reviews = [
-  {
-    name: "Karen B.",
-    location: "Edwardsville, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Water-damaged ceiling drywall repair",
-    review: "We had a slow roof leak that damaged about a 3-foot section of our bedroom ceiling — the drywall was soft and the texture was completely gone. Phil removed the damaged section, replaced it, and texture-matched it so well I genuinely cannot tell where the repair is. He also checked the surrounding area for moisture before closing it up, which I really appreciated."
-  },
-  {
-    name: "Tom H.",
-    location: "O'Fallon, IL",
-    rating: 5,
-    date: "February 2026",
-    project: "Multiple drywall holes from door handles",
-    review: "Three different rooms had door-handle holes in the drywall — the kind that build up over years of kids and pets. Phil patched all three in one visit, matched the orange-peel texture on two walls and the smooth finish on the third. You'd never know they were there. Very efficient, very clean."
-  },
-  {
-    name: "Susan L.",
-    location: "Belleville, IL",
-    rating: 5,
-    date: "January 2026",
-    project: "Drywall crack repair along ceiling line",
-    review: "We had a long hairline crack running along the ceiling-to-wall joint in our living room — classic settling crack in an older home. Phil taped, mudded, and feathered it out beautifully. He was honest that it might crack again slightly over time as the house continues to settle, but explained what to watch for. Appreciated the transparency."
-  },
-  {
-    name: "David M.",
-    location: "Collinsville, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Drywall repair after plumbing access",
-    review: "Our plumber had to cut into the wall to fix a pipe and left a 12-inch square hole. Phil came out, patched it with a proper backing board, mudded, sanded, and matched the texture. The repair is completely invisible. He also touched up the paint on the surrounding area so the patch didn't stand out. Excellent work."
-  },
-  {
-    name: "Linda P.",
-    location: "Glen Carbon, IL",
-    rating: 5,
-    date: "February 2026",
-    project: "Basement drywall repair after minor flooding",
-    review: "After a heavy rain, we had water come in along the basement wall and damage about 4 feet of drywall at the base. Phil removed the wet section, let it dry, treated the area, and installed new moisture-resistant drywall. He also recommended we seal the exterior crack before winter — good advice that saved us from a repeat."
-  },
-  {
-    name: "Mark T.",
-    location: "St. Charles, MO",
-    rating: 5,
-    date: "January 2026",
-    project: "Drywall repair after TV mount removal",
-    review: "We removed a large wall-mounted TV and the mounting hardware left four large anchor holes and some torn paper facing. Phil filled, sanded, and texture-matched the entire area. He also repainted the section so it blended with the existing wall color. Looks completely original. Quick, professional, and reasonably priced."
-  },
-];export default function DrywallRepairReviews() {
+const reviews = [g.jennyPenrod, g.erikShannon, g.michaelRuzick, g.tomBrinker, g.joshuaSindel];
+
+export default function DrywallRepairReviews() {
   const seo = useSeoRoute();
   return (
     <div className="min-h-screen bg-white">
@@ -73,7 +27,7 @@ const reviews = [
               Drywall Repair Reviews — St. Louis & Metro East
             </h1>
             <p className="text-xl text-slate-200 mb-8">
-              Real reviews from homeowners who trusted Hero Handyman Pro with drywall patching, water damage repair, texture matching, and ceiling repairs across Metro East Illinois and Greater St. Louis.
+              Reviews from our Google profiles, in our customers' own words.
             </p>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex">
@@ -105,14 +59,14 @@ const reviews = [
           <div className="grid gap-8">
             {reviews.map((review, index) => (
               <div key={index} className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-slate-700 transition-colors">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{review.name}</h3>
-                    <p className="text-gray-600">{review.location}</p>
+                    <p className="text-gray-600">Google review, {review.profile} profile</p>
                   </div>
                   <div className="flex flex-col items-end">
                     <div className="flex mb-1">
-                      {[...Array(review.rating)].map((_, i) => (
+                      {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 fill-orange-500 text-orange-500" />
                       ))}
                     </div>
@@ -124,7 +78,7 @@ const reviews = [
                 </div>
                 <div className="relative">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-slate-200" />
-                  <p className="text-gray-700 leading-relaxed pl-6">{review.review}</p>
+                  <p className="text-gray-700 leading-relaxed pl-6">{review.text}</p>
                 </div>
               </div>
             ))}
@@ -159,7 +113,7 @@ const reviews = [
         <div className="container max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for your project? Get a free quote in 24 hrs.</h2>
           <p className="text-xl text-slate-200 mb-8">
-            Join 28 satisfied homeowners who trusted Hero Handyman Pro with their drywall repair.
+            Tell us what you need. We'll give you a clear, firm price before any work starts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/booking/">

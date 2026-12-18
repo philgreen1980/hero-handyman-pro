@@ -420,7 +420,7 @@ export default function DoorRepairCostOFallon() {
               { title: "Small jobs welcome", desc: "A sticking door is worth fixing. We don't require a minimum job size or bundle unnecessary work." },
               { title: "Same-day availability for urgent issues", desc: "If your exterior door won't close or lock, we prioritize getting there. Call 800-741-6056 to check availability." },
               { title: "Insured & bonded in Illinois", desc: "Fully insured and bonded in IL and MO. Proof of insurance available on request." },
-              { title: "15% off with Hero Membership", desc: "Members save on every job. A single door repair can pay for the annual membership fee." },
+              { title: "15% off labor with Hero Membership", desc: "Members save 15% on labor for every job. The membership covers its cost after about $650 of labor in a year." },
             ].map((item, i) => (
               <div key={i} className="flex gap-3 p-5 bg-white rounded-xl border border-[#e5e7eb]">
                 <CheckCircle className="h-5 w-5 text-[#ff5b00] flex-shrink-0 mt-0.5" />

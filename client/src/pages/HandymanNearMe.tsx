@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Phone, MapPin, Check, Star, Shield, Clock, Wrench, Home, DoorOpen, Hammer } from "lucide-react";
@@ -189,19 +190,19 @@ export default function HandymanNearMe() {
               <div className="flex gap-1 mb-4">
                 {[1,2,3,4,5].map(s => <Star key={s} className="h-5 w-5 text-[#ff5b00] fill-[#ff5b00]" />)}
               </div>
-              <p className="text-[#374151] italic text-lg mb-6">"Phil showed up on time, fixed our drywall and installed a new door in one visit. The repair is completely invisible. We've already recommended Hero Handyman Pro to three neighbors."</p>
+              <p className="text-[#374151] italic text-lg mb-6">"{g.jasonKempf.text}"</p>
               <div>
-                <p className="font-bold text-[#0b1220]">Sarah M.</p>
-                <p className="text-[#6b7280] text-sm">Edwardsville, IL</p>
+                <p className="font-bold text-[#0b1220]">{g.jasonKempf.name}</p>
+                <p className="text-[#6b7280] text-sm">Google review, {g.jasonKempf.date}</p>
               </div>
               <hr className="my-6 border-[#e5e7eb]" />
               <div className="flex gap-1 mb-4">
                 {[1,2,3,4,5].map(s => <Star key={s} className="h-5 w-5 text-[#ff5b00] fill-[#ff5b00]" />)}
               </div>
-              <p className="text-[#374151] italic text-lg mb-6">"Finally a handyman who shows up when he says he will. Fixed our deck boards and replaced a door frame in one afternoon. Fair price, clean work."</p>
+              <p className="text-[#374151] italic text-lg mb-6">"{g.cBrown.text}"</p>
               <div>
-                <p className="font-bold text-[#0b1220]">James R.</p>
-                <p className="text-[#6b7280] text-sm">O'Fallon, IL</p>
+                <p className="font-bold text-[#0b1220]">{g.cBrown.name}</p>
+                <p className="text-[#6b7280] text-sm">Google review, {g.cBrown.date}</p>
               </div>
             </div>
           </div>

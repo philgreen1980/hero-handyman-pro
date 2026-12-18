@@ -45,14 +45,14 @@ export default function Membership() {
     },
     {
       icon: <DollarSign className="w-5 h-5" />,
-      title: "15% Discount on All Services",
-      description: "Save on every repair and project"
+      title: "15% Off Labor",
+      description: "Save on labor for every repair and project"
     },
 
     {
       icon: <Shield className="w-5 h-5" />,
-      title: "No Scheduling Fees",
-      description: "Save $79 per call - included with membership"
+      title: "No Deposit to Book a Visit",
+      description: "Members skip the $69 refundable deposit for on-site visits"
     },
     {
       icon: <Gift className="w-5 h-5" />,
@@ -137,22 +137,18 @@ export default function Membership() {
                   <span className="text-2xl font-bold text-teal-700">$97</span>
                 </div>
                 <div className="flex justify-between items-center pb-4 border-b">
-                  <span className="text-lg">Scheduling fees saved (3 calls/year @ $79 each)</span>
-                  <span className="text-2xl font-bold text-green-600">+$237</span>
-                </div>
-                <div className="flex justify-between items-center pb-4 border-b">
-                  <span className="text-lg">15% discount on services ($2,000/year avg)</span>
+                  <span className="text-lg">15% off $2,000 of labor</span>
                   <span className="text-2xl font-bold text-green-600">+$300</span>
                 </div>
                 <div className="flex justify-between items-center pt-4 bg-teal-50 -mx-8 px-8 py-6 -mb-8">
-                  <span className="text-xl font-bold">Total Annual Savings</span>
-                  <span className="text-3xl font-bold text-green-600">$440+</span>
+                  <span className="text-xl font-bold">Savings after membership cost</span>
+                  <span className="text-3xl font-bold text-green-600">$203</span>
                 </div>
               </div>
             </CardContent>
           </Card>
           <p className="text-center text-gray-600 mt-6">
-            *Based on average homeowner usage. Your savings may vary.
+            Example only. At 15% off labor, the membership covers its cost after about $650 of labor in a year.
           </p>
         </div>
       </section>
@@ -292,7 +288,7 @@ export default function Membership() {
               <CardContent className="p-6">
                 <h3 className="font-bold text-lg mb-2">How does the membership work?</h3>
                 <p className="text-gray-600">
-                  Pay $97 once per year and enjoy priority scheduling, 15% off all services, no scheduling fees, 
+                  Pay $97 once per year and enjoy priority scheduling, 15% off labor, no deposit to book a visit, 
                   and exclusive member benefits. Your membership activates immediately upon payment.
                 </p>
               </CardContent>
@@ -312,8 +308,8 @@ export default function Membership() {
               <CardContent className="p-6">
                 <h3 className="font-bold text-lg mb-2">What services are included?</h3>
                 <p className="text-gray-600">
-                  All our handyman services qualify for the 15% discount: deck repair, door installation, 
-                  drywall repair, bathroom remodeling, window installation, and more. Large projects over $5,000 
+                  The 15% discount applies to labor on all our handyman services: deck repair, door installation, 
+                  drywall repair, bathroom remodeling, window installation, and more. Materials are not discounted. Large projects over $5,000 
                   receive a custom discount quote.
                 </p>
               </CardContent>
@@ -331,68 +327,11 @@ export default function Membership() {
         </div>
       </section>
 
-      {/* Trust Signals */}
-      <section className="py-16 px-6 bg-white">
-        <div className="container max-w-[1120px] mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-            What Our Members Say
-          </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <Card className="border-2 border-gray-200">
-              <CardContent className="p-6">
-                <div className="flex gap-1 text-orange-500 mb-4">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <Star key={star} className="w-5 h-5 fill-current" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4">
-                  "The membership has already paid for itself! I've used them three times this year and the 15% discount 
-                  plus no scheduling fees saved me over $400."
-                </p>
-                <div className="font-semibold">Jennifer M.</div>
-                <div className="text-sm text-gray-500">O'Fallon, IL</div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 border-gray-200">
-              <CardContent className="p-6">
-                <div className="flex gap-1 text-orange-500 mb-4">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <Star key={star} className="w-5 h-5 fill-current" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4">
-                  "The membership has been fantastic! The priority service means I never have to wait long for repairs, and the 15% discount really adds up over time."
-                </p>
-                <div className="font-semibold">Robert K.</div>
-                <div className="text-sm text-gray-500">Edwardsville, IL</div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 border-gray-200">
-              <CardContent className="p-6">
-                <div className="flex gap-1 text-orange-500 mb-4">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <Star key={star} className="w-5 h-5 fill-current" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4">
-                  "Best investment for our home! The seasonal tips alone are worth it, but the savings and priority 
-                  service make this a no-brainer."
-                </p>
-                <div className="font-semibold">Lisa & Tom D.</div>
-                <div className="text-sm text-gray-500">St. Louis, MO</div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
       {/* Final CTA */}
       <section className="py-16 px-6 bg-gradient-to-r from-teal-700 to-cyan-800 text-white">
         <div className="container max-w-[900px] mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Join 500+ Homeowners Saving with Membership
+            Ready to Join the Hero Membership Club?
           </h2>
           <p className="text-xl text-teal-100 mb-8 max-w-2xl mx-auto">
             Start saving today with priority service, exclusive discounts, and peace of mind for your home repairs.

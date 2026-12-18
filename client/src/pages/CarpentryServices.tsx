@@ -125,7 +125,7 @@ export default function CarpentryServices() {
                 Carpentry work is visible every day. Poorly fitted trim, misaligned cabinet doors, and rough cuts are constant reminders of work done in a hurry. When someone searches <em>"carpentry services near me"</em> or <em>"exterior carpentry near me,"</em> they're usually looking for someone who takes pride in the craft — not just a quick patch job.
               </p>
               <p className="text-gray-600 mb-6">
-                Phil, the owner of Hero Handyman Pro, has been doing carpentry work in the Metro East and West St. Louis County for over 35 years. He knows the older homes in this region — the original wood profiles, the common rot patterns, the framing quirks — and he brings that knowledge to every job.
+                Phil, the owner of Hero Handyman Pro, has been doing carpentry work in the Metro East and West St. Louis County for over 35 years. He knows the older homes in this region — the original wood profiles, the common rot patterns, and the framing quirks.
               </p>
               <ul className="space-y-3">
                 {commonProjects.map((project, i) => (
@@ -184,13 +184,13 @@ export default function CarpentryServices() {
         <div className="max-w-[1120px] mx-auto">
           <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Homeowners Choose Hero Handyman Pro for Carpentry</h2>
           <p className="text-gray-600 mb-8 max-w-2xl">
-            We're a local handyman service based in the Metro East — not a national franchise. Phil does the work himself, which means you get consistent quality and someone who stands behind every job with his name on it.
+            We're a local handyman service based in the Metro East — not a national franchise. Our own technicians do the work, and Phil, the owner, stands behind every job.
           </p>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               { title: "Precision Cuts & Tight Joints", desc: "We measure twice and cut once. Trim and carpentry work is only as good as the fit — we don't rush it." },
               { title: "Proper Material Selection", desc: "We use rot-resistant materials for exterior work and match existing profiles for interior trim repairs." },
-              { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises, no middlemen." },
+              { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
               { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices after the job." },
               { title: "Rot Identification Included", desc: "We identify the full extent of rot or damage during the estimate — no surprises after we start." },
               { title: "Same-Day Availability", desc: "Need it done quickly? We offer same-day and next-day appointments for urgent carpentry repairs." },

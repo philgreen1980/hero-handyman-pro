@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -62,18 +63,7 @@ export default function HandymanServicesStLouis() {
     { name: "St. Louis, MO", desc: "Cross-river reliability for historic and modern homes", link: "/service-areas/st-louis-mo/" },
   ];
 
-  const reviews = [
-    {
-      name: "Mark D.",
-      loc: "St. Louis, MO",
-      text: "I live in St. Louis and was having a terrible time finding someone to come out for a two-day drywall and trim repair project. Contractors either didn't call back or quoted me outrageous prices because the job was 'too small.' Hero Handyman Pro answered immediately, gave me a fair, upfront quote, and the work was flawless. They are my go-to from now on.",
-    },
-    {
-      name: "Sarah P.",
-      loc: "Collinsville, IL",
-      text: "Hero Handyman Pro has been a lifesaver for our home in Collinsville. They have installed ceiling fans, fixed our deck, and repaired our siding. The technicians are always so polite, and they leave the house spotless. It is so refreshing to find a company that actually communicates.",
-    },
-  ];
+  const reviews = [g.careyKrieger, g.debbieDudzik];
 
   const steps = [
     { num: "01", title: "Reach Out", desc: "Call us or request a quote online. We will ask a few questions about your project and your location." },
@@ -258,7 +248,7 @@ export default function HandymanServicesStLouis() {
                   <p className="italic mb-4 text-primary-foreground/90">"{r.text}"</p>
                   <div>
                     <p className="font-bold font-heading uppercase tracking-wide">{r.name}</p>
-                    <p className="text-sm text-primary-foreground/60">{r.loc}</p>
+                    <p className="text-sm text-primary-foreground/60">Google review, {r.date}</p>
                   </div>
                 </CardContent>
               </Card>

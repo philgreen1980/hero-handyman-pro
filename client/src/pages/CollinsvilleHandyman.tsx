@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -28,23 +29,7 @@ export default function CollinsvilleHandyman() {
     "Neighborhoods near Collinsville High School and YMCA"
   ];
 
-  const testimonials = [
-    {
-      text: "Hero Handyman repaired our deck in Collinsville and it looks great. They replaced the soft boards, fixed the railing, and stained everything to match. Professional, on time, and fair pricing.",
-      author: "Robert T., Collinsville IL",
-      service: "Deck Repair"
-    },
-    {
-      text: "They fixed several issues around our home in one visit — drywall patch, a sticking door, and a ceiling fan installation. Efficient, clean, and highly professional.",
-      author: "Michelle K., Collinsville IL",
-      service: "Home Repairs"
-    },
-    {
-      text: "Great service from start to finish. Phil's team replaced our front door and the difference in security and energy efficiency is noticeable. Will definitely use them again.",
-      author: "David L., Collinsville IL",
-      service: "Door Installation"
-    }
-  ];
+  const testimonials = [g.jamesTecu, g.kathleenFahs, g.michaelRuzick];
 
   const faqs = [
     {
@@ -336,7 +321,7 @@ export default function CollinsvilleHandyman() {
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#0b1220]">
-              What Collinsville Homeowners Say
+              What Our Customers Are Saying
             </h2>
             <div className="flex justify-center gap-1 mb-4">
               {[1, 2, 3, 4, 5].map((star) => (
@@ -344,7 +329,7 @@ export default function CollinsvilleHandyman() {
               ))}
             </div>
             <p className="text-[#4b5563] text-lg">
-              Real feedback from real Collinsville customers
+              Reviews from our Google profiles, in our customers' own words
             </p>
           </div>
 
@@ -357,7 +342,7 @@ export default function CollinsvilleHandyman() {
                   ))}
                 </div>
                 <p className="text-[#374151] mb-6 italic">"{testimonial.text}"</p>
-                <p className="text-[#6b7280] font-medium">— {testimonial.author}</p>
+                <p className="text-[#6b7280] font-medium">— {testimonial.name}, Google review, {testimonial.date}</p>
               </div>
             ))}
           </div>
@@ -410,7 +395,7 @@ export default function CollinsvilleHandyman() {
                 </div>
                 <div>
                   <h4 className="font-bold text-[#0b1220] mb-1">Bundle repairs to save on trip fees</h4>
-                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> and <Link href="/membership/" className="text-[#ff5b00] hover:underline">membership plan</Link> let you bundle multiple small repairs into one visit, saving on scheduling fees and getting everything done at once.</p>
+                  <p className="text-[#4b5563] text-sm">Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline">service packages</Link> and <Link href="/membership/" className="text-[#ff5b00] hover:underline">membership plan</Link> let you bundle multiple small repairs into one visit and get everything done at once.</p>
                 </div>
               </div>
             </div>

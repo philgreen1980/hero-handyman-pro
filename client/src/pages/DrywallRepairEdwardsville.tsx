@@ -121,12 +121,12 @@ export default function DrywallRepairEdwardsville() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Edwardsville Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                We're a local handyman service based in the Metro East — not a national franchise. When you call us, you're talking to Phil, the owner, who has been doing drywall and home repairs in Edwardsville and the surrounding area for over 35 years. He knows the homes here, the soil conditions, and the types of damage that show up most often in Madison County.
+                We're a local handyman service based in the Metro East — not a national franchise. Phil, the owner, has been doing drywall and home repairs in Edwardsville and the surrounding area for over 35 years. He knows the homes here, the soil conditions, and the types of damage that show up most often in Madison County.
               </p>
               <div className="space-y-4">
                 {[
                   { title: "Local & Accountable", desc: "We live and work in the Metro East. Our reputation in Edwardsville is everything to us." },
-                  { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises." },
+                  { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices." },
                   { title: "Texture Matching", desc: "We match knockdown, orange peel, and smooth finishes so repairs blend in completely." },
                   { title: "Clean Jobsite", desc: "We protect your floors and furniture and clean up completely when we're done." },

@@ -350,7 +350,7 @@ export default function DeckRepair() {
             {[
               { title: "Honest Assessments", desc: "We tell you what actually needs repair vs. what can wait. No upselling, no unnecessary work." },
               { title: "Local & Accountable", desc: "We live and work in the Metro East. Our reputation in Edwardsville, O'Fallon, and Chesterfield is everything to us." },
-              { title: "No Subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises, no middlemen." },
+              { title: "No Subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
               { title: "Upfront Pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices after the job." },
               { title: "Climate-Appropriate Materials", desc: "We use pressure-treated lumber and hardware rated for the St. Louis region's humidity and freeze-thaw cycles." },
               { title: "Free Estimates", desc: "We'll come out, assess your deck, and give you a clear written estimate — no charge, no obligation." },
@@ -402,7 +402,7 @@ export default function DeckRepair() {
                 <Link href="/blog/common-home-repairs-after-winter-illinois/"><span className="text-teal-700 hover:underline cursor-pointer">Most Common Home Repairs After Winter</span></Link>
                 <Link href="/blog/2026-handyman-costs-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">2026 Handyman Costs in Metro East IL</span></Link>
                 <Link href="/blog/handyman-vs-contractor-metro-east-il/"><span className="text-teal-700 hover:underline cursor-pointer">Handyman vs. Contractor: Which Do You Need?</span></Link>
-                <Link href="/projects/"><span className="text-teal-700 hover:underline cursor-pointer">View Completed Projects</span></Link>
+                <Link href="/reviews/"><span className="text-teal-700 hover:underline cursor-pointer">Read Customer Reviews</span></Link>
               </div>
             </div>
           </div>

@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Check, Phone, Star, Wrench, DollarSign, ArrowRight, AlertTriangle } from "lucide-react";
@@ -268,24 +269,20 @@ export default function DeckRepairService() {
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Homeowners Are Saying</h2>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Our Customers Are Saying</h2>
             <div className="flex items-center justify-center gap-2 text-[#ff5b00]">
               {[...Array(5)].map((_, j) => <Star key={j} className="h-5 w-5 fill-[#ff5b00]" />)}
               <span className="text-[#4b5563] ml-2">4.8 average · 460 Google reviews</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { text: "Our deck had severe rot damage. Hero Handyman replaced the damaged joists and boards for $2,800 — far less than the $15,000 replacement quote we got elsewhere.", author: "Mark T., Edwardsville IL" },
-              { text: "Deck boards were soft and the railing was wobbly. They assessed the whole structure, replaced what needed replacing, and didn't try to upsell me. Fair pricing, great result.", author: "Chris B., O'Fallon IL" },
-              { text: "Failed a home inspection for loose railings. Hero Handyman came out next day, fixed everything, and we closed on time. Lifesavers.", author: "Sarah L., St. Louis MO" },
-            ].map((t, i) => (
+            {[g.jamesTecu, g.reneeKleiser, g.megFoy].map((t, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="flex gap-1 mb-3">
                   {[...Array(5)].map((_, j) => <Star key={j} className="h-4 w-4 fill-[#ff5b00] text-[#ff5b00]" />)}
                 </div>
                 <p className="text-[#374151] italic mb-4">"{t.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {t.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {t.name}, Google review, {t.date}</p>
               </div>
             ))}
           </div>

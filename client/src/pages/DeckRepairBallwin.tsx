@@ -175,7 +175,7 @@ export default function DeckRepairBallwin() {
                   { title: "Full structural assessment", desc: "We probe and inspect every member, not just the visible surface." },
                   { title: "Honest scope", desc: "We'll tell you exactly what needs repair and what can wait." },
                   { title: "Matching materials", desc: "We source lumber and composite that matches your existing deck." },
-                  { title: "No subcontractors", desc: "Phil does the work himself — consistent quality every time." },
+                  { title: "No subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                 ].map((item, i) => (
                   <div key={i} className="flex gap-3">
                     <div className="w-6 h-6 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">

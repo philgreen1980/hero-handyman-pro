@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Star, Quote, Phone, ArrowLeft } from "lucide-react";
@@ -6,56 +7,7 @@ import { trackPhoneClick, trackCTAClick } from "@/lib/analytics";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
 export default function WindowInstallationReviews() {
-  const seo = useSeoRoute();  const reviews = [
-    {
-      name: "Sarah M.",
-      location: "O'Fallon, IL",
-      rating: 5,
-      date: "December 2025",
-      project: "Replaced 8 windows throughout home",
-      review: "Phil and his team did an outstanding job replacing all our windows. The difference in our energy bills is already noticeable! They were professional, on time, and cleaned up everything perfectly. The windows look beautiful and operate so smoothly. Highly recommend for anyone considering window replacement."
-    },
-    {
-      name: "Michael T.",
-      location: "Edwardsville, IL",
-      rating: 5,
-      date: "November 2025",
-      project: "Bay window installation",
-      review: "We wanted a bay window in our living room and Hero Handyman Pro made it happen. The installation was flawless - they handled the structural work, framing, and finishing with expert precision. The bay window completely transformed our living room. Worth every penny."
-    },
-    {
-      name: "Jennifer K.",
-      location: "St. Louis, MO",
-      rating: 5,
-      date: "October 2025",
-      project: "Full home window replacement",
-      review: "After getting quotes from three companies, Hero Handyman Pro offered the best value and service. They replaced all 12 windows in our home in just two days. No drafts, no noise, and our home looks so much better. The crew was respectful of our home and very detail-oriented."
-    },
-    {
-      name: "David R.",
-      location: "Collinsville, IL",
-      rating: 5,
-      date: "September 2025",
-      project: "Basement egress windows",
-      review: "Needed egress windows installed in our basement for code compliance. Phil explained everything clearly and the installation was done perfectly. They handled the cutting, framing, and window wells with no issues. Our basement is now brighter and up to code."
-    },
-    {
-      name: "Lisa H.",
-      location: "Glen Carbon, IL",
-      rating: 5,
-      date: "August 2025",
-      project: "Kitchen and dining room windows",
-      review: "Our old windows were rotting and drafty. Hero Handyman Pro replaced them with beautiful energy-efficient windows. The installation was clean and professional. They even fixed some water damage around the frames. Our kitchen feels brand new!"
-    },
-    {
-      name: "Robert P.",
-      location: "Belleville, IL",
-      rating: 5,
-      date: "July 2025",
-      project: "Front picture window replacement",
-      review: "The large picture window in our front room was fogged between the panes. Phil replaced it with a gorgeous new window that really enhances our curb appeal. The installation was quick and the price was very fair. Great experience from start to finish."
-    }
-  ];
+  const seo = useSeoRoute();  const reviews = [g.caseyLaycock, g.maxVogel, g.careyKrieger, g.dianaGravot];
 
   return (
     <div className="min-h-screen bg-white">
@@ -75,7 +27,7 @@ export default function WindowInstallationReviews() {
               Window Installation Reviews
             </h1>
             <p className="text-xl text-teal-50 mb-8">
-              Real customer experiences with our professional window installation and replacement services throughout St. Louis and Metro East Illinois.
+              Reviews from our Google profiles, in our customers' own words.
             </p>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex">
@@ -96,14 +48,14 @@ export default function WindowInstallationReviews() {
           <div className="grid gap-8">
             {reviews.map((review, index) => (
               <div key={index} className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-teal-700 transition-colors">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{review.name}</h3>
-                    <p className="text-gray-600">{review.location}</p>
+                    <p className="text-gray-600">Google review, {review.profile} profile</p>
                   </div>
                   <div className="flex flex-col items-end">
                     <div className="flex mb-1">
-                      {[...Array(review.rating)].map((_, i) => (
+                      {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 fill-orange-500 text-orange-500" />
                       ))}
                     </div>
@@ -120,7 +72,7 @@ export default function WindowInstallationReviews() {
                 <div className="relative">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-teal-200" />
                   <p className="text-gray-700 leading-relaxed pl-6">
-                    {review.review}
+                    {review.text}
                   </p>
                 </div>
               </div>
@@ -153,7 +105,7 @@ export default function WindowInstallationReviews() {
             Ready to Upgrade Your Windows?
           </h2>
           <p className="text-xl text-teal-50 mb-8">
-            Join our satisfied customers. Get a free quote for professional window installation today.
+            Tell us what you need. We'll give you a clear, firm price before any work starts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/booking/">

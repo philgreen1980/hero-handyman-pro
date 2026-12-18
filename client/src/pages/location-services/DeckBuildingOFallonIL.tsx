@@ -89,7 +89,7 @@ export default function DeckBuildingOFallonIL() {
                   Phil has been building and repairing decks in O'Fallon and the surrounding Scott AFB corridor for years. He knows the local permit process through the City of O'Fallon, understands the soil conditions that affect post depth and footing design, and has experience with the HOA guidelines common in newer O'Fallon subdivisions like Hartmann Farms, Wingate, and Pheasant Ridge.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  Every deck build starts with an honest conversation about budget, use, and longevity. Phil will walk your yard, measure the space, and give you a clear written estimate before any work begins. No upselling, no vague quotes — just a straightforward scope and price.
+                  Every deck build starts with an honest conversation about budget, use, and longevity. We'll walk your yard, measure the space, and give you a clear written estimate before any work begins. No upselling, no vague quotes — just a straightforward scope and price.
                 </p>
               </div>
 
@@ -117,7 +117,7 @@ export default function DeckBuildingOFallonIL() {
                     <Hammer className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="font-bold text-foreground mb-1">Cedar & Hardwood</h3>
-                      <p className="text-sm text-muted-foreground">Cedar offers natural rot resistance and a premium look at a mid-range price. Ipe and other tropical hardwoods are extremely durable but require specialized fasteners and finishing. Phil can source and install any of these materials based on your preference.</p>
+                      <p className="text-sm text-muted-foreground">Cedar offers natural rot resistance and a premium look at a mid-range price. Ipe and other tropical hardwoods are extremely durable but require specialized fasteners and finishing. We can source and install any of these materials based on your preference.</p>
                     </div>
                   </div>
                 </div>
@@ -126,17 +126,17 @@ export default function DeckBuildingOFallonIL() {
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">What's Included in a Deck Build</h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  A complete deck build from Hero Handyman Pro covers every phase of the project. Phil handles the permit application with the City of O'Fallon, digs and pours the concrete footings to the required frost depth (42 inches in Illinois), frames the substructure with properly sized joists and beams, installs the decking boards, builds the railing system to code, and constructs any stairs needed to reach grade. Cleanup is included — you won't be left with a pile of lumber scraps and concrete bags in your yard.
+                  A complete deck build from Hero Handyman Pro covers every phase of the project. Our team handles the permit application with the City of O'Fallon, digs and pours the concrete footings to the required frost depth (42 inches in Illinois), frames the substructure with properly sized joists and beams, installs the decking boards, builds the railing system to code, and constructs any stairs needed to reach grade. Cleanup is included — you won't be left with a pile of lumber scraps and concrete bags in your yard.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  For homeowners who already have a concrete patio or existing structure, Phil can also build a deck addition or elevated platform that ties into the existing layout. If you're not sure what's possible with your space, the free estimate visit is the right first step.
+                  For homeowners who already have a concrete patio or existing structure, we can also build a deck addition or elevated platform that ties into the existing layout. If you're not sure what's possible with your space, the free estimate visit is the right first step.
                 </p>
               </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-primary mb-4">Serving O'Fallon and Nearby Communities</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Hero Handyman Pro serves all of O'Fallon, IL (62269) including neighborhoods near Scott Air Force Base, Shiloh, Mascoutah, Belleville, and Fairview Heights. If you're within 20 miles of O'Fallon, Phil can typically schedule an estimate within 24–48 hours.
+                  Hero Handyman Pro serves all of O'Fallon, IL (62269) including neighborhoods near Scott Air Force Base, Shiloh, Mascoutah, Belleville, and Fairview Heights. If you're within 20 miles of O'Fallon, we can typically schedule an estimate within 24–48 hours.
                 </p>
               </div>
 
@@ -204,7 +204,7 @@ export default function DeckBuildingOFallonIL() {
             Ready to Build Your Deck in O'Fallon?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8">
-            Get a free, written estimate for your deck project. Phil responds within 24 hours.
+            Get a free, written estimate for your deck project. We respond within 24 hours.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact/">

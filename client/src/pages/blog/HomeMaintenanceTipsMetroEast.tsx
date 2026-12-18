@@ -71,7 +71,7 @@ const faqSchema = {
       "name": "What is a handyman maintenance plan and is it worth it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A handyman maintenance plan (like our membership) provides priority scheduling, discounted rates, and a dedicated handyman who knows your home. It's worth it for homeowners with older homes or multiple ongoing repair needs — the savings on individual repairs and the convenience of priority scheduling typically offset the membership cost within the first 1–2 service calls."
+        "text": "A handyman maintenance plan (like our membership) provides priority scheduling, discounted rates, and a dedicated handyman who knows your home. It's worth it for homeowners with older homes or multiple ongoing repair needs — the savings on individual repairs and the convenience of priority scheduling can offset the membership cost over the year."
       }
     }
   ]
@@ -239,7 +239,7 @@ export default function HomeMaintenanceTipsMetroEast() {
             Our <Link href="/handyman-services/" className="text-[#ff5b00] hover:underline font-medium">service packages</Link> are designed for exactly this — a half-day or full-day block where we work through your repair list efficiently. Many homeowners use this approach twice a year (spring and fall) to stay ahead of maintenance needs.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            For homeowners with ongoing maintenance needs, our <Link href="/membership/" className="text-[#ff5b00] hover:underline font-medium">membership plan</Link> provides priority scheduling, discounted rates, and a dedicated handyman who knows your home. Members typically save 15–20% on individual repairs and benefit from faster scheduling — which matters when you have an urgent repair need.
+            For homeowners with ongoing maintenance needs, our <Link href="/membership/" className="text-[#ff5b00] hover:underline font-medium">membership plan</Link> provides priority scheduling, discounted rates, and a dedicated handyman who knows your home. Members save 15% on labor and benefit from faster scheduling — which matters when you have an urgent repair need.
           </p>
         </section>
 

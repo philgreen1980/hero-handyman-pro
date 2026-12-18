@@ -129,7 +129,7 @@ export default function DeckRepairOFallon() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why O'Fallon Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                We've repaired hundreds of decks across O'Fallon and the Metro East. Phil, the owner, personally handles every job — bringing 35+ years of carpentry experience to every deck repair, large or small.
+                We've repaired hundreds of decks across O'Fallon and the Metro East. Phil, the owner, has 35+ years of carpentry experience, and our own technicians do the work.
               </p>
               <div className="space-y-4">
                 {[

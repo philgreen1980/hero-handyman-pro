@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import SEO from "@/components/SEO";
 import InlineQuoteForm from "@/components/InlineQuoteForm";
@@ -261,24 +262,20 @@ export default function DrywallRepairService() {
       <section className="py-16 px-6 bg-white">
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Homeowners Are Saying</h2>
+            <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Our Customers Are Saying</h2>
             <div className="flex items-center justify-center gap-2 text-[#ff5b00]">
               {[...Array(5)].map((_, j) => <Star key={j} className="h-5 w-5 fill-[#ff5b00]" />)}
               <span className="text-[#4b5563] ml-2">4.8 average · 460 Google reviews</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { text: "Hero Handyman patched a large hole from a plumbing repair. You can't even tell it was there. The texture match was perfect.", author: "Tom K., Edwardsville IL" },
-              { text: "They fixed three drywall cracks in my living room and matched the knockdown texture flawlessly. Professional, clean, and on time.", author: "Lisa M., O'Fallon IL" },
-              { text: "Had a big water stain on my ceiling. They patched it, primed it, and it looks brand new. Honest pricing and great work.", author: "James R., St. Louis MO" },
-            ].map((t, i) => (
+            {[g.jennyPenrod, g.erikShannon, g.michaelRuzick].map((t, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="flex gap-1 mb-3">
                   {[...Array(5)].map((_, j) => <Star key={j} className="h-4 w-4 fill-[#ff5b00] text-[#ff5b00]" />)}
                 </div>
                 <p className="text-[#374151] italic mb-4">"{t.text}"</p>
-                <p className="text-[#6b7280] text-sm font-semibold">— {t.author}</p>
+                <p className="text-[#6b7280] text-sm font-semibold">— {t.name}, Google review, {t.date}</p>
               </div>
             ))}
           </div>

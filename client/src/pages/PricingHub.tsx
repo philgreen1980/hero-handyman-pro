@@ -105,7 +105,7 @@ const faqSchema = {
       name: "Do you offer any discounts or financing?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Hero Membership Club members save 15% on every job. We also offer bundled pricing when you combine multiple repairs in one visit — you save on the trip charge and setup time. For larger projects, we can discuss payment schedules.",
+        text: "Yes. Hero Membership Club members save 15% on labor for every job. We also offer bundled pricing when you combine multiple repairs in one visit — you save on the trip charge and setup time. For larger projects, we can discuss payment schedules.",
       },
     },
   ],
@@ -293,7 +293,7 @@ const faqs = [
   {
     question: "Do you offer any discounts or financing?",
     answer:
-      "Yes. Hero Membership Club members save 15% on every job. We also offer bundled pricing when you combine multiple repairs in one visit — you save on the trip charge and setup time. For larger projects, we can discuss payment schedules.",
+      "Yes. Hero Membership Club members save 15% on labor for every job. We also offer bundled pricing when you combine multiple repairs in one visit — you save on the trip charge and setup time. For larger projects, we can discuss payment schedules.",
   },
 ];
 
@@ -588,7 +588,7 @@ export default function PricingHub() {
                 {
                   title: "Hero Membership Club",
                   detail:
-                    "Members save 15% on every job, get priority scheduling, and receive annual home maintenance check-ins. For homeowners who use us more than once a year, membership pays for itself quickly.",
+                    "Members save 15% on labor for every job, get priority scheduling, and skip the deposit for on-site visits. The membership covers its cost after about $650 of labor in a year.",
                 },
                 {
                   title: "Clear Access to Work Area",
@@ -1040,13 +1040,13 @@ export default function PricingHub() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold mb-2">
-                    Save 15% on Every Job — Hero Membership Club
+                    Save 15% on Labor, Every Job — Hero Membership Club
                   </h3>
                   <p className="text-white/80 mb-4 leading-relaxed">
-                    Our membership program gives you a 15% discount on every
-                    project, priority scheduling, and an annual home maintenance
-                    check-in. For homeowners who use us more than once a year,
-                    it pays for itself on the first job.
+                    Our membership program gives you 15% off labor on every
+                    project, priority scheduling, and on-site visits with no
+                    deposit. It covers its cost after about $650 of labor
+                    in a year.
                   </p>
                   <Link href="/membership/">
                     <Button className="bg-orange-500 hover:bg-orange-600 text-white rounded-full">

@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Star, Quote, Phone, ArrowLeft } from "lucide-react";
@@ -6,56 +7,7 @@ import { trackPhoneClick, trackCTAClick } from "@/lib/analytics";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
 export default function BathroomRemodelingReviews() {
-  const seo = useSeoRoute();  const reviews = [
-    {
-      name: "Sarah M.",
-      location: "O'Fallon, IL",
-      rating: 5,
-      date: "December 2025",
-      project: "Bathroom Remodeling project",
-      review: "Phil and his team did an outstanding job on our bathroom remodeling. They were professional, on time, and cleaned up everything perfectly. The quality of work exceeded our expectations. Highly recommend Hero Handyman Pro!"
-    },
-    {
-      name: "Michael T.",
-      location: "Edwardsville, IL",
-      rating: 5,
-      date: "November 2025",
-      project: "Bathroom Remodeling project",
-      review: "We had a great experience with Hero Handyman Pro. The bathroom remodeling was completed exactly as promised. Phil explained everything clearly and the crew was very respectful of our home. Worth every penny."
-    },
-    {
-      name: "Jennifer K.",
-      location: "St. Louis, MO",
-      rating: 5,
-      date: "October 2025",
-      project: "Bathroom Remodeling project",
-      review: "After getting quotes from three companies, Hero Handyman Pro offered the best value and service. The bathroom remodeling turned out beautifully. The crew was detail-oriented and professional throughout the entire project."
-    },
-    {
-      name: "David R.",
-      location: "Collinsville, IL",
-      rating: 5,
-      date: "September 2025",
-      project: "Bathroom Remodeling project",
-      review: "Phil explained everything clearly and the bathroom remodeling was done perfectly. They handled every detail with care and expertise. Our home looks fantastic and we couldn't be happier with the results."
-    },
-    {
-      name: "Lisa H.",
-      location: "Glen Carbon, IL",
-      rating: 5,
-      date: "August 2025",
-      project: "Bathroom Remodeling project",
-      review: "Hero Handyman Pro did an excellent job with our bathroom remodeling. The installation was clean and professional. They even went above and beyond to fix a few other issues we had. Highly recommend!"
-    },
-    {
-      name: "Robert P.",
-      location: "Belleville, IL",
-      rating: 5,
-      date: "July 2025",
-      project: "Bathroom Remodeling project",
-      review: "Great experience from start to finish. The bathroom remodeling was completed quickly and the price was very fair. Phil and his team are true professionals who take pride in their work."
-    }
-  ];
+  const seo = useSeoRoute();  const reviews = [g.christinaTorres, g.tomBrinker, g.joshuaSindel];
 
   return (
     <div className="min-h-screen bg-white">
@@ -75,7 +27,7 @@ export default function BathroomRemodelingReviews() {
               Bathroom Remodeling Reviews
             </h1>
             <p className="text-xl text-teal-50 mb-8">
-              Real customer experiences with our professional bathroom remodeling services throughout St. Louis and Metro East Illinois.
+              Reviews from our Google profiles, in our customers' own words.
             </p>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex">
@@ -96,14 +48,14 @@ export default function BathroomRemodelingReviews() {
           <div className="grid gap-8">
             {reviews.map((review, index) => (
               <div key={index} className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-teal-700 transition-colors">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{review.name}</h3>
-                    <p className="text-gray-600">{review.location}</p>
+                    <p className="text-gray-600">Google review, {review.profile} profile</p>
                   </div>
                   <div className="flex flex-col items-end">
                     <div className="flex mb-1">
-                      {[...Array(review.rating)].map((_, i) => (
+                      {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 fill-orange-500 text-orange-500" />
                       ))}
                     </div>
@@ -120,7 +72,7 @@ export default function BathroomRemodelingReviews() {
                 <div className="relative">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-teal-200" />
                   <p className="text-gray-700 leading-relaxed pl-6">
-                    {review.review}
+                    {review.text}
                   </p>
                 </div>
               </div>
@@ -153,7 +105,7 @@ export default function BathroomRemodelingReviews() {
             Ready for Your Bathroom Remodeling Project?
           </h2>
           <p className="text-xl text-teal-50 mb-8">
-            Join our satisfied customers. Get a free quote for professional bathroom remodeling today.
+            Tell us what you need. We'll give you a clear, firm price before any work starts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/booking/">

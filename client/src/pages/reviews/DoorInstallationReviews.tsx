@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Star, Quote, Phone, ArrowLeft, CheckCircle } from "lucide-react";
@@ -5,56 +6,9 @@ import SEO from "@/components/SEO";
 import { trackPhoneClick, trackCTAClick } from "@/lib/analytics";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 
-const reviews = [
-  {
-    name: "Angela R.",
-    location: "O'Fallon, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Front entry door replacement",
-    review: "Our front door had a broken seal and was letting in a draft all winter. Phil replaced the entire door unit — frame, weatherstripping, and all — in about four hours. The new door closes perfectly, the draft is completely gone, and it looks great. Highly recommend."
-  },
-  {
-    name: "Brian K.",
-    location: "Edwardsville, IL",
-    rating: 5,
-    date: "February 2026",
-    project: "Interior door installation (3 doors)",
-    review: "We were finishing a basement and needed three interior doors hung. Phil measured, cut, and hung all three in a single visit. Every door swings smoothly, latches cleanly, and the gaps are perfectly even. Exactly the kind of detail work that makes a finished space look professional."
-  },
-  {
-    name: "Donna S.",
-    location: "Belleville, IL",
-    rating: 5,
-    date: "January 2026",
-    project: "Sliding glass door repair",
-    review: "Our sliding glass door was nearly impossible to open — the rollers had worn down and the track was bent in one spot. Phil replaced the rollers and straightened the track. Now it glides effortlessly. Much cheaper than replacing the whole door unit. Very happy."
-  },
-  {
-    name: "Frank T.",
-    location: "Collinsville, IL",
-    rating: 5,
-    date: "March 2026",
-    project: "Storm door installation",
-    review: "Installed a new storm door on our side entry. Phil made sure the frame was plumb before installing and used quality hardware throughout. The door closes with a solid click every time. He also caulked around the frame before leaving, which I appreciated."
-  },
-  {
-    name: "Helen W.",
-    location: "Glen Carbon, IL",
-    rating: 5,
-    date: "February 2026",
-    project: "Sticking door repair & threshold replacement",
-    review: "Two of our interior doors were sticking badly after the house settled. Phil planed both doors, adjusted the strike plates, and replaced a worn threshold on the back door. All three issues fixed in about two hours. Very efficient and reasonably priced."
-  },
-  {
-    name: "Carl M.",
-    location: "St. Charles, MO",
-    rating: 5,
-    date: "January 2026",
-    project: "Patio door replacement",
-    review: "Had a patio door that was leaking air around the frame. Phil removed the old door, repaired the framing where there was minor rot, and installed the new door with proper insulation and flashing. The difference in our heating bill was noticeable the following month."
-  },
-];export default function DoorInstallationReviews() {
+const reviews = [g.christina, g.sabrenaPolarine, g.kathleenFahs, g.carolyneMartin, g.lynA, g.maxVogel];
+
+export default function DoorInstallationReviews() {
   const seo = useSeoRoute();
   return (
     <div className="min-h-screen bg-white">
@@ -72,7 +26,7 @@ const reviews = [
               Door Installation Reviews — St. Louis & Metro East
             </h1>
             <p className="text-xl text-teal-50 mb-8">
-              Real reviews from homeowners who trusted Hero Handyman Pro with front door replacement, interior door installation, sliding door repair, and storm door installation.
+              Reviews from our Google profiles, in our customers' own words.
             </p>
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="flex">
@@ -102,14 +56,14 @@ const reviews = [
           <div className="grid gap-8">
             {reviews.map((review, index) => (
               <div key={index} className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-teal-700 transition-colors">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{review.name}</h3>
-                    <p className="text-gray-600">{review.location}</p>
+                    <p className="text-gray-600">Google review, {review.profile} profile</p>
                   </div>
                   <div className="flex flex-col items-end">
                     <div className="flex mb-1">
-                      {[...Array(review.rating)].map((_, i) => (
+                      {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 fill-orange-500 text-orange-500" />
                       ))}
                     </div>
@@ -121,7 +75,7 @@ const reviews = [
                 </div>
                 <div className="relative">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-teal-200" />
-                  <p className="text-gray-700 leading-relaxed pl-6">{review.review}</p>
+                  <p className="text-gray-700 leading-relaxed pl-6">{review.text}</p>
                 </div>
               </div>
             ))}
@@ -154,7 +108,7 @@ const reviews = [
         <div className="container max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for your project? Get a free quote in 24 hrs.</h2>
           <p className="text-xl text-teal-50 mb-8">
-            Join 22 satisfied homeowners who trusted Hero Handyman Pro with their door installation.
+            Tell us what you need. We'll give you a clear, firm price before any work starts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/booking/">

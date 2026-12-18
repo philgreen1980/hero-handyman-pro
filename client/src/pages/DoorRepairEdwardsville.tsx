@@ -135,7 +135,7 @@ export default function DoorRepairEdwardsville() {
                 {[
                   { title: "Honest assessment first", desc: "We'll tell you whether repair or replacement is the right call before any work begins." },
                   { title: "Proper shimming & leveling", desc: "Every door is set plumb and level regardless of how out-of-square the opening is." },
-                  { title: "No subcontractors", desc: "Phil does the work himself — no strangers in your home, no quality surprises." },
+                  { title: "No subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                   { title: "Upfront pricing", desc: "You'll know the cost before we start. No hidden fees, no surprise invoices." },
                   { title: "Same-day availability", desc: "For urgent door repairs, we offer same-day and next-day appointments." },
                 ].map((item, i) => (

@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import SEO from '@/components/SEO';
 import { Link } from 'wouter';
 import { Star, ArrowRight } from 'lucide-react';
@@ -21,44 +22,7 @@ const reviewCategories = [
   },
 ];
 
-const featuredReviews = [
-  {
-    name: "Sarah M.",
-    location: "O'Fallon, IL",
-    text: "Hero Handyman Pro saved the day! They fixed our deck rot quickly and it looks brand new. Highly recommend!",
-    service: "Deck Repair",
-  },
-  {
-    name: "James R.",
-    location: "St. Louis, MO",
-    text: "Professional, polite, and clean. Fixed my drywall and installed new light fixtures in one afternoon.",
-    service: "Handyman Services",
-  },
-  {
-    name: "Emily T.",
-    location: "Edwardsville, IL",
-    text: "Finally a handyman who shows up on time! Great communication and fair pricing. Will use again.",
-    service: "Door Installation",
-  },
-  {
-    name: "Mark D.",
-    location: "Belleville, IL",
-    text: "Phil replaced our front door and the whole entry looks transformed. Clean work, no mess left behind.",
-    service: "Door Installation",
-  },
-  {
-    name: "Linda K.",
-    location: "Collinsville, IL",
-    text: "Had a large drywall patch after a plumbing repair. They matched the texture perfectly — you can't even tell.",
-    service: "Drywall Repair",
-  },
-  {
-    name: "Tom H.",
-    location: "Glen Carbon, IL",
-    text: "Deck was rotting in two spots. They replaced the boards and re-sealed the whole deck in one day. Great value.",
-    service: "Deck Repair",
-  },
-];
+const featuredReviews = [g.debbieDudzik, g.reneeKleiser, g.kathleenFahs, g.tomRobichau, g.tammyTvetene, g.jamesTecu];
 
 export default function Reviews() {
   const seo = useSeoRoute();
@@ -138,10 +102,10 @@ export default function Reviews() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="font-bold text-gray-900 text-sm">{review.name}</p>
-                    <p className="text-gray-500 text-xs">{review.location}</p>
+                    <p className="text-gray-500 text-xs">Google review, {review.date}</p>
                   </div>
                   <span className="text-xs bg-teal-50 text-teal-700 font-medium px-2 py-1 rounded-full">
-                    {review.service}
+                    {review.project}
                   </span>
                 </div>
               </div>

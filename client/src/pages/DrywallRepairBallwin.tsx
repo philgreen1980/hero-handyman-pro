@@ -160,14 +160,14 @@ export default function DrywallRepairBallwin() {
             <div>
               <h2 className="text-3xl font-bold mb-4 text-gray-900">Why Ballwin Homeowners Choose Hero Handyman Pro</h2>
               <p className="text-gray-600 mb-6">
-                Phil has been repairing drywall in Ballwin and West County for over 35 years. He knows the common issues in each neighborhood and era of construction — and he does the work himself, without subcontractors.
+                Phil has been repairing drywall in Ballwin and West County for over 35 years. He knows the common issues in each neighborhood and era of construction.
               </p>
               <div className="space-y-4">
                 {[
                   { title: "Invisible repairs", desc: "We match texture and finish so the repair blends completely — no obvious patches." },
                   { title: "Clean work", desc: "We protect your floors and furniture and clean up completely when we're done." },
                   { title: "Upfront pricing", desc: "You'll know the cost before we start. No surprises." },
-                  { title: "No subcontractors", desc: "Phil does the work himself — consistent quality every time." },
+                  { title: "No subcontractors", desc: "Our own technicians do the work, backed by Phil's 35+ years in the trades." },
                 ].map((item, i) => (
                   <div key={i} className="flex gap-3">
                     <div className="w-6 h-6 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">

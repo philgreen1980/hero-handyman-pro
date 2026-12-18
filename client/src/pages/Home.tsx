@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Phone, CheckCircle, Star, MessageSquare } from "lucide-react";
@@ -637,13 +638,13 @@ export default function Home() {
                 Why Join the Hero Membership Club?
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                For homeowners who use handyman services more than once a year, the membership pays for itself on the first job. No contracts, no fine print — just savings and priority access.
+                For homeowners who use handyman services more than once a year, the membership covers its cost after about $650 of labor in a year. You also get priority scheduling.
               </p>
               <div className="space-y-4 mb-8">
                 {[
-                  { icon: "💰", title: "Save 15% on Every Job", desc: "Members receive 15% off all labor on every visit, every time. No exclusions, no minimums." },
+                  { icon: "💰", title: "15% Off Labor", desc: "Members receive 15% off labor on every visit." },
                   { icon: "⚡", title: "Priority Scheduling", desc: "Members move to the front of the line. Same-day and next-day slots are reserved for members first." },
-                  { icon: "🏠", title: "Free Annual Home Walk-Through", desc: "Once a year, Phil walks your home to spot small issues before they become expensive repairs." },
+                  { icon: "🏠", title: "No Deposit to Book a Visit", desc: "Members skip the $69 refundable deposit for on-site visits." },
                 ].map((benefit, i) => (
                   <div key={i} className="flex gap-4 items-start">
                     <div className="text-2xl shrink-0 mt-0.5">{benefit.icon}</div>
@@ -663,15 +664,15 @@ export default function Home() {
             <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-8 border border-amber-100">
               <div className="text-center mb-6">
                 <p className="text-5xl font-bold text-amber-600 mb-1">15%</p>
-                <p className="text-gray-700 font-semibold">off every job, every visit</p>
+                <p className="text-gray-700 font-semibold">off labor, every visit</p>
               </div>
               <div className="space-y-3">
                 {[
-                  { label: "Annual membership fee", value: "$99/yr" },
-                  { label: "Average savings per job", value: "~$60" },
-                  { label: "Breaks even after", value: "2 jobs" },
+                  { label: "Annual membership fee", value: "$97/yr" },
+                  { label: "Savings on $400 of labor", value: "$60" },
+                  { label: "Covers its cost after", value: "About $650 of labor" },
                   { label: "Priority scheduling", value: "Included" },
-                  { label: "Annual home walk-through", value: "Included" },
+                  { label: "Deposit to book a visit", value: "None" },
                 ].map((row, i) => (
                   <div key={i} className="flex justify-between items-center py-2 border-b border-amber-100 last:border-0">
                     <span className="text-gray-600 text-sm">{row.label}</span>
@@ -938,57 +939,13 @@ export default function Home() {
               "bestRating": "5",
               "worstRating": "1",
               "ratingCount": "460"
-            },
-            "review": [
-              {
-                "@type": "Review",
-                "author": {
-                  "@type": "Person",
-                  "name": "Sarah M."
-                },
-                "reviewRating": {
-                  "@type": "Rating",
-                  "ratingValue": "5",
-                  "bestRating": "5"
-                },
-                "reviewBody": "Phil repaired our deck and a handful of small issues around the house in one visit. He was on time, professional, and the quality of work was excellent.",
-                "datePublished": "2024-11-15"
-              },
-              {
-                "@type": "Review",
-                "author": {
-                  "@type": "Person",
-                  "name": "Mark D."
-                },
-                "reviewRating": {
-                  "@type": "Rating",
-                  "ratingValue": "5",
-                  "bestRating": "5"
-                },
-                "reviewBody": "I've used Hero Handyman Pro for door repairs and trim work. The communication is great, prices are fair, and everything is done right the first time.",
-                "datePublished": "2024-10-22"
-              },
-              {
-                "@type": "Review",
-                "author": {
-                  "@type": "Person",
-                  "name": "Lisa K."
-                },
-                "reviewRating": {
-                  "@type": "Rating",
-                  "ratingValue": "5",
-                  "bestRating": "5"
-                },
-                "reviewBody": "It's hard to find someone you trust to work on your home. Phil is that person for us now. Honest, skilled, and easy to work with.",
-                "datePublished": "2024-09-18"
-              }
-            ]
+            }
           })}
         </script>
         <div className="container max-w-[1120px] mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-2">What Local Homeowners Are Saying</h2>
           <p className="text-blue-200 mb-8">
-            Real feedback from real clients across St. Louis & Metro East.
+            Google reviews, in our customers' own words.
           </p>
 
           {/* Live Google Reviews — Elfsight Widget */}
@@ -997,27 +954,18 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-5">
-            {[
-              { name: "Sarah M.", loc: "O'Fallon, IL", service: "Deck Repair", initials: "SM", color: "bg-teal-600", text: "Phil repaired our deck and a handful of small issues around the house in one visit. He was on time, professional, and the quality of work was excellent." },
-              { name: "Mark D.", loc: "Edwardsville, IL", service: "Door Repair", initials: "MD", color: "bg-blue-600", text: "I've used Hero Handyman Pro for door repairs and trim work. The communication is great, prices are fair, and everything is done right the first time." },
-              { name: "Lisa K.", loc: "St. Louis, MO", service: "Home Repairs", initials: "LK", color: "bg-purple-600", text: "It's hard to find someone you trust to work on your home. Phil is that person for us now. Honest, skilled, and easy to work with." },
-              { name: "Tom R.", loc: "Collinsville, IL", service: "Drywall Repair", initials: "TR", color: "bg-orange-600", text: "Had a large drywall patch that needed to match existing texture. Phil nailed it — you can't even tell where the repair is. Highly recommend!" },
-              { name: "Jennifer W.", loc: "Belleville, IL", service: "Ceiling Fan Install", initials: "JW", color: "bg-rose-600", text: "Quick, clean, and professional. Phil installed two ceiling fans and fixed a sticky door the same afternoon. Will definitely call again." },
-              { name: "Dave & Sue H.", loc: "Edwardsville, IL", service: "Deck & Carpentry", initials: "DH", color: "bg-emerald-600", text: "We had rotted deck boards and a broken railing. Phil fixed everything in one day. The deck looks brand new and the price was very fair." },
-              { name: "Chris B.", loc: "O'Fallon, IL", service: "Door Installation", initials: "CB", color: "bg-amber-600", text: "Phil replaced our front door and storm door. The fit is perfect and the house looks so much better. Great communication throughout the whole job." },
-              { name: "Amy T.", loc: "Glen Carbon, IL", service: "General Handyman", initials: "AT", color: "bg-cyan-600", text: "I had a list of 6 small jobs — patching, caulking, a leaky faucet, and more. Phil knocked them all out in one visit. So convenient and so worth it!" },
-            ].map((review, i) => (
+            {[g.tammyTvetene, g.jamesTecu, g.rachelRodgers, g.careyKrieger, g.tomRobichau, g.christina, g.michaelRuzick, g.jasonKempf].map((review, i) => (
               <div key={i} className="bg-slate-800/70 rounded-xl p-5 border border-slate-600 flex flex-col">
                 <div className="flex items-center gap-3 mb-3">
-                  <div className={`w-10 h-10 rounded-full ${review.color} flex items-center justify-center text-white text-sm font-bold shrink-0`}>
-                    {review.initials}
+                  <div className={`w-10 h-10 rounded-full bg-teal-600 flex items-center justify-center text-white text-sm font-bold shrink-0`}>
+                    {review.name.charAt(0).toUpperCase()}
                   </div>
                   <div>
                     <div className="text-white text-sm font-semibold">{review.name}</div>
-                    <div className="text-gray-400 text-xs">{review.loc}</div>
+                    <div className="text-gray-400 text-xs">Google review, {review.date}</div>
                   </div>
                 </div>
-                <div className="text-yellow-400 text-xs mb-2">★★★★★ <span className="text-gray-400 ml-1">{review.service}</span></div>
+                <div className="text-yellow-400 text-xs mb-2">★★★★★ <span className="text-gray-400 ml-1">{review.project}</span></div>
                 <p className="text-sm text-gray-200 flex-1">"{review.text}"</p>
               </div>
             ))}
@@ -1176,17 +1124,6 @@ export default function Home() {
                 </p>
                 <span className="text-teal-700 text-sm font-semibold mt-4 inline-block">Read more &rarr;</span>
               </div>
-            </Link>
-          </div>
-
-          {/* Projects Gallery Link */}
-          <div className="mt-8 bg-white border border-gray-200 rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center gap-3">
-            <div>
-              <span className="text-sm font-semibold text-gray-900">See Our Work</span>
-              <p className="text-sm text-gray-600 mt-0.5">Browse completed projects from homes across Metro East IL and St. Louis — deck repairs, drywall, doors, and more.</p>
-            </div>
-            <Link href="/projects/" className="text-sm font-semibold text-teal-800 hover:underline whitespace-nowrap sm:ml-auto flex-shrink-0">
-              View project gallery →
             </Link>
           </div>
 

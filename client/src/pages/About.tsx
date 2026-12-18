@@ -24,13 +24,13 @@ export default function About() {
             <span className="text-xs uppercase tracking-[0.18em] text-teal-700">Meet Your Handyman</span>
             <h2 className="text-3xl font-bold mt-2 mb-4 text-gray-900">Phil Green</h2>
             <p className="text-gray-700 mb-4">
-              Phil Green is the owner and lead craftsman behind Hero Handyman Pro. With over 35 years of hands-on experience in home repair, carpentry, and exterior work, Phil has built a reputation across the Metro East for showing up on time, doing the job right, and treating every home with the same care he'd give his own.
+              Phil Green is the owner and founder of Hero Handyman Pro. With over 35 years of hands-on experience in home repair, carpentry, and exterior work, Phil has built a reputation across the Metro East for showing up on time, doing the job right, and treating every home with the same care he'd give his own.
             </p>
             <p className="text-gray-700 mb-4">
               Phil has spent decades building one of the most trusted handyman services in the Metro East. Hero Handyman Pro is the culmination of that experience — same team, same values, same commitment to quality that homeowners in Edwardsville, O'Fallon, and the greater St. Louis area have relied on for years.
             </p>
             <p className="text-gray-700">
-              Whether it's a leaky faucet, a rotted deck board, a sticky door, or a full exterior carpentry project, Phil brings the same level of professionalism and craftsmanship to every job — no matter the size.
+              Whether it's a leaky faucet, a rotted deck board, a sticky door, or a full exterior carpentry project, our technicians bring the same level of professionalism and craftsmanship to every job — no matter the size.
             </p>
           </div>
           <div className="flex justify-center">
@@ -71,7 +71,7 @@ export default function About() {
         <div className="max-w-[1120px] mx-auto text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Get Started?</h2>
           <p className="text-teal-100 mb-6 max-w-xl mx-auto">
-            Call Phil directly or request a free quote online. Most jobs can be scheduled within 1–2 business days.
+            Call us or request a free quote online. Most jobs can be scheduled within 1–2 business days.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:800-741-6056" className="inline-block bg-white text-teal-700 font-bold px-8 py-3 rounded-full hover:bg-teal-50 transition-colors">

@@ -1,3 +1,4 @@
+import { googleReviews as g } from "@/data/googleReviews";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Check, Phone, Wrench, Home, Clock, Shield, MessageSquare, Star, Hammer, DoorOpen } from "lucide-react";
@@ -255,7 +256,7 @@ export default function HandymanBellevilleIL() {
         <div className="max-w-[1120px] mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#0b1220]">
-              What Belleville Homeowners Say
+              What Our Customers Are Saying
             </h2>
             <div className="flex justify-center gap-1 mb-4">
               {[1, 2, 3, 4, 5].map((star) => (
@@ -265,11 +266,7 @@ export default function HandymanBellevilleIL() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {[
-              { text: "Hero Handyman fixed our deck and replaced a rotted fascia board in the same visit. Professional, on time, and reasonably priced.", author: "Belleville Homeowner" },
-              { text: "They patched drywall and installed a new storm door in one afternoon. Great communication throughout the whole job.", author: "Belleville Homeowner" },
-              { text: "Finally a handyman who shows up when they say they will. Fair pricing and quality work. Will use again for sure.", author: "Belleville Homeowner" },
-            ].map((testimonial, i) => (
+            {[g.hadenBaker, g.nick, g.erikShannon].map((testimonial, i) => (
               <div key={i} className="bg-white rounded-2xl p-8 shadow-sm border border-[#e5e7eb]">
                 <div className="flex gap-1 mb-4">
                   {[1, 2, 3, 4, 5].map((star) => (
@@ -277,7 +274,7 @@ export default function HandymanBellevilleIL() {
                   ))}
                 </div>
                 <p className="text-[#374151] mb-6 italic">"{testimonial.text}"</p>
-                <p className="text-[#6b7280] font-medium">— {testimonial.author}</p>
+                <p className="text-[#6b7280] font-medium">— {testimonial.name}, Google review, {testimonial.date}</p>
               </div>
             ))}
           </div>

@@ -25,12 +25,6 @@
     <priority>0.8</priority>
   </url>
   <!-- /booking/ removed from sitemap: noindex utility page -->
-  <url>
-    <loc>https://www.herohandymanpro.com/projects/</loc>
-    <lastmod>2026-05-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
   <!-- /terms/ and /privacy/ removed from sitemap per Phase 2 SEO cleanup (legal pages don't need indexing) -->
   <url>
     <loc>https://www.herohandymanpro.com/membership/</loc>

@@ -19,7 +19,6 @@ const ServiceDetail = lazy(() => import("./pages/ServiceDetail"));
 const DeckRepair = lazy(() => import("./pages/DeckRepair"));
 const ServiceAreas = lazy(() => import("./pages/ServiceAreas"));
 const CityPage = lazy(() => import("./pages/CityPage"));
-const Projects = lazy(() => import("./pages/Projects"));
 const Reviews = lazy(() => import("./pages/Reviews"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -260,7 +259,7 @@ function Router() {
         <Route path="/service-areas/" component={ServiceAreas} />
         
         {/* Other Pages */}
-        <Route path="/projects/" component={Projects} />
+        <Route path="/projects/"><Redirect to="/reviews/" /></Route>
         <Route path="/reviews/" component={Reviews} />
         <Route path="/about/" component={About} />
         <Route path="/contact/" component={Contact} />
