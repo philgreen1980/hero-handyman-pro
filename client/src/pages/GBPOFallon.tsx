@@ -3,7 +3,6 @@ import { Phone, MapPin, Star, Clock, Shield, Award, Wrench, Home, Hammer, Zap, C
 import { SetPagePhone } from '@/contexts/PhoneContext';
 import { Button } from '@/components/ui/button';
 import { ServiceAreaMap } from '@/components/ServiceAreaMap';
-import { SeasonalPromoBanner } from '@/components/SeasonalPromoBanner';
 import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import { LocationFAQ } from '@/components/LocationFAQ';
 import SEO from '@/components/SEO';
@@ -82,24 +81,9 @@ export default function GBPOFallon() {
                 ))}
               </div>
               <span className="text-white font-semibold">4.9 Stars</span>
-              <span className="text-orange-100">(135 Google Reviews)</span>
+              <span className="text-orange-100">(142 Google Reviews)</span>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Seasonal Promotion Banner */}
-      <section className="py-8 bg-white">
-        <div className="container">
-          <SeasonalPromoBanner
-            city="O'Fallon"
-            promotion={{
-              title: "Spring & Summer Home Repair Specials",
-              description: "Get your home ready for the season with professional handyman services from Hero Handyman Pro. From drywall repairs and door replacements to deck repairs and punch-list projects, we make home repair easy.",
-              discount: "Free Est.",
-              validUntil: "August 31, 2026"
-            }}
-          />
         </div>
       </section>
 

@@ -3,7 +3,6 @@ import { Phone, MapPin, Star, Clock, Shield, Award, Wrench, Hammer, DoorOpen } f
 import { SetPagePhone } from '@/contexts/PhoneContext';
 import { Button } from '@/components/ui/button';
 import { ServiceAreaMap } from '@/components/ServiceAreaMap';
-import { SeasonalPromoBanner } from '@/components/SeasonalPromoBanner';
 import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import { LocationFAQ } from '@/components/LocationFAQ';
 import SEO from '@/components/SEO';
@@ -81,25 +80,10 @@ export default function GBPEdwardsville() {
                   <Star key={i} className="w-5 h-5 fill-current" />
                 ))}
               </div>
-              <span className="text-white font-semibold">4.9 Stars</span>
-              <span className="text-orange-100">(237 Google Reviews)</span>
+              <span className="text-white font-semibold">4.8 Stars</span>
+              <span className="text-orange-100">(257 Google Reviews)</span>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Seasonal Promotion Banner */}
-      <section className="py-8 bg-white">
-        <div className="container">
-          <SeasonalPromoBanner
-            city="Edwardsville"
-            promotion={{
-              title: "Spring & Summer Home Repair Specials",
-              description: "Get your home ready for the season with professional handyman services from Hero Handyman Pro. From drywall repairs and door replacements to deck repairs and punch-list projects, we make home repair easy.",
-              discount: "Free Est.",
-              validUntil: "August 31, 2026"
-            }}
-          />
         </div>
       </section>
 
@@ -128,7 +112,7 @@ export default function GBPEdwardsville() {
                 <Award className="w-8 h-8 text-[#E85818]" />
               </div>
               <h3 className="font-semibold text-lg mb-2">Top-Rated Service</h3>
-              <p className="text-gray-600">4.9-star Google rating</p>
+              <p className="text-gray-600">4.8-star Google rating</p>
             </div>
           </div>
         </div>
