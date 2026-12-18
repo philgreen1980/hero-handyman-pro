@@ -83,8 +83,8 @@ export default function LocationServiceSchema({
           ],
           "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "127"
+            "ratingValue": "4.8",
+            "reviewCount": "460"
           }
         },
         // Service Schema

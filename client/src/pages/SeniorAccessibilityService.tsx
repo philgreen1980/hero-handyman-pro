@@ -98,7 +98,7 @@ export default function SeniorAccessibilityService() {
                   <div className="flex gap-1">
                     {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-[#ff5b00] text-[#ff5b00]" />)}
                   </div>
-                  <span className="text-white font-semibold">4.9 · 127+ Reviews</span>
+                  <span className="text-white font-semibold">4.8 · 460 Google Reviews</span>
                 </div>
                 {[
                   "Grab bars anchored into studs — never adhesive",
@@ -350,7 +350,7 @@ export default function SeniorAccessibilityService() {
             <h2 className="text-3xl font-bold text-[#0b1220] mb-2">What Families Are Saying</h2>
             <div className="flex items-center justify-center gap-2 text-[#ff5b00]">
               {[...Array(5)].map((_, j) => <Star key={j} className="h-5 w-5 fill-[#ff5b00]" />)}
-              <span className="text-[#4b5563] ml-2">4.9 average · 127+ reviews</span>
+              <span className="text-[#4b5563] ml-2">4.8 average · 460 Google reviews</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">

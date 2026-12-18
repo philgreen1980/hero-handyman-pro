@@ -165,7 +165,7 @@ export default function Projects() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
               { value: "500+", label: "Projects Completed" },
-              { value: "5.0 Stars", label: "Average Rating" },
+              { value: "4.8 Stars", label: "460 Google Reviews" },
               { value: "15+", label: "Cities Served" },
               { value: "Same Week", label: "Scheduling Available" },
             ].map((stat) => (

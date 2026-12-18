@@ -63,7 +63,7 @@ const faqSchema = {
       "name": "What is the best handyman in St. Louis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The best handyman for your project is one who has strong local reviews, communicates clearly, provides written estimates, and has experience with your specific type of repair. Hero Handyman Pro has 235+ five-star reviews across St. Louis and Metro East Illinois."
+        "text": "The best handyman for your project is one who has strong local reviews, communicates clearly, provides written estimates, and has experience with your specific type of repair. Hero Handyman Pro has 460 Google reviews averaging 4.8 stars across St. Louis and Metro East Illinois."
       }
     },
     {
@@ -184,7 +184,7 @@ export default function HowToChooseHandyman() {
             Also check how the owner responds to reviews — especially negative ones. A professional who responds calmly and constructively to criticism is far more trustworthy than one who argues with unhappy customers online.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Hero Handyman Pro has 235+ verified Google reviews from homeowners in{" "}
+            Hero Handyman Pro has 460 Google reviews averaging 4.8 stars from homeowners in{" "}
             <Link href="/gbp/edwardsville-il/" className="text-[#ff5b00] hover:underline">Edwardsville</Link>,{" "}
             <Link href="/gbp/ofallon-il/" className="text-[#ff5b00] hover:underline">O'Fallon</Link>,{" "}
             <Link href="/handyman-belleville-il" className="text-[#ff5b00] hover:underline">Belleville</Link>, and across the Metro East.

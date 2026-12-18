@@ -73,9 +73,6 @@ export default function Membership() {
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-teal-700 via-teal-800 to-cyan-900 text-white py-16 px-6">
         <div className="container max-w-[1120px] mx-auto text-center">
-          <div className="inline-block bg-orange-500 text-white px-4 py-2 rounded-full text-sm font-bold mb-4">
-            🎉 SUMMER SPECIAL: Free Deck Design Service (June-August 2026)
-          </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Hero Handyman Pro Membership Plan
           </h1>
@@ -157,27 +154,6 @@ export default function Membership() {
           <p className="text-center text-gray-600 mt-6">
             *Based on average homeowner usage. Your savings may vary.
           </p>
-        </div>
-      </section>
-
-      {/* Spring Special */}
-      <section className="py-16 px-6 bg-gradient-to-r from-orange-50 to-amber-50 border-y border-orange-200">
-        <div className="container max-w-[900px] mx-auto text-center">
-          <div className="bg-white rounded-2xl p-8 shadow-lg border-2 border-orange-500">
-            <div className="inline-block bg-orange-500 text-white px-4 py-2 rounded-full text-sm font-bold mb-4">
-              LIMITED TIME OFFER
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Summer Special: June to August 2026
-            </h2>
-            <p className="text-xl text-gray-700 mb-6">
-              Join now and receive a <strong>FREE Deck Design Service</strong> (valued at $250)
-            </p>
-            <p className="text-gray-600">
-              Perfect timing to plan your outdoor space before fall! Our expert will assess your deck needs, 
-              provide design recommendations, and give you a detailed quote — completely free with your membership.
-            </p>
-          </div>
         </div>
       </section>
 
@@ -270,10 +246,6 @@ export default function Membership() {
                         <span>Hero Handyman Pro Membership</span>
                         <span className="font-semibold">$97.00</span>
                       </div>
-                      <div className="flex justify-between text-green-600">
-                        <span>Spring Special: Free Deck Design</span>
-                        <span className="font-semibold">$0.00</span>
-                      </div>
                       <div className="border-t pt-2 mt-2 flex justify-between text-lg font-bold">
                         <span>Total Due Today</span>
                         <span className="text-teal-700">$97.00</span>
@@ -343,16 +315,6 @@ export default function Membership() {
                   All our handyman services qualify for the 15% discount: deck repair, door installation, 
                   drywall repair, bathroom remodeling, window installation, and more. Large projects over $5,000 
                   receive a custom discount quote.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardContent className="p-6">
-                <h3 className="font-bold text-lg mb-2">When does the Summer Special end?</h3>
-                <p className="text-gray-600">
-                  The free deck design service is available for memberships purchased between June 1 and August 31, 2026. 
-                  The design service must be scheduled by September 30, 2026.
                 </p>
               </CardContent>
             </Card>

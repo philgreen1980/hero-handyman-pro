@@ -370,7 +370,7 @@ export default function GBPDesPeres() {
               What West St. Louis Customers Say
             </h2>
             <p className="text-center text-gray-600 mb-12">
-              Real reviews from homeowners in Chesterfield, Kirkwood, Ballwin, and surrounding communities
+              Google reviews left on our West St. Louis profile, in our customers' own words
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -381,11 +381,11 @@ export default function GBPDesPeres() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Phil and his team did an amazing job repairing our deck. They were professional, on time, and the quality of work exceeded our expectations. Highly recommend for anyone in West County!"
+                  {"\"This is my third time using Hero Handyman Pro. I had 6 electrical outlets and 2 light switches replaced . They did an awesome job each time ! First job was for subfloor repair and the second was for a new deck. I plan on using them again in the future\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Jennifer M.</p>
-                  <p className="text-sm text-gray-600">Chesterfield, MO</p>
+                  <p className="font-semibold text-gray-900">Debbie Dudzik</p>
+                  <p className="text-sm text-gray-600">Google review, November 2026</p>
                 </div>
               </div>
 
@@ -396,11 +396,11 @@ export default function GBPDesPeres() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "We needed several doors repaired and new trim installed in our Kirkwood home. Hero Handyman Pro was responsive, fair-priced, and did excellent work. Will definitely use them again."
+                  {"\"James did a wonderful job replacing a window in our garage and recaulking our shower. He was professional, knowledgeable, efficient, and friendly. He did a great job of cleaning up after his work and kept us up to date throughout the entire process.\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Robert K.</p>
-                  <p className="text-sm text-gray-600">Kirkwood, MO</p>
+                  <p className="font-semibold text-gray-900">Carey Krieger</p>
+                  <p className="text-sm text-gray-600">Google review, March 2026</p>
                 </div>
               </div>
 
@@ -411,11 +411,11 @@ export default function GBPDesPeres() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Outstanding service from start to finish. They fixed our drywall damage and painted our living room. Clean, efficient, and the results look great. Best handyman service in West County!"
+                  {"\"I am so happy with the job Jeff completed at my house. The new deck looks fabulous. A truly great experience. Professional all the way.\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Susan T.</p>
-                  <p className="text-sm text-gray-600">Ballwin, MO</p>
+                  <p className="font-semibold text-gray-900">Jan Blassie</p>
+                  <p className="text-sm text-gray-600">Google review, May 2024</p>
                 </div>
               </div>
             </div>
@@ -524,6 +524,8 @@ export default function GBPDesPeres() {
         state="MO"
         pageUrl="/gbp/des-peres-mo/"
         phone="+1-314-931-3732"
+        ratingValue="4.8"
+        reviewCount="61"
       />
 
       {/* ── Final CTA Section ── */}

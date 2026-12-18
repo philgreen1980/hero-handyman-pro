@@ -387,8 +387,8 @@ export default function HandymanBellevilleIL() {
         },
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "47"
+          "ratingValue": "4.8",
+          "reviewCount": "460"
         }
       })}} />
     </div>

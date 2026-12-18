@@ -232,7 +232,7 @@ export default function GBPEdwardsville() {
               What Edwardsville Customers Say
             </h2>
             <p className="text-center text-gray-600 mb-12">
-              Real reviews from your neighbors in Edwardsville and surrounding communities
+              Google reviews left on our Edwardsville profile, in our customers' own words
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -244,11 +244,11 @@ export default function GBPEdwardsville() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "We hired Hero Handyman Pro to remodel our Edwardsville bathroom. They were incredibly professional, stayed on budget, and the finished product is stunning. Best contractor we've worked with!"
+                  {"\"Highly recommend Hero Handyman! We used them a few times for our new home, including installing light fixtures, hanging doors, replacing door hardware throughout, and relocating a dryer vent. Jeff is timely, professional, and highly knowledgeable. Their office is also very responsive, and I always get to speak to a live person when I call. Great service!\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Karen W.</p>
-                  <p className="text-sm text-gray-600">Edwardsville, IL</p>
+                  <p className="font-semibold text-gray-900">Tammy Tvetene</p>
+                  <p className="text-sm text-gray-600">Google review, August 2026</p>
                 </div>
               </div>
 
@@ -260,11 +260,11 @@ export default function GBPEdwardsville() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Phil built us a beautiful new deck at our Glen Carbon home. His attention to detail and craftsmanship is outstanding. We get compliments from neighbors all the time. Worth every penny!"
+                  {"\"Gabriel did a great job installing a handrail leading to our patio. He is very personable and experienced, and completed the job quickly and professionally. We now can safely go up and down the steps without fear of falling. Scheduling, timeliness, and satisfaction were all accomplished with ease. Highly recommend.\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Thomas H.</p>
-                  <p className="text-sm text-gray-600">Glen Carbon, IL</p>
+                  <p className="font-semibold text-gray-900">Tom Robichau</p>
+                  <p className="text-sm text-gray-600">Google review, August 2026</p>
                 </div>
               </div>
 
@@ -276,11 +276,11 @@ export default function GBPEdwardsville() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Quick response time and excellent work! They repaired our Collinsville home's damaged trim and replaced several interior doors. Clean, efficient, and reasonably priced. Highly recommend!"
+                  {"\"Great experience. They fixed a laundry list of deferred maintenance (loose patio tiles, some crumbling deck pieces, gutter cleaning, mirror anchoring, shower caulking, etc). Clear communication. Fair pricing. Arrived on time and did high quality work. Will use them again!\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Lisa M.</p>
-                  <p className="text-sm text-gray-600">Collinsville, IL</p>
+                  <p className="font-semibold text-gray-900">Jason Kempf</p>
+                  <p className="text-sm text-gray-600">Google review, May 2026</p>
                 </div>
               </div>
             </div>
@@ -325,6 +325,8 @@ export default function GBPEdwardsville() {
         state="IL"
         pageUrl="/gbp/edwardsville-il/"
         phone="+1-618-368-4335"
+        ratingValue="4.8"
+        reviewCount="257"
       />
 
       {/* CTA Section */}

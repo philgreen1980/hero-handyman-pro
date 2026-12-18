@@ -34,7 +34,7 @@ export default function CarpentryServicesGlenCarbon() {
               </Link>
             </div>
             <div className="flex flex-wrap gap-6 mt-8 text-sm text-gray-400">
-              <span className="flex items-center gap-1"><Star className="w-4 h-4 text-yellow-400 fill-yellow-400" /> 4.9 Star Rated</span>
+              <span className="flex items-center gap-1"><Star className="w-4 h-4 text-yellow-400 fill-yellow-400" /> 4.8 Stars · 460 Google Reviews</span>
               <span className="flex items-center gap-1"><Check className="w-4 h-4 text-teal-400" /> Insured & Bonded</span>
               <span className="flex items-center gap-1"><Check className="w-4 h-4 text-teal-400" /> Same-Day Available</span>
               <span className="flex items-center gap-1"><Check className="w-4 h-4 text-teal-400" /> Serving Glen Carbon IL</span>

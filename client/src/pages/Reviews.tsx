@@ -8,22 +8,16 @@ const reviewCategories = [
     title: "Handyman Services Reviews",
     href: "/reviews/handyman/",
     description: "Reviews for general home repair, maintenance, and handyman services across St. Louis and Metro East.",
-    rating: 4.9,
-    count: 47,
   },
   {
     title: "Deck Repair Reviews",
     href: "/reviews/deck-repair/",
     description: "Customer reviews for deck board replacement, rail repair, stair repair, and deck restoration projects.",
-    rating: 5.0,
-    count: 18,
   },
   {
     title: "Door Installation Reviews",
     href: "/reviews/door-installation/",
     description: "Reviews for front door replacement, interior door installation, and door hardware upgrades.",
-    rating: 4.9,
-    count: 23,
   },
 ];
 
@@ -80,14 +74,14 @@ export default function Reviews() {
             Customer Reviews
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl">
-            See what homeowners across St. Louis &amp; Metro East are saying about Hero Handyman Pro. 4.9 stars across 88+ verified reviews.
+            See what homeowners across St. Louis &amp; Metro East are saying about Hero Handyman Pro. 4.8 stars across 460 Google reviews.
           </p>
           <div className="flex items-center gap-2 mt-4">
             {[1,2,3,4,5].map(i => (
               <Star key={i} className="w-6 h-6 text-amber-400 fill-amber-400" />
             ))}
-            <span className="text-amber-400 font-bold text-lg ml-1">4.9</span>
-            <span className="text-gray-400 text-sm ml-1">(88+ reviews)</span>
+            <span className="text-amber-400 font-bold text-lg ml-1">4.8</span>
+            <span className="text-gray-400 text-sm ml-1">(460 Google reviews)</span>
           </div>
         </div>
       </section>
@@ -113,8 +107,6 @@ export default function Reviews() {
                     {[1,2,3,4,5].map(i => (
                       <Star key={i} className="w-4 h-4 text-amber-400 fill-amber-400" />
                     ))}
-                    <span className="text-amber-600 font-bold text-sm">{cat.rating}</span>
-                    <span className="text-gray-400 text-xs">({cat.count})</span>
                   </div>
                   <h3 className="font-bold text-gray-900 text-lg mb-2 group-hover:text-teal-700 transition-colors">
                     {cat.title}

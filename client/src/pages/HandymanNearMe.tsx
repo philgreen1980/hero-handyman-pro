@@ -37,7 +37,7 @@ export default function HandymanNearMe() {
           {/* Trust Badges */}
           <div className="flex flex-wrap justify-center gap-6 mt-10">
             {[
-              { icon: Star, text: "4.9★ Rated" },
+              { icon: Star, text: "4.8★ · 460 Google Reviews" },
               { icon: Shield, text: "Insured & Bonded" },
               { icon: Clock, text: "Same/Next-Day Available" },
               { icon: Check, text: "Transparent Pricing" },
@@ -171,7 +171,7 @@ export default function HandymanNearMe() {
                   { title: "Trusted Local Handyman", desc: "We're not a franchise or a national chain. Phil and his team are your neighbors, with deep roots in the Metro East and West County communities we serve." },
                   { title: "Fast Response Times", desc: "We offer same-day and next-day availability for most repairs. When something breaks, you shouldn't have to wait weeks for a callback." },
                   { title: "Experienced Craftsmanship", desc: "35+ years of hands-on residential repair experience. We've seen every type of home repair problem and know how to fix it right the first time." },
-                  { title: "High Customer Ratings", desc: "4.9-star average across Google reviews. Homeowners in Edwardsville, O'Fallon, and Chesterfield consistently recommend us to their neighbors." },
+                  { title: "High Customer Ratings", desc: "4.8-star average across Google reviews. Homeowners in Edwardsville, O'Fallon, and Chesterfield consistently recommend us to their neighbors." },
                 ].map((item, i) => (
                   <div key={i} className="flex gap-4">
                     <div className="bg-[#ff5b00]/10 rounded-full p-2 h-fit mt-1">
@@ -454,8 +454,8 @@ export default function HandymanNearMe() {
         ],
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "127",
+          "ratingValue": "4.8",
+          "reviewCount": "460",
           "bestRating": "5"
         },
         "sameAs": [

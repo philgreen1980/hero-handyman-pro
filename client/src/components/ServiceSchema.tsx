@@ -33,8 +33,8 @@ export default function ServiceSchema({
         "priceRange": "$$",
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "127"
+          "ratingValue": "4.8",
+          "reviewCount": "460"
         }
       },
       "areaServed": {

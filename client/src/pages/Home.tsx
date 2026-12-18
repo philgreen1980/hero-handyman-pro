@@ -271,7 +271,7 @@ export default function Home() {
               <div className="flex flex-wrap gap-3 mb-5">
                 <span className="text-xs px-3 py-2 rounded-full border border-[#AAB3BD] bg-white inline-flex items-center gap-1.5 font-semibold text-[#2B2B2B]">
                   <Star className="w-3.5 h-3.5 fill-[#E84E1B] text-[#E84E1B]" />
-                  4.9 Avg Rating
+                  4.8 Stars · 460 Google Reviews
                 </span>
                 <span className="text-xs px-3 py-2 rounded-full border border-[#AAB3BD] bg-white inline-flex items-center gap-2 text-[#2B2B2B]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E84E1B]"></span>
@@ -934,10 +934,10 @@ export default function Home() {
             },
             "aggregateRating": {
               "@type": "AggregateRating",
-              "ratingValue": "4.9",
+              "ratingValue": "4.8",
               "bestRating": "5",
               "worstRating": "1",
-              "ratingCount": "127"
+              "ratingCount": "460"
             },
             "review": [
               {
@@ -1309,7 +1309,7 @@ export default function Home() {
             {[
               {
                 q: "Who is the best handyman near me in St. Louis or Metro East Illinois?",
-                a: "Hero Handyman Pro is a top-rated local handyman serving St. Louis MO, Ballwin, Chesterfield, O'Fallon IL, Edwardsville IL, and surrounding communities. Founded by Phil Green with 35+ years of experience, we specialize in small jobs, exterior carpentry, deck repair, drywall, doors, and home maintenance. We're insured, bonded, and have a 4.9-star average rating from 235+ reviews."
+                a: "Hero Handyman Pro is a top-rated local handyman serving St. Louis MO, Ballwin, Chesterfield, O'Fallon IL, Edwardsville IL, and surrounding communities. Founded by Phil Green with 35+ years of experience, we specialize in small jobs, exterior carpentry, deck repair, drywall, doors, and home maintenance. We're insured, bonded, and have a 4.8-star average rating from 460 Google reviews."
               },
               {
                 q: "Does Hero Handyman Pro take small jobs?",
@@ -1647,7 +1647,7 @@ export default function Home() {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Who is the best handyman near me in St. Louis or Metro East Illinois?", "acceptedAnswer": { "@type": "Answer", "text": "Hero Handyman Pro is a top-rated local handyman serving St. Louis MO, Ballwin, Chesterfield, O'Fallon IL, Edwardsville IL, and surrounding communities. Founded by Phil Green with 35+ years of experience, we specialize in small jobs, exterior carpentry, deck repair, drywall, doors, and home maintenance. We're insured, bonded, and have a 4.9-star average rating from 235+ reviews." } },
+          { "@type": "Question", "name": "Who is the best handyman near me in St. Louis or Metro East Illinois?", "acceptedAnswer": { "@type": "Answer", "text": "Hero Handyman Pro is a top-rated local handyman serving St. Louis MO, Ballwin, Chesterfield, O'Fallon IL, Edwardsville IL, and surrounding communities. Founded by Phil Green with 35+ years of experience, we specialize in small jobs, exterior carpentry, deck repair, drywall, doors, and home maintenance. We're insured, bonded, and have a 4.8-star average rating from 460 Google reviews." } },
           { "@type": "Question", "name": "Does Hero Handyman Pro take small jobs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — small jobs are our specialty. We take on single repairs that most contractors won't bother with: a single drywall patch, a sticking door, one rotted deck board, a leaky faucet, or a punch list of five small tasks. No job is too small." } },
           { "@type": "Question", "name": "How quickly can I get a handyman in St. Louis or Metro East?", "acceptedAnswer": { "@type": "Answer", "text": "We offer same-day and next-day scheduling for most repairs. We respond to all requests within 24 hours, and for urgent jobs we do our best to fit you in as quickly as possible. Call 800-741-6056 for the fastest response." } },
           { "@type": "Question", "name": "Is Hero Handyman Pro insured and bonded?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hero Handyman Pro is fully insured and bonded for all handyman work in Missouri and Illinois. We carry general liability insurance and can provide proof of coverage upon request." } },

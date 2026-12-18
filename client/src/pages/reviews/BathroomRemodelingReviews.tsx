@@ -83,8 +83,8 @@ export default function BathroomRemodelingReviews() {
                   <Star key={star} className="w-6 h-6 fill-orange-500 text-orange-500" />
                 ))}
               </div>
-              <span className="text-2xl font-bold">4.9</span>
-              <span className="text-teal-100">({reviews.length} bathroom remodeling reviews)</span>
+              <span className="text-2xl font-bold">4.8</span>
+              <span className="text-teal-100">(460 Google reviews)</span>
             </div>
           </div>
         </div>

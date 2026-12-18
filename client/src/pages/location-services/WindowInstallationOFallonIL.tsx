@@ -67,8 +67,8 @@ export default function WindowInstallationOFallonIL() {
             </div>
             <div>
               <Star className="w-8 h-8 text-secondary mx-auto mb-2" />
-              <div className="font-semibold text-foreground">4.9 Rating</div>
-              <div className="text-sm text-muted-foreground">235+ Reviews</div>
+              <div className="font-semibold text-foreground">4.8 Rating</div>
+              <div className="text-sm text-muted-foreground">460 Google Reviews</div>
             </div>
           </div>
         </div>
