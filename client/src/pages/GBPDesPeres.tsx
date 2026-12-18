@@ -3,7 +3,6 @@ import { Phone, MapPin, Star, Clock, Shield, Award, CheckCircle, Wrench, DoorOpe
 import { SetPagePhone } from '@/contexts/PhoneContext';
 import { Button } from '@/components/ui/button';
 import { ServiceAreaMap } from '@/components/ServiceAreaMap';
-import { SeasonalPromoBanner } from '@/components/SeasonalPromoBanner';
 import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import { LocationFAQ } from '@/components/LocationFAQ';
 import SEO from '@/components/SEO';
@@ -179,21 +178,6 @@ export default function GBPDesPeres() {
               <span className="text-orange-100">(60+ Google Reviews)</span>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ── Seasonal Promotion Banner ── */}
-      <section className="py-8 bg-white">
-        <div className="container">
-          <SeasonalPromoBanner
-            city="West St. Louis"
-            promotion={{
-              title: "Spring Special: Deck & Exterior Repairs",
-              description: "Get your deck and exterior ready for spring! Free inspection included with any deck repair or exterior carpentry service.",
-              discount: "15% OFF",
-              validUntil: "June 30, 2026"
-            }}
-          />
         </div>
       </section>
 

@@ -1140,7 +1140,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   "/gbp/edwardsville-il/": {
     title: "Handyman in Edwardsville, IL — Same-Day | Veteran-Owned",
     fullTitle: true,
-    description: "Veteran-owned Edwardsville handyman — 4.9★ from 240+ locals. Drywall, decks, doors & more. Same/next-day, insured & bonded. Call 800-741-6056.",
+    description: "Veteran-owned Edwardsville handyman — 4.8★ from 250+ locals. Drywall, decks, doors & more. Same/next-day, insured & bonded. Call 800-741-6056.",
     h1: "Your Trusted Handyman in Edwardsville, IL",
     bodySnippet: "Hero Handyman Pro serves Edwardsville, IL homeowners with professional handyman services. Same/next-day availability. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/gbp/edwardsville-il/",
@@ -1167,7 +1167,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   "/gbp/edwardsville": {
     title: "Handyman in Edwardsville, IL — Same-Day | Veteran-Owned",
     fullTitle: true,
-    description: "Veteran-owned Edwardsville handyman — 4.9★ from 240+ locals. Drywall, decks, doors & more. Same/next-day, insured & bonded. Call 800-741-6056.",
+    description: "Veteran-owned Edwardsville handyman — 4.8★ from 250+ locals. Drywall, decks, doors & more. Same/next-day, insured & bonded. Call 800-741-6056.",
     h1: "Your Trusted Handyman in Edwardsville, IL",
     bodySnippet: "Hero Handyman Pro serves Edwardsville, IL homeowners with professional handyman services. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/gbp/edwardsville-il/",
