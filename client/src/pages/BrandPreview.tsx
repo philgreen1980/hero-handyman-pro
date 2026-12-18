@@ -132,7 +132,7 @@ export default function BrandPreview() {
               <div className="flex flex-wrap gap-3 mb-5">
                 <span className="text-xs px-3 py-2 rounded-full border-2 bg-white inline-flex items-center gap-1.5 font-semibold" style={{ borderColor: BRAND.orangeRed }}>
                   <Star className="w-3.5 h-3.5 fill-[#E85818] text-[#E85818]" />
-                  4.9 Avg Rating
+                  4.8 Stars · 460 Google Reviews
                 </span>
                 <span className="text-xs px-3 py-2 rounded-full border border-gray-300 bg-white inline-flex items-center gap-2">
                   <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: BRAND.orangeRed }}></span>

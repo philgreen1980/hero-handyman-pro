@@ -73,7 +73,7 @@ export default function HandymanKirkwoodMO() {
           {/* Trust Badges */}
           <div className="flex flex-wrap justify-center gap-6 mt-10">
             {[
-              { icon: Star, text: "4.9★ Rated" },
+              { icon: Star, text: "4.8★ · 460 Google Reviews" },
               { icon: Shield, text: "Insured & Bonded" },
               { icon: Clock, text: "Same/Next-Day Available" },
               { icon: Check, text: "Transparent Pricing" },

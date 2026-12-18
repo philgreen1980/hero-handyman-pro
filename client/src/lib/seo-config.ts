@@ -226,14 +226,14 @@ export const seoConfig = {
   
   serviceAreas: {
     title: "Service Areas | St. Louis & Metro East Illinois",
-    description: "Hero Handyman Pro serves 8+ cities across Metro East IL & St. Louis. Edwardsville, O'Fallon, Belleville, Collinsville & more. Insured, bonded, 4.9★ reviews. Call today.",
+    description: "Hero Handyman Pro serves 8+ cities across Metro East IL & St. Louis. Edwardsville, O'Fallon, Belleville, Collinsville & more. Insured, bonded, 4.8★ reviews. Call today.",
     keywords: "handyman service areas, St Louis service area, Metro East handyman coverage",
     canonicalUrl: "https://www.herohandymanpro.com/service-areas/"
   },
   
   reviews: {
     title: "Handyman Reviews | St. Louis & Metro East",
-    description: "4.9-star rated handyman across St. Louis & Metro East. Read real reviews from O'Fallon, Edwardsville, and Belleville homeowners who hired Hero Handyman Pro.",
+    description: "4.8-star rated handyman across St. Louis & Metro East. Read real reviews from O'Fallon, Edwardsville, and Belleville homeowners who hired Hero Handyman Pro.",
     keywords: "handyman reviews, Hero Handyman Pro reviews, St Louis handyman testimonials",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/"
   },

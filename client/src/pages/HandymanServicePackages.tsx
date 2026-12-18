@@ -168,7 +168,7 @@ export default function HandymanServicePackages() {
             <p className="text-lg text-gray-700 flex items-center justify-center gap-6 flex-wrap">
               <span className="flex items-center gap-2">
                 <Star className="w-5 h-5 text-amber-500 fill-amber-500" />
-                <strong>4.9-star rated</strong>
+                <strong>4.8-star rated</strong>
               </span>
               <span className="text-gray-400">•</span>
               <span><strong>Locally owned</strong></span>

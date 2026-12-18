@@ -5,6 +5,9 @@ interface LocalBusinessSchemaProps {
   state: string;
   pageUrl: string;
   phone?: string;
+  /** Google rating to publish. Defaults to all three profiles combined. */
+  ratingValue?: string;
+  reviewCount?: string;
 }
 
 // Accurate geo coordinates per city
@@ -99,7 +102,7 @@ const AREA_SERVED: Record<string, Array<{ name: string; region: string }>> = {
   ],
 };
 
-export default function LocalBusinessSchema({ city, state, pageUrl, phone = "+1-800-741-6056" }: LocalBusinessSchemaProps) {
+export default function LocalBusinessSchema({ city, state, pageUrl, phone = "+1-800-741-6056", ratingValue = "4.8", reviewCount = "460" }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const geo = GEO[city] ?? (state === "IL"
       ? { lat: 38.7906, lng: -89.9994 }
@@ -164,8 +167,8 @@ export default function LocalBusinessSchema({ city, state, pageUrl, phone = "+1-
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "127",
+        "ratingValue": ratingValue,
+        "reviewCount": reviewCount,
         "bestRating": "5"
       }
     };

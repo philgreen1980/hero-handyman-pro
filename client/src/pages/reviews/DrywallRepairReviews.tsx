@@ -81,8 +81,8 @@ const reviews = [
                   <Star key={star} className="w-6 h-6 fill-orange-500 text-orange-500" />
                 ))}
               </div>
-              <span className="text-2xl font-bold">5.0</span>
-              <span className="text-slate-300">(28 verified reviews)</span>
+              <span className="text-2xl font-bold">4.8</span>
+              <span className="text-slate-300">(460 Google reviews)</span>
             </div>
           </div>
         </div>

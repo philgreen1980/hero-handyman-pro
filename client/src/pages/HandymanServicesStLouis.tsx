@@ -131,7 +131,7 @@ export default function HandymanServicesStLouis() {
               <div className="flex gap-1 text-secondary">
                 {[1,2,3,4,5].map(s => <Star key={s} className="h-5 w-5 fill-current" />)}
               </div>
-              <span className="text-primary-foreground/80 text-sm">4.9-star rated across St. Louis & Metro East</span>
+              <span className="text-primary-foreground/80 text-sm">4.8-star rated across St. Louis & Metro East</span>
             </div>
           </div>
           <div className="hidden lg:grid grid-cols-2 gap-4">
@@ -246,7 +246,7 @@ export default function HandymanServicesStLouis() {
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">What Our Clients Say</h2>
-            <p className="text-primary-foreground/80">Our reputation is built on the satisfaction of our clients. We maintain a 4.9-star rating because we consistently deliver on our promises.</p>
+            <p className="text-primary-foreground/80">Our reputation is built on the satisfaction of our clients. We maintain a 4.8-star rating because we consistently deliver on our promises.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {reviews.map((r, i) => (

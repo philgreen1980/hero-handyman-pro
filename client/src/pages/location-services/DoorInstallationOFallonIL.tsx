@@ -66,8 +66,8 @@ export default function DoorInstallationOFallonIL() {
             </div>
             <div>
               <Star className="w-8 h-8 text-orange-500 mx-auto mb-2" />
-              <div className="font-semibold text-gray-900">4.9 Rating</div>
-              <div className="text-sm text-gray-600">235+ Reviews</div>
+              <div className="font-semibold text-gray-900">4.8 Rating</div>
+              <div className="text-sm text-gray-600">460 Google Reviews</div>
             </div>
           </div>
         </div>

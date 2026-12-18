@@ -163,7 +163,7 @@ export default function FenceRepairEdwardsville() {
           <div className="flex flex-wrap gap-6 justify-center md:justify-start text-white text-sm font-semibold">
             {[
               { icon: <Shield className="h-4 w-4" />, text: "Fully Insured" },
-              { icon: <Star className="h-4 w-4" />, text: "235+ 5-Star Reviews" },
+              { icon: <Star className="h-4 w-4" />, text: "4.8 Stars, 460 Google Reviews" },
               { icon: <Clock className="h-4 w-4" />, text: "Same-Week Service" },
               { icon: <CheckCircle className="h-4 w-4" />, text: "Veteran-Owned" },
             ].map((badge, i) => (

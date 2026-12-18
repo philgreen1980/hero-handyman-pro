@@ -105,7 +105,7 @@ export default function FaucetRepairService() {
                   <div className="flex gap-1">
                     {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-[#ff5b00] text-[#ff5b00]" />)}
                   </div>
-                  <span className="text-white font-semibold">4.9 · 235+ Reviews</span>
+                  <span className="text-white font-semibold">4.8 · 460 Google Reviews</span>
                 </div>
                 {[
                   "Same-day and next-day appointments",

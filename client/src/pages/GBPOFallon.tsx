@@ -232,7 +232,7 @@ export default function GBPOFallon() {
               What O'Fallon Customers Say
             </h2>
             <p className="text-center text-gray-600 mb-12">
-              Real reviews from your neighbors in O'Fallon and Metro East Illinois
+              Google reviews left on our O'Fallon profile, in our customers' own words
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -244,11 +244,11 @@ export default function GBPOFallon() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Hero Handyman Pro installed new ceiling fans in our O'Fallon home and repaired our front porch. They were punctual, professional, and did beautiful work. Couldn't be happier!"
+                  {"\"We had a nice experience with these guys. They called me next day after I visited their website for a quote, and Roy came out soon after to check out all the repairs and updates we needed to get our home ready to sell. The quote was fair, and the techs were out within two weeks to start repairs. Everyone was nice and respectful. They took care of everything from painting to electrical work. I would definitely call on them again in the future.\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Michael R.</p>
-                  <p className="text-sm text-gray-600">O'Fallon, IL</p>
+                  <p className="font-semibold text-gray-900">Rachel Rodgers</p>
+                  <p className="text-sm text-gray-600">Google review, October 2025</p>
                 </div>
               </div>
               
@@ -260,11 +260,11 @@ export default function GBPOFallon() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "We had water damage in our Belleville bathroom and needed drywall repair. Phil responded immediately and had it fixed within two days. Great communication and quality work!"
+                  {"\"Gabriel did an amazing job replacing my window screens! He was friendly, professional, and super efficient. The new screens look perfect and fit beautifully. I really appreciate his attention to detail and great attitude — highly recommend his work!\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">Amanda L.</p>
-                  <p className="text-sm text-gray-600">Belleville, IL</p>
+                  <p className="font-semibold text-gray-900">Diana Gravot</p>
+                  <p className="text-sm text-gray-600">Google review, October 2025</p>
                 </div>
               </div>
               
@@ -276,11 +276,11 @@ export default function GBPOFallon() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-4 italic">
-                  "Excellent handyman service! They replaced our old doors and installed new trim throughout our Fairview Heights home. Fair pricing and top-notch craftsmanship. Highly recommend!"
+                  {"\"I needed some interior doors installed and they sent a very experienced professional, he did such an awesome job. You can tell he cares about his work and that's rare now a days!! Will definitely be utilizing them for other projects in the future.\""}
                 </p>
                 <div className="border-t border-gray-200 pt-3">
-                  <p className="font-semibold text-gray-900">David P.</p>
-                  <p className="text-sm text-gray-600">Fairview Heights, IL</p>
+                  <p className="font-semibold text-gray-900">Christina</p>
+                  <p className="text-sm text-gray-600">Google review, August 2025</p>
                 </div>
               </div>
             </div>
@@ -524,6 +524,8 @@ export default function GBPOFallon() {
         state="IL"
         pageUrl="/gbp/ofallon-il/"
         phone="+1-618-353-0955"
+        ratingValue="4.9"
+        reviewCount="142"
       />
 
       {/* CTA Section */}

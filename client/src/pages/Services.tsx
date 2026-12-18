@@ -128,7 +128,7 @@ export default function Services() {
           </div>
           <div className="flex flex-wrap justify-center gap-6 mt-10">
             {[
-              { icon: Star, text: "4.9★ Rated" },
+              { icon: Star, text: "4.8★ · 460 Google Reviews" },
               { icon: Check, text: "Insured & Bonded" },
               { icon: Phone, text: "We Answer the Phone" },
               { icon: Check, text: "Upfront Pricing" },
@@ -355,8 +355,8 @@ export default function Services() {
         },
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "127",
+          "ratingValue": "4.8",
+          "reviewCount": "460",
           "bestRating": "5"
         }
       })}} />

@@ -240,7 +240,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   // ── Service Areas Hub ─────────────────────────────────────────────────────
   "/service-areas/": {
     title: "Service Areas | St. Louis & Metro East Illinois",
-    description: "Hero Handyman Pro serves 8+ cities across Metro East IL & St. Louis. Edwardsville, O'Fallon, Belleville, Collinsville & more. Insured, bonded, 4.9★ reviews. Call today.",
+    description: "Hero Handyman Pro serves 8+ cities across Metro East IL & St. Louis. Edwardsville, O'Fallon, Belleville, Collinsville & more. Insured, bonded, 4.8★ reviews. Call today.",
     h1: "Service Areas — St. Louis & Metro East Illinois",
     bodySnippet: "Hero Handyman Pro serves homeowners across St. Louis, MO and Metro East Illinois including Edwardsville, O'Fallon, Belleville, Collinsville, Glen Carbon, St. Charles, and Fenton. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/service-areas/",
@@ -1184,15 +1184,15 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   // ── Reviews ───────────────────────────────────────────────────────────────
   "/reviews/": {
     title: "Handyman Reviews | St. Louis & Metro East",
-    description: "4.9-star rated handyman across St. Louis & Metro East. Read real reviews from O'Fallon, Edwardsville, and Belleville homeowners who hired Hero Handyman Pro.",
+    description: "4.8-star rated handyman across St. Louis & Metro East. Read real reviews from O'Fallon, Edwardsville, and Belleville homeowners who hired Hero Handyman Pro.",
     h1: "Handyman Reviews — St. Louis & Metro East",
-    bodySnippet: "Hero Handyman Pro has 4.9-star ratings across St. Louis, MO and Metro East Illinois. Read real reviews from homeowners in O'Fallon, Edwardsville, and Belleville. Call 800-741-6056.",
+    bodySnippet: "Hero Handyman Pro has 4.8-star ratings across St. Louis, MO and Metro East Illinois. Read real reviews from homeowners in O'Fallon, Edwardsville, and Belleville. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/",
     keywords: "handyman reviews, Hero Handyman Pro reviews, St Louis handyman testimonials",
   },
   "/reviews/deck-repair/": {
     title: "Deck Repair Reviews – St. Louis & Metro East",
-    description: "Read real customer reviews of Hero Handyman Pro's deck repair services across O'Fallon, Edwardsville, Belleville, and St. Louis. 5.0 stars from verified reviews.",
+    description: "Read real customer reviews of Hero Handyman Pro's deck repair services across O'Fallon, Edwardsville, Belleville, and St. Louis. 4.8 stars across 460 Google reviews.",
     h1: "Deck Repair Reviews",
     bodySnippet: "Hero Handyman Pro deck repair reviews from homeowners in St. Louis, MO and Metro East Illinois. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/deck-repair/",
@@ -1200,21 +1200,21 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   },
   "/reviews/door-installation/": {
     title: "Door Installation Reviews – St. Louis & Metro East",
-    description: "Read real customer reviews of Hero Handyman Pro's door installation and repair services across O'Fallon, Edwardsville, Belleville, and St. Louis. 5.0 stars from verified reviews.",
+    description: "Read real customer reviews of Hero Handyman Pro's door installation and repair services across O'Fallon, Edwardsville, Belleville, and St. Louis. 4.8 stars across 460 Google reviews.",
     h1: "Door Installation Reviews",
     bodySnippet: "Hero Handyman Pro door installation reviews from homeowners in St. Louis, MO and Metro East Illinois. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/door-installation/",
   },
   "/reviews/drywall-repair/": {
     title: "Drywall Repair Reviews – St. Louis & Metro East",
-    description: "Read real customer reviews of Hero Handyman Pro's drywall repair services across Edwardsville, O'Fallon, Belleville, and St. Louis. 5.0 stars from verified reviews.",
+    description: "Read real customer reviews of Hero Handyman Pro's drywall repair services across Edwardsville, O'Fallon, Belleville, and St. Louis. 4.8 stars across 460 Google reviews.",
     h1: "Drywall Repair Reviews",
     bodySnippet: "Hero Handyman Pro drywall repair reviews from homeowners in St. Louis, MO and Metro East Illinois. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/drywall-repair/",
   },
   "/reviews/handyman/": {
     title: "Handyman Service Reviews – St. Louis & Metro East",
-    description: "Read real customer reviews of Hero Handyman Pro's handyman services across O'Fallon, Edwardsville, Belleville, and St. Louis. 4.9 stars from verified reviews.",
+    description: "Read real customer reviews of Hero Handyman Pro's handyman services across O'Fallon, Edwardsville, Belleville, and St. Louis. 4.8 stars across 460 Google reviews.",
     h1: "Handyman Service Reviews",
     bodySnippet: "Hero Handyman Pro handyman service reviews from homeowners in St. Louis, MO and Metro East Illinois. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/reviews/handyman/",
