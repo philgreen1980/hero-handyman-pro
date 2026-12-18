@@ -42,7 +42,7 @@ const faqSchema = {
       "name": "How much does deck repair cost in O'Fallon, IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Deck repair in O'Fallon typically ranges from $200–$500 for minor repairs (a few boards, loose fasteners, basic railing tightening), $500–$1,500 for moderate repairs (multiple boards, railing section replacement, stair work), and $1,500–$4,000+ for major structural repairs (joist replacement, full railing rebuild, ledger board work). Full deck replacement runs $8,000–$20,000+ depending on size and materials."
+        "text": "Deck repair in O'Fallon typically ranges from $300–$850 for minor repairs (a few boards, loose fasteners, basic railing tightening), $800–$2,500 for moderate repairs (multiple boards, railing section replacement, stair work), and $2,500–$4,500+ for major structural repairs (joist replacement, full railing rebuild, ledger board work). Full deck replacement starts at about $10,500 depending on size and materials."
       }
     },
     {
@@ -82,7 +82,7 @@ const faqSchema = {
       "name": "Is it worth repairing a deck before selling a home in O'Fallon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A damaged deck is one of the first things home inspectors flag and buyers notice. A $500–$1,500 repair can prevent buyers from requesting thousands in concessions or walking away entirely. It's one of the highest-ROI pre-sale improvements for O'Fallon homes."
+        "text": "Yes. A damaged deck is one of the first things home inspectors flag and buyers notice. A modest repair can prevent buyers from requesting thousands in concessions or walking away entirely. It's one of the highest-ROI pre-sale improvements for O'Fallon homes."
       }
     }
   ]
@@ -91,7 +91,7 @@ const faqSchema = {
 const pricingCards = [
   {
     category: "Minor Deck Repairs",
-    range: "$200–$500",
+    range: "$300–$850",
     color: "bg-green-50 border-green-200",
     headerColor: "bg-green-600",
     examples: ["A few soft or cracked boards", "Loose fasteners and screws", "Basic railing tightening", "Minor stair repairs"],
@@ -99,7 +99,7 @@ const pricingCards = [
   },
   {
     category: "Moderate Deck Repairs",
-    range: "$500–$1,500",
+    range: "$800–$2,500",
     color: "bg-yellow-50 border-yellow-200",
     headerColor: "bg-yellow-600",
     examples: ["Multiple board replacement", "Railing section rebuild", "Stair stringer repair", "Partial deck resurfacing"],
@@ -107,7 +107,7 @@ const pricingCards = [
   },
   {
     category: "Major Structural Repairs",
-    range: "$1,500–$4,000+",
+    range: "$2,500–$4,500+",
     color: "bg-red-50 border-red-200",
     headerColor: "bg-red-600",
     examples: ["Joist or beam replacement", "Full railing rebuild", "Ledger board repair", "Post and footing work"],

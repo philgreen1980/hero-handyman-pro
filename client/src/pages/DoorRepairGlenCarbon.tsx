@@ -86,9 +86,9 @@ export default function DoorRepairGlenCarbon() {
             </div>
             <div className="space-y-4">
               {[
-                { title: "Repair: Sticking & Binding", desc: "Hinge adjustment, frame shimming, or minor planing. Usually $75–$200 depending on cause." },
-                { title: "Repair: Hardware Replacement", desc: "New lockset, hinges, or strike plate. Usually $100–$250 including parts." },
-                { title: "Repair: Weatherstripping", desc: "New weatherstripping and door sweep. Usually $75–$150. Improves energy efficiency immediately." },
+                { title: "Repair: Sticking & Binding", desc: "Hinge adjustment, frame shimming, or minor planing. Usually $300–$450 depending on cause." },
+                { title: "Repair: Hardware Replacement", desc: "New lockset, hinges, or strike plate. Usually $300–$400 plus hardware." },
+                { title: "Repair: Weatherstripping", desc: "New weatherstripping and door sweep. From $300, our minimum visit. Improves energy efficiency immediately." },
                 { title: "Replace: Rotted Frame", desc: "When the frame has rotted through, replacement is necessary. We handle full prehung door installation." }
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-xl p-5 border border-gray-200">

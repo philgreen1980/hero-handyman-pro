@@ -14,7 +14,7 @@ export default function HandymanFairviewHeightsIL() {
   const faqs = [
     {
       q: "How much does a handyman cost in Fairview Heights, IL?",
-      a: "Most handyman jobs in Fairview Heights run between $150 and $600 depending on scope. Simple repairs like drywall patching or door adjustments typically fall in the $150–$250 range. Larger projects like deck board replacement or full door installation are usually $400–$700+. We provide free estimates so you know the cost before any work begins.",
+      a: "Most handyman jobs in Fairview Heights run between $300 and $2,500 depending on scope. Our minimum visit is $300, which covers up to two hours on site. Larger projects like deck repair or exterior door replacement usually run $800–$4,500. We provide free estimates so you know the cost before any work begins.",
     },
     {
       q: "Do you offer same-day handyman service in Fairview Heights?",
@@ -160,8 +160,8 @@ export default function HandymanFairviewHeightsIL() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: "Exterior Rot Repair", desc: "Rotted fascia boards or window sills replaced, primed and painted to match.", cost: "$400–$1,000" },
-              { title: "Settling Cracks in Drywall", desc: "Cracks patched, textured and painted to match the existing wall.", cost: "$150–$350" },
-              { title: "Sticking Door Adjustment", desc: "Door planed or re-hung, with the strike plate adjusted or replaced.", cost: "$75–$200" },
+              { title: "Settling Cracks in Drywall", desc: "Cracks patched, textured and painted to match the existing wall.", cost: "$300–$450" },
+              { title: "Sticking Door Adjustment", desc: "Door planed or re-hung, with the strike plate adjusted or replaced.", cost: "$300–$450" },
             ].map((project, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb]">
                 <div className="text-[#ff5b00] font-bold text-2xl mb-2">{project.cost}</div>

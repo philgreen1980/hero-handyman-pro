@@ -48,7 +48,7 @@ const faqSchema = {
       "name": "How much does a handyman cost in Belleville IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most handyman jobs in Belleville IL range from $75 for small repairs (outlet replacement, caulking) to $800+ for larger projects like deck restoration or door replacement. Hero Handyman Pro provides flat-rate project pricing with a free written estimate before any work begins."
+        "text": "Most handyman jobs in Belleville IL range from $300 for small repairs (outlet replacement, caulking) to $800–$4,500 for larger projects like deck repair or exterior door replacement. Hero Handyman Pro provides flat-rate project pricing with a free written estimate before any work begins."
       }
     },
     {

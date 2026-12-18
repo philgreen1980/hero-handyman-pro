@@ -11,7 +11,7 @@ export default function HandymanKirkwoodMO() {
   const faqs = [
     {
       question: "How much does a handyman cost in Kirkwood, MO?",
-      answer: "Most handyman jobs in Kirkwood run between $150 and $600 depending on scope. Simple repairs like drywall patching or door adjustments typically fall in the $150–$300 range. Larger projects like deck board replacement or full door installation are usually $350–$700+. We provide free estimates so you know the cost before any work begins.",
+      answer: "Most handyman jobs in Kirkwood run between $300 and $2,500 depending on scope. Our minimum visit is $300, which covers up to two hours on site. Larger projects like deck repair or exterior door replacement usually run $800–$4,500. We provide free estimates so you know the cost before any work begins.",
     },
     {
       question: "Do you offer same-day handyman service in Kirkwood?",

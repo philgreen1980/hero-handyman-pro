@@ -19,12 +19,12 @@ export default function HandymanStLouisMO() {
   ];
 
   const pricingRanges = [
-    { type: "Small Repairs (1–2 hrs)", range: "$100 – $250", note: "Drywall patches, minor carpentry, hardware installs" },
-    { type: "Half-Day Jobs (3–4 hrs)", range: "$250 – $500", note: "Multiple repairs, ceiling fan, door installation" },
-    { type: "Full-Day Jobs (6–8 hrs)", range: "$500 – $900", note: "Deck repair, larger drywall, multi-room work" },
-    { type: "Deck Repair", range: "$300 – $2,500+", note: "Board replacement to full structural repair" },
-    { type: "Drywall Repair", range: "$75 – $700+", note: "Small holes to water-damaged sections" },
-    { type: "Door Installation", range: "$150 – $700", note: "Interior, exterior, or storm door install" },
+    { type: "Small Repairs (1–2 hrs)", range: "$300 – $400", note: "Drywall patches, minor carpentry, hardware installs" },
+    { type: "Half-Day Jobs (3–4 hrs)", range: "$650 – $750", note: "Multiple repairs, ceiling fan, door installation" },
+    { type: "Full-Day Jobs (6–8 hrs)", range: "$1,250 – $1,550", note: "Deck repair, larger drywall, multi-room work" },
+    { type: "Deck Repair", range: "$800 – $4,500", note: "Board replacement to full structural repair" },
+    { type: "Drywall Repair", range: "$300 – $3,500", note: "Small patches to water-damaged ceilings" },
+    { type: "Door Installation", range: "$300 – $3,500", note: "Interior, exterior, or storm door install" },
   ];
 
   const services = [
@@ -47,7 +47,7 @@ export default function HandymanStLouisMO() {
     },
     {
       question: "How much do handyman services cost in St. Louis MO?",
-      answer: "Small repairs (1–2 hours) typically run $100–$250. Half-day jobs are $250–$500. Full-day projects are $500–$900. Specific services like deck repair ($300–$2,500+) or drywall repair ($75–$700+) vary based on scope. We provide a firm, written estimate before starting any work — no surprise charges."
+      answer: "Small repairs (up to 2 hours) typically run $300–$400. Half-day jobs are $650–$750 and full-day projects are $1,250–$1,550 in labor. Specific services like deck repair ($800–$4,500) or drywall patches ($300–$750) vary based on scope. We provide a firm, written estimate before starting any work — no surprise charges."
     },
     {
       question: "Are you insured and bonded in Missouri?",

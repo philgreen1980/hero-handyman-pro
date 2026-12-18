@@ -33,7 +33,7 @@ const faqSchema = {
       "name": "How much does drywall repair cost in O'Fallon IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drywall repair in O'Fallon typically ranges from $75–$150 for small holes, $150–$350 for medium patches, and $350–$700+ for water-damaged sections requiring texture matching and repainting. Hero Handyman Pro provides free written estimates before any work begins."
+        "text": "Drywall repair in O'Fallon typically ranges from $300–$750 for patches, and $1,100–$3,500 for water-damaged ceilings that need new drywall, texture matching and paint. Hero Handyman Pro provides free written estimates before any work begins."
       }
     },
     {

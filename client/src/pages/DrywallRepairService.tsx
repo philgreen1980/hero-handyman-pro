@@ -40,11 +40,11 @@ export default function DrywallRepairService() {
   ];
 
   const pricingRanges = [
-    { type: "Small Hole (< 2 inches)", range: "$75 – $150", note: "Nail holes, anchors, small punctures" },
-    { type: "Medium Hole (2–6 inches)", range: "$150 – $300", note: "Door handle impacts, plumbing access" },
-    { type: "Large Hole (6–12 inches)", range: "$250 – $450", note: "Fist-size damage, electrical cutouts" },
-    { type: "Water Damage Repair", range: "$300 – $700+", note: "Includes moisture assessment and texture match" },
-    { type: "Ceiling Patch", range: "$200 – $500", note: "Sagging, cracks, or water stains" },
+    { type: "Small Hole (< 2 inches)", range: "From $300", note: "Nail holes, anchors, small punctures" },
+    { type: "Medium Hole (2–6 inches)", range: "$300 – $450", note: "Door handle impacts, plumbing access" },
+    { type: "Large Hole (6–12 inches)", range: "$300 – $750", note: "Fist-size damage, electrical cutouts" },
+    { type: "Water-Damaged Ceiling", range: "$1,100 – $3,500", note: "Includes moisture assessment and texture match" },
+    { type: "Ceiling Patch", range: "From $1,100", note: "Patched, textured and painted to match" },
     { type: "Full Wall Section", range: "$400 – $900+", note: "Larger sections requiring new drywall panels" },
   ];
 
@@ -79,7 +79,7 @@ export default function DrywallRepairService() {
     },
     {
       question: "How much does drywall repair cost in St. Louis?",
-      answer: "Small patches typically run $75–$150. Medium holes (2–6 inches) are $150–$300. Water damage or ceiling repairs range from $250–$700+. We provide a firm, upfront price before starting any work — no surprise charges."
+      answer: "Drywall patches typically run $300–$750. Our minimum visit is $300, so several small holes can often be patched for the price of one. Water-damaged ceilings run $1,100–$3,500 because the area is replaced, textured and painted. We provide a firm, upfront price before starting any work — no surprise charges."
     },
   ];
 
@@ -317,9 +317,9 @@ export default function DrywallRepairService() {
                 <p className="text-sm font-bold text-[#0b1220] mb-3">Typical Cost</p>
                 <div className="space-y-2">
                   {[
-                    { size: "Small (< 2 in)", cost: "$75 – $150" },
-                    { size: "Medium (2–6 in)", cost: "$150 – $300" },
-                    { size: "Large (6–12 in)", cost: "$250 – $450" },
+                    { size: "Small (< 2 in)", cost: "From $300" },
+                    { size: "Medium (2–6 in)", cost: "$300 – $450" },
+                    { size: "Large (6–12 in)", cost: "$300 – $750" },
                   ].map(r => (
                     <div key={r.size} className="flex justify-between items-center py-2 border-b border-[#f3f4f6] last:border-0">
                       <span className="text-[#4b5563] text-sm">{r.size}</span>
@@ -345,10 +345,10 @@ export default function DrywallRepairService() {
                 <p className="text-sm font-bold text-[#0b1220] mb-3">Water Damage Repair Cost</p>
                 <div className="space-y-2">
                   {[
-                    { type: "Ceiling stain (no structural damage)", cost: "$150 – $350" },
-                    { type: "Small wet section (< 2 sq ft)", cost: "$250 – $450" },
-                    { type: "Medium section (2–8 sq ft)", cost: "$400 – $700" },
-                    { type: "Large area (8+ sq ft)", cost: "$600 – $1,200+" },
+                    { type: "Ceiling stain (no structural damage)", cost: "$300 – $1,100" },
+                    { type: "Small wet section (< 2 sq ft)", cost: "From $1,100" },
+                    { type: "Medium section (2–8 sq ft)", cost: "$1,100 – $2,500" },
+                    { type: "Large area (8+ sq ft)", cost: "$2,500 – $3,500+" },
                   ].map(r => (
                     <div key={r.type} className="flex justify-between items-start py-2 border-b border-[#f3f4f6] last:border-0 gap-4">
                       <span className="text-[#4b5563] text-sm">{r.type}</span>
@@ -375,10 +375,10 @@ export default function DrywallRepairService() {
                 <p className="text-sm font-bold text-[#0b1220] mb-3">Ceiling Repair Cost</p>
                 <div className="space-y-2">
                   {[
-                    { type: "Stain blocking & skim coat", cost: "$150 – $300" },
-                    { type: "Small patch (< 6 in)", cost: "$200 – $400" },
-                    { type: "Medium section (1–4 sq ft)", cost: "$350 – $600" },
-                    { type: "Large section (4+ sq ft)", cost: "$500 – $900+" },
+                    { type: "Stain blocking & repaint", cost: "$300 – $1,100" },
+                    { type: "Small patch (< 6 in)", cost: "From $1,100" },
+                    { type: "Medium section (1–4 sq ft)", cost: "$1,100 – $2,500" },
+                    { type: "Large section (4+ sq ft)", cost: "$2,500 – $3,500+" },
                   ].map(r => (
                     <div key={r.type} className="flex justify-between items-start py-2 border-b border-[#f3f4f6] last:border-0 gap-4">
                       <span className="text-[#4b5563] text-sm">{r.type}</span>
@@ -396,9 +396,9 @@ export default function DrywallRepairService() {
                 <p className="text-[#4b5563] mb-4">Hairline cracks along seams or corners are usually cosmetic — caused by settling, humidity changes, or original tape failure. We open the crack slightly, apply mesh tape, and feather joint compound over 2–3 coats. Structural cracks (stair-step pattern, wide gaps) may indicate foundation movement and warrant a structural assessment first.</p>
                 <div className="space-y-2">
                   {[
-                    { type: "Hairline seam crack", cost: "$100 – $250" },
-                    { type: "Corner bead crack", cost: "$150 – $300" },
-                    { type: "Multiple cracks (same area)", cost: "$250 – $500" },
+                    { type: "Hairline seam crack", cost: "From $300" },
+                    { type: "Corner bead crack", cost: "$300 – $450" },
+                    { type: "Multiple cracks (same area)", cost: "$300 – $750" },
                   ].map(r => (
                     <div key={r.type} className="flex justify-between items-center py-2 border-b border-[#f3f4f6] last:border-0">
                       <span className="text-[#4b5563] text-sm">{r.type}</span>

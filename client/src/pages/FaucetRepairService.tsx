@@ -12,7 +12,7 @@ import { useSeoRoute } from '@/hooks/useSeoRoute';
 const faqs = [
   {
     question: "How much does faucet repair cost in St. Louis and Metro East?",
-    answer: "Most faucet repairs in the St. Louis and Metro East area cost between $150 and $500. A simple cartridge replacement (the most common repair) runs $150–$300 including parts and labor. A full faucet replacement — where we supply and install a new faucet — typically costs $250–$500 depending on the faucet model. Garbage disposal replacement runs $250–$450. We provide a written estimate before any work begins."
+    answer: "Most faucet repairs in the St. Louis and Metro East area cost between $300 and $500. A simple cartridge or valve replacement runs $300–$400 including parts and labor. A full faucet replacement, where we supply and install a new faucet, typically costs $300–$500 depending on the faucet model. Garbage disposal replacement runs $300–$450. Our minimum visit is $300, so it pays to have small fixes done together. We provide a written estimate before any work begins."
   },
   {
     question: "Is it better to repair or replace a dripping faucet?",
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     question: "Do you replace garbage disposals?",
-    answer: "Yes. We supply and install garbage disposals from InSinkErator, Moen, and Waste King. A standard 1/2 HP disposal replacement (supply + install + haul-away of old unit) typically runs $250–$350. We also repair disposals that are humming but not spinning (usually a jammed flywheel) for $75–$150 in most cases."
+    answer: "Yes. We supply and install garbage disposals from InSinkErator, Moen, and Waste King. A standard 1/2 HP disposal replacement (supply + install + haul-away of old unit) typically runs $300–$450. We also repair disposals that are humming but not spinning (usually a jammed flywheel), which our $300 minimum visit covers in most cases."
   },
   {
     question: "What brands of faucets do you work with?",
@@ -41,14 +41,14 @@ const faqs = [
 ];
 
 const pricingRanges = [
-  { type: "Faucet Cartridge Replacement", range: "$150 – $300", note: "Most common repair; includes parts and labor" },
-  { type: "Full Faucet Replacement", range: "$250 – $500", note: "We supply and install; haul-away of old faucet included" },
-  { type: "Supply Line Replacement", range: "$75 – $150", note: "Per line; often done alongside faucet work" },
-  { type: "Garbage Disposal Replacement", range: "$250 – $450", note: "Supply, install, and haul-away of old unit" },
-  { type: "Garbage Disposal Repair", range: "$75 – $150", note: "Jammed flywheel, reset, or wiring issue" },
-  { type: "Toilet Flapper/Fill Valve", range: "$100 – $200", note: "Stops running toilet; includes parts" },
-  { type: "Toilet Supply Line", range: "$75 – $125", note: "Includes shutoff valve if needed" },
-  { type: "Sink Tightening & Resealing", range: "$100 – $200", note: "Stops under-sink leaks and loose basin" },
+  { type: "Faucet Cartridge Replacement", range: "$300 – $400", note: "Most common repair; includes parts and labor" },
+  { type: "Full Faucet Replacement", range: "$300 – $500", note: "We supply and install; haul-away of old faucet included" },
+  { type: "Supply Line Replacement", range: "From $300", note: "Often done alongside faucet work" },
+  { type: "Garbage Disposal Replacement", range: "$300 – $450", note: "Supply, install, and haul-away of old unit" },
+  { type: "Garbage Disposal Repair", range: "From $300", note: "Jammed flywheel, reset, or wiring issue" },
+  { type: "Toilet Flapper/Fill Valve", range: "From $300", note: "Stops running toilet; includes parts" },
+  { type: "Toilet Supply Line", range: "From $300", note: "Includes shutoff valve if needed" },
+  { type: "Sink Tightening & Resealing", range: "From $300", note: "Stops under-sink leaks and loose basin" },
 ];
 
 export default function FaucetRepairService() {
@@ -200,7 +200,7 @@ export default function FaucetRepairService() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#0b1220] mb-4">Faucet & Fixture Repair Pricing</h2>
             <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">
-              Transparent pricing for St. Louis and Metro East homeowners. Final price confirmed in writing before we start.
+              Transparent pricing for St. Louis and Metro East homeowners. Our minimum visit is $300, and it can cover more than one small fix. Final price confirmed in writing before we start.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
@@ -299,7 +299,7 @@ export default function FaucetRepairService() {
               <div className="bg-[#f9fafb] rounded-xl p-4 border border-[#e5e7eb]">
                 <div className="flex justify-between text-sm">
                   <span className="font-bold text-[#0b1220]">Typical price</span>
-                  <span className="font-bold text-[#ff5b00]">$125–$300</span>
+                  <span className="font-bold text-[#ff5b00]">$300–$400</span>
                 </div>
               </div>
             </div>

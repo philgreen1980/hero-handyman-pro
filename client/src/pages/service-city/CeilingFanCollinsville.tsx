@@ -33,7 +33,7 @@ const faqSchema = {
       "name": "How much does ceiling fan installation cost in Collinsville IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ceiling fan installation in Collinsville typically ranges from $75–$150 to replace an existing fan on an existing box, $150–$300 to install a new fan where a light fixture currently exists, and $250–$500+ if a new electrical box or brace needs to be installed. Hero Handyman Pro provides free written estimates before any work begins."
+        "text": "Ceiling fan installation in Collinsville starts at about $300 for one fan, which is our minimum visit, and runs $300–$400 if a new electrical box or brace is needed. Extra fans in the same visit cost much less. Hero Handyman Pro provides free written estimates before any work begins."
       }
     },
     {

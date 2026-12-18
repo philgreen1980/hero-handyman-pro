@@ -71,7 +71,7 @@ const faqSchema = {
       "name": "How much does a post-winter home inspection and repair visit cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A half-day handyman visit to assess and repair common post-winter issues typically costs $250–$450. This covers a walkthrough of the home, minor repairs to doors and windows, caulking replacement, and a written list of any larger repairs needed. Our service packages are designed for exactly this type of multi-task visit."
+        "text": "A half-day handyman visit to assess and repair common post-winter issues typically costs $650–$750 in labor. This covers a walkthrough of the home, minor repairs to doors and windows, caulking replacement, and a written list of any larger repairs needed. Our service packages are designed for exactly this type of multi-task visit."
       }
     }
   ]
@@ -163,7 +163,7 @@ export default function WinterHomeRepairsIllinois() {
             In O'Fallon and Edwardsville, we see the most settling cracks in homes built on clay-heavy soil, which expands and contracts more dramatically with moisture changes than sandy or loamy soil. Homes in older neighborhoods near downtown O'Fallon and in established Edwardsville subdivisions tend to have more of these repairs than newer construction.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            <Link href="/handyman-services/drywall-repair/" className="text-[#ff5b00] hover:underline font-medium">Drywall repair</Link> for settling cracks typically costs $150–$300 per location and takes 2–3 hours including texture matching and priming. The best time to address them is spring, before the summer humidity causes them to widen further.
+            <Link href="/handyman-services/drywall-repair/" className="text-[#ff5b00] hover:underline font-medium">Drywall repair</Link> for settling cracks typically costs $300–$450 and takes 2–3 hours including texture matching and priming. The best time to address them is spring, before the summer humidity causes them to widen further.
           </p>
         </section>
 
@@ -173,7 +173,7 @@ export default function WinterHomeRepairsIllinois() {
             Wood door frames absorb moisture during wet winters and expand, causing doors to stick or bind. Exterior doors are particularly prone to this in Metro East Illinois because of the combination of cold temperatures, ice, and spring rain that the region experiences. Interior doors can also be affected, especially in homes with humidity fluctuations from heating systems.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The most common fix is tightening loose hinges, adjusting the strike plate, or planing the door edge where it's binding. In some cases, the door frame itself has shifted and the door needs to be rehung. These repairs typically take 1–2 hours and cost $100–$250 depending on the extent of the issue.
+            The most common fix is tightening loose hinges, adjusting the strike plate, or planing the door edge where it's binding. In some cases, the door frame itself has shifted and the door needs to be rehung. These repairs typically take 1–2 hours and cost $300–$450 depending on the extent of the issue.
           </p>
           <p className="text-gray-700 leading-relaxed">
             If your exterior door is drafty or difficult to seal properly, it's worth addressing before the next winter. Poor door sealing can add significantly to heating and cooling costs. Our <Link href="/handyman-services/door-repair/" className="text-[#ff5b00] hover:underline font-medium">door repair service</Link> includes weatherstripping replacement and threshold adjustment to restore a proper seal.
@@ -189,7 +189,7 @@ export default function WinterHomeRepairsIllinois() {
             Spring is the ideal time to inspect and replace failed caulking before the summer rain season. Walk around the exterior of your home and look for caulk that is cracked, pulling away from the surface, or missing entirely. Pay particular attention to the corners of window frames, the joint between window frames and siding, and the threshold of exterior doors.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Recaulking a typical home's windows and doors takes 2–4 hours and costs $150–$300 in labor. It's one of the highest-ROI maintenance tasks a homeowner can do — preventing water infiltration that can cost thousands to remediate.
+            Recaulking a typical home's windows and doors takes 2–4 hours and starts at about $300 in labor. It's one of the highest-ROI maintenance tasks a homeowner can do — preventing water infiltration that can cost thousands to remediate.
           </p>
         </section>
 
@@ -202,7 +202,7 @@ export default function WinterHomeRepairsIllinois() {
             Before repairing the drywall, it's critical to identify and fix the source of the moisture. Repairing a water-stained ceiling without addressing the source will result in the stain returning within months. We always check for active moisture before closing up any water-damaged area.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Once the source is confirmed as resolved, ceiling water damage repair typically involves removing the damaged drywall, applying a stain-blocking primer, matching the ceiling texture, and repainting. Cost: $350–$700 depending on the size of the affected area.
+            Once the source is confirmed as resolved, ceiling water damage repair typically involves removing the damaged drywall, applying a stain-blocking primer, matching the ceiling texture, and repainting. Cost: $1,100–$3,500 for ceilings, depending on the size of the affected area.
           </p>
         </section>
 

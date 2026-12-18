@@ -247,7 +247,7 @@ export default function DoorInstallation() {
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
               <h3 className="font-bold text-lg text-gray-900 mb-2">Interior Doors</h3>
-              <div className="text-2xl font-bold text-teal-700 mb-4">$250 – $600</div>
+              <div className="text-2xl font-bold text-teal-700 mb-4">$300 – $600</div>
               <ul className="space-y-2 text-sm text-gray-600">
                 <li className="flex items-start gap-2"><Check className="w-4 h-4 text-teal-600 mt-0.5 flex-shrink-0" />Remove old door</li>
                 <li className="flex items-start gap-2"><Check className="w-4 h-4 text-teal-600 mt-0.5 flex-shrink-0" />Install new door & hardware</li>
@@ -257,7 +257,7 @@ export default function DoorInstallation() {
             <div className="bg-white rounded-2xl p-6 border-2 border-teal-600 shadow-md relative">
               <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-teal-600 text-white px-4 py-1 rounded-full text-xs font-semibold">Most Common</div>
               <h3 className="font-bold text-lg text-gray-900 mb-2">Exterior Doors</h3>
-              <div className="text-2xl font-bold text-teal-700 mb-4">$500 – $1,500</div>
+              <div className="text-2xl font-bold text-teal-700 mb-4">$1,450 – $3,500</div>
               <ul className="space-y-2 text-sm text-gray-600">
                 <li className="flex items-start gap-2"><Check className="w-4 h-4 text-teal-600 mt-0.5 flex-shrink-0" />Remove old door & frame</li>
                 <li className="flex items-start gap-2"><Check className="w-4 h-4 text-teal-600 mt-0.5 flex-shrink-0" />Install pre-hung door system</li>

@@ -33,7 +33,7 @@ const faqSchema = {
       "name": "How much does door repair cost in Swansea IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Door repair in Swansea typically ranges from $75–$150 for adjustments and hardware fixes, $150–$350 for weatherstripping replacement and threshold repair, and $300–$800+ for door frame repair or new door installation (materials not included). Hero Handyman Pro provides free written estimates before any work begins."
+        "text": "Door repair in Swansea typically ranges from $300–$450 for adjustments, hardware, weatherstripping and threshold repairs, $300–$600 for door frame repair, and $1,450–$3,500 to replace an exterior door. Hero Handyman Pro provides free written estimates before any work begins."
       }
     },
     {

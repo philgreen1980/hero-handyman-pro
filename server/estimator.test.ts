@@ -23,6 +23,22 @@ describe("Estimator Pricing Engine", () => {
     expect(result.projectLabel).toBe(PROJECT_TYPES["drywall_small"].label);
   });
 
+  it("applies the minimum visit to two-hour jobs", () => {
+    for (const projectType of ["drywall_small", "ceiling_fan", "door_interior_repair", "faucet_replace"] as const) {
+      const result = calculateEstimate({
+        projectType,
+        complexityAdders: [],
+        complexityHoursLow: 0,
+        complexityHoursHigh: 0,
+        companyProvidesMaterials: false,
+        hasUnknownCondition: false,
+      });
+      expect(result.billableHoursLow).toBe(2);
+      expect(result.priceLow).toBe(300);
+      expect(result.priceHigh).toBe(400);
+    }
+  });
+
   it("increases price when complexity adders are applied", () => {
     const base = calculateEstimate({
       projectType: "drywall_small",

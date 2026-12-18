@@ -317,12 +317,12 @@ export default function WindowInstallation() {
             {[
               { type: "Single Window Replacement", range: "$300 – $1,000", note: "Per window, includes installation and trim" },
               { type: "Whole-Home Window Replacement", range: "$5,000 – $15,000", note: "10–15 windows; varies by size and material" },
-              { type: "Broken Glass Replacement", range: "$150 – $400", note: "Single pane; double-pane IGU replacement" },
-              { type: "Foggy/Seal Failure Repair", range: "$200 – $500", note: "IGU replacement without full frame" },
-              { type: "Window Balance Replacement", range: "$100 – $250", note: "Per window; fixes stuck or won't-stay-open windows" },
-              { type: "Weatherstripping & Caulking", range: "$75 – $200", note: "Per window; stops drafts and air leaks" },
-              { type: "Window Screen Repair", range: "$50 – $150", note: "Re-screening or frame repair" },
-              { type: "Storm Window Installation", range: "$200 – $500", note: "Per window; adds insulation layer" },
+              { type: "Broken Glass Replacement", range: "$300 – $400", note: "Single pane; double-pane IGU replacement" },
+              { type: "Foggy/Seal Failure Repair", range: "$300 – $500", note: "IGU replacement without full frame" },
+              { type: "Window Balance Replacement", range: "From $300", note: "About $200 per window when several are done together; fixes stuck or won't-stay-open windows" },
+              { type: "Weatherstripping & Caulking", range: "From $300", note: "Several windows can often be done in one visit; stops drafts and air leaks" },
+              { type: "Window Screen Repair", range: "From $300", note: "Re-screening or frame repair" },
+              { type: "Storm Window Installation", range: "$300 – $500", note: "Per window; adds insulation layer" },
               { type: "Egress Window (Basement)", range: "$1,500 – $3,500", note: "Includes well, cover, and framing" },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
@@ -410,17 +410,17 @@ export default function WindowInstallation() {
               {
                 title: "Seal Failure (Foggy Glass)",
                 desc: "The freeze-thaw cycles of St. Louis winters stress IGU seals. When the seal fails, argon gas escapes and moisture gets between the panes, causing permanent fogging. This is the #1 window repair call we receive in Metro East.",
-                fix: "IGU replacement: $200–$500 per window"
+                fix: "IGU replacement: $300–$500 per window"
               },
               {
                 title: "Wood Frame Rot",
                 desc: "Older Metro East and St. Louis homes (1950s–1980s) often have wood-frame windows. Summer humidity and winter rain accelerate rot at the sill and bottom rail. Caught early, rot can be repaired with epoxy filler. Advanced rot requires frame replacement.",
-                fix: "Rot repair: $150–$400 · Full frame: $400–$900"
+                fix: "Rot repair: from $300 · Full frame: $400–$900"
               },
               {
                 title: "Stuck or Painted-Shut Windows",
                 desc: "Many older homes in the region have windows that were painted shut during renovations. This is a fire safety hazard. We can free stuck windows, replace broken balance springs, and restore smooth operation without full replacement.",
-                fix: "Window freeing + balance: $100–$250"
+                fix: "Window freeing + balance: from $300"
               },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 border border-gray-200 rounded-xl p-6">

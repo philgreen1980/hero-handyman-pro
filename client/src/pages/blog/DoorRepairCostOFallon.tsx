@@ -42,7 +42,7 @@ const faqSchema = {
       "name": "How much does door repair cost in O'Fallon, IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Door repair in O'Fallon typically ranges from $75–$200 for minor adjustments (sticking doors, hinge tightening, latch alignment), $200–$500 for hardware replacement and weatherstripping, $400–$900 for frame repair or partial replacement, and $800–$2,500+ for full entry door replacement with installation."
+        "text": "Door repair in O'Fallon typically ranges from $300–$450 for minor adjustments, hardware and weatherstripping, $400–$900 for frame repair or partial replacement, and $1,450–$3,500 for full entry door replacement with installation."
       }
     },
     {
@@ -50,7 +50,7 @@ const faqSchema = {
       "name": "Why is my door sticking or hard to close in O'Fallon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common causes in O'Fallon and Metro East IL are seasonal wood expansion from humidity, foundation settling that shifts the door frame, loose or worn hinges, and paint buildup on the door edges. Most sticking door issues can be fixed for $75–$200 without replacing the door."
+        "text": "The most common causes in O'Fallon and Metro East IL are seasonal wood expansion from humidity, foundation settling that shifts the door frame, loose or worn hinges, and paint buildup on the door edges. Most sticking door issues can be fixed for $300–$450 without replacing the door."
       }
     },
     {
@@ -154,13 +154,13 @@ export default function DoorRepairCostOFallon() {
           <div className="bg-white border-l-4 border-[#ff5b00] rounded-xl p-6 shadow-sm">
             <h2 className="text-xl font-bold text-[#0b1220] mb-3">Quick Answer: Door Repair Costs in O'Fallon, IL</h2>
             <p className="text-[#4b5563] mb-4">
-              Most door repairs in O'Fallon range from <strong>$75 to $2,500+</strong> depending on the type of repair. Minor adjustments and hardware fixes are on the low end. Full entry door replacement with frame work is on the high end. Here's a breakdown:
+              Most door repairs in O'Fallon range from <strong>$300 to $3,500</strong> depending on the type of repair. Minor adjustments and hardware fixes are on the low end. Full entry door replacement with frame work is on the high end. Here's a breakdown:
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               {[
-                { label: "Minor Repair", range: "$75 – $200", note: "Sticking door, hinge tightening, latch adjustment, weatherstripping" },
-                { label: "Hardware & Frame", range: "$200 – $900", note: "Lock replacement, hardware upgrade, partial frame repair, storm door install" },
-                { label: "Door Replacement", range: "$800 – $2,500+", note: "Full entry door replacement with new frame, installation, and finishing" },
+                { label: "Minor Repair", range: "$300 – $450", note: "Sticking door, hinge tightening, latch adjustment, weatherstripping" },
+                { label: "Hardware & Frame", range: "$300 – $900", note: "Lock replacement, hardware upgrade, partial frame repair, storm door install" },
+                { label: "Door Replacement", range: "$1,450 – $3,500", note: "Full entry door replacement with new frame, installation, and finishing" },
               ].map((tier) => (
                 <div key={tier.label} className="bg-[#f9fafb] rounded-xl p-5 border border-[#e5e7eb]">
                   <div className="text-[#ff5b00] font-bold text-sm uppercase tracking-wide mb-1">{tier.label}</div>
@@ -192,7 +192,7 @@ export default function DoorRepairCostOFallon() {
               },
               {
                 title: "Door Type and Material",
-                desc: "Fiberglass and steel doors are more durable but cost more to source and install. Solid wood doors require more careful adjustment and finishing. Storm doors add a separate installation cost of $200–$500 on top of the primary door work."
+                desc: "Fiberglass and steel doors are more durable but cost more to source and install. Solid wood doors require more careful adjustment and finishing. Storm doors add a separate installation cost of $300–$450 in labor on top of the primary door work."
               },
               {
                 title: "Hardware and Lock Upgrades",
@@ -224,7 +224,7 @@ export default function DoorRepairCostOFallon() {
           </p>
           <div className="grid md:grid-cols-2 gap-4">
             {[
-              { title: "Catching it early", desc: "A door that sticks slightly costs $75–$150 to fix. The same door left for two more seasons may need frame work at $400+. Early action saves money." },
+              { title: "Catching it early", desc: "A door that sticks slightly is usually a $300 visit, and we can handle other small repairs on the same trip. The same door left for two more seasons may need frame work at $400–$900. Early action saves money." },
               { title: "Repair vs. replace", desc: "Most sticking, misaligned, or hard-to-latch doors can be repaired without replacement. We always explore repair options first." },
               { title: "Bundling multiple repairs", desc: "If you have a sticking door, a broken latch, and a torn weatherstrip, bundling all three in one visit saves on trip charges and labor time." },
               { title: "Providing your own door", desc: "If you've already purchased a door from a home improvement store, we can install it. Supplying your own door removes material markup from the quote." },
@@ -250,12 +250,12 @@ export default function DoorRepairCostOFallon() {
           </p>
           <div className="grid md:grid-cols-2 gap-4">
             {[
-              { problem: "Seasonal sticking in summer", cause: "Wood expands in humidity; doors that fit fine in winter bind in July and August", fix: "$75–$150 — plane or sand the binding edge" },
-              { problem: "Frame shifting near Scott AFB", cause: "Vibration and clay soil movement near the base causes gradual frame settling", fix: "$200–$500 — re-shim and adjust frame" },
-              { problem: "Rotted threshold and bottom rail", cause: "Standing water from flat driveways and poor grading wicks into the door bottom", fix: "$250–$600 — replace threshold, bottom rail, and weatherstripping" },
-              { problem: "Broken storm door closer", cause: "Pneumatic closers fail after 5–8 years of use, especially in temperature extremes", fix: "$75–$150 — replace closer and adjust tension" },
-              { problem: "Deadbolt misalignment", cause: "Foundation movement shifts the strike plate out of alignment with the bolt", fix: "$75–$200 — adjust strike plate or re-bore" },
-              { problem: "Pet door deterioration", cause: "Flap seals crack and frames warp over time, causing drafts and energy loss", fix: "$100–$300 — replace pet door insert or full unit" },
+              { problem: "Seasonal sticking in summer", cause: "Wood expands in humidity; doors that fit fine in winter bind in July and August", fix: "From $300 — plane or sand the binding edge" },
+              { problem: "Frame shifting near Scott AFB", cause: "Vibration and clay soil movement near the base causes gradual frame settling", fix: "$300–$500 — re-shim and adjust frame" },
+              { problem: "Rotted threshold and bottom rail", cause: "Standing water from flat driveways and poor grading wicks into the door bottom", fix: "$300–$600 — replace threshold, bottom rail, and weatherstripping" },
+              { problem: "Broken storm door closer", cause: "Pneumatic closers fail after 5–8 years of use, especially in temperature extremes", fix: "From $300 — replace closer and adjust tension" },
+              { problem: "Deadbolt misalignment", cause: "Foundation movement shifts the strike plate out of alignment with the bolt", fix: "From $300 — adjust strike plate or re-bore" },
+              { problem: "Pet door deterioration", cause: "Flap seals crack and frames warp over time, causing drafts and energy loss", fix: "From $300 — replace pet door insert or full unit" },
             ].map((item, i) => (
               <div key={i} className="bg-[#f9fafb] rounded-xl p-5 border border-[#e5e7eb]">
                 <h3 className="font-bold text-[#0b1220] mb-1">{item.problem}</h3>
@@ -338,7 +338,7 @@ export default function DoorRepairCostOFallon() {
               ))}
             </ul>
             <p className="text-[#e5e7eb]">
-              <strong className="text-white">Typical price: $800 – $2,500+</strong>, depending on the door you choose and how much of the frame needs repair. Adding a storm door typically costs $200–$450 in labor.
+              <strong className="text-white">Typical price: $1,450 – $3,500</strong>, depending on the door you choose and how much of the frame needs repair. Adding a storm door typically costs $300–$450 in labor.
             </p>
           </div>
         </div>

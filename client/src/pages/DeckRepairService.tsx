@@ -40,12 +40,12 @@ export default function DeckRepairService() {
   ];
 
   const pricingRanges = [
-    { type: "Board Replacement (per board)", range: "$50 – $150", note: "Includes labor and pressure-treated lumber" },
+    { type: "Board Replacement", range: "$300 – $850", note: "Several boards; includes labor and pressure-treated lumber" },
     { type: "Railing Repair / Replacement", range: "$300 – $800", note: "Per section; wood or composite" },
-    { type: "Stair Repair", range: "$200 – $600", note: "Stringers, treads, or full stair rebuild" },
-    { type: "Joist / Structural Repair", range: "$400 – $1,200+", note: "Depends on extent of rot damage" },
-    { type: "Full Deck Resurfacing", range: "$1,500 – $4,500", note: "All boards replaced, railings inspected" },
-    { type: "Ledger Board Repair", range: "$500 – $1,500", note: "Critical structural repair — prevents deck collapse" },
+    { type: "Stair Repair", range: "$300 – $800", note: "Stringers, treads, or full stair rebuild" },
+    { type: "Joist / Structural Repair", range: "$800 – $3,500", note: "Depends on extent of rot damage" },
+    { type: "Full Deck Resurfacing", range: "$2,500 – $4,500+", note: "All boards replaced, railings inspected" },
+    { type: "Ledger Board Repair", range: "$800 – $2,500", note: "Critical structural repair — prevents deck collapse" },
   ];
 
   const faqs = [
@@ -59,7 +59,7 @@ export default function DeckRepairService() {
     },
     {
       question: "How much does deck repair cost in St. Louis?",
-      answer: "Simple board replacements start around $50–$150 per board. Railing repairs run $300–$800 per section. Full deck resurfacing ranges from $1,500–$4,500 depending on deck size. Structural repairs vary widely based on the extent of rot. We provide a detailed written estimate before any work begins."
+      answer: "Most deck repairs run $800–$4,500. Replacing a few boards is $300–$850, and railing repairs run $300–$800 per section. Structural repairs vary with the extent of rot. We provide a detailed written estimate before any work begins."
     },
     {
       question: "What type of wood do you use for deck repairs?",

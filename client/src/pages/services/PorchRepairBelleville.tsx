@@ -142,7 +142,7 @@ export default function PorchRepairBelleville() {
               {/* Minor Repairs */}
               <div className="bg-white rounded-lg p-6 border-2 border-gray-200 shadow-sm">
                 <h3 className="text-xl font-bold mb-2">Minor Repairs</h3>
-                <div className="text-3xl font-bold text-teal-600 mb-4">$200-$800</div>
+                <div className="text-3xl font-bold text-teal-600 mb-4">$300-$800</div>
                 <p className="text-sm text-gray-600 mb-4">Small fixes & maintenance</p>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-2">
@@ -463,7 +463,7 @@ export default function PorchRepairBelleville() {
         description="Professional porch repair services in St. Louis & Metro East. Fix sagging floors, rotted wood, damaged railings, and more."
         serviceType="Porch Repair"
         areaServed="St. Louis"
-        priceRange="$200-$8000"
+        priceRange="$300-$8000"
         pageUrl="/handyman-services/porch-repair/"
       />
       <FAQSchema 

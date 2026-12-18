@@ -8,7 +8,7 @@ import { useSeoRoute } from '@/hooks/useSeoRoute';
 const faqs = [
   {
     question: "How much does fence repair cost in Metro East Illinois?",
-    answer: "Most fence repairs in the Metro East range from $150 to $800 depending on the scope. Replacing a single post runs $150–$300. Repairing a gate that won't latch is typically $75–$150. Replacing a full section of privacy fence boards runs $200–$500 per section. We provide written estimates before any work begins."
+    answer: "Most fence repairs in the Metro East range from $650 to $1,800 depending on the scope. A small fix, such as a gate that won't latch, starts at $300, our minimum visit. Replacing a single post runs about $650. Rebuilding two sections of cedar fence can run about $1,800. We provide written estimates before any work begins."
   },
   {
     question: "Can a leaning fence post be fixed without replacing the whole fence?",

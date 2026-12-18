@@ -55,7 +55,7 @@ const faqSchema = {
       "name": "What is the most cost-effective home maintenance task?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Caulking replacement around windows and exterior doors is one of the highest-ROI maintenance tasks. It costs $150–$300 in labor and prevents water infiltration that can cause rot, mold, and drywall damage costing thousands to remediate. Gutter cleaning is similarly high-ROI — preventing water from backing up against the foundation or fascia."
+        "text": "Caulking replacement around windows and exterior doors is one of the highest-ROI maintenance tasks. It starts at about $300 in labor and prevents water infiltration that can cause rot, mold, and drywall damage costing thousands to remediate. Gutter cleaning is similarly high-ROI — preventing water from backing up against the foundation or fascia."
       }
     },
     {
@@ -141,7 +141,7 @@ export default function HomeMaintenanceTipsMetroEast() {
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-[#0b1220] mb-4">The Core Principle: Proactive vs. Reactive Maintenance</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The single most important thing I can tell any homeowner is this: proactive maintenance is almost always less expensive than reactive repairs. A $200 deck board replacement in spring becomes a $2,000 structural repair if you wait until the rot spreads to the joists. A $150 caulking replacement becomes a $500 drywall repair if water infiltration damages the wall behind it. A $100 door adjustment becomes a $400 frame repair if the door continues to bind and warp.
+            The single most important thing I can tell any homeowner is this: proactive maintenance is almost always less expensive than reactive repairs. A $300 deck board replacement in spring can become a $3,000 structural repair if you wait until the rot spreads to the joists. A $300 caulking job can become a much larger drywall repair if water damages the wall behind it. A simple door adjustment can become a frame repair if the door continues to bind and warp.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             The challenge is that most homeowners don't know what to look for, or they see a problem and put it on the "I'll deal with it later" list. This guide is designed to help you identify the most important maintenance tasks for Metro East Illinois homes — and understand why addressing them promptly saves money in the long run.
@@ -165,13 +165,13 @@ export default function HomeMaintenanceTipsMetroEast() {
               {
                 num: "2",
                 title: "Caulking Replacement Around Windows and Doors",
-                body: "Caulking has a lifespan of 5–10 years, and Metro East's freeze-thaw cycles accelerate its deterioration. Failed caulking around windows and exterior doors allows water infiltration that can lead to rot, mold, and drywall damage. Inspect caulking every spring and replace any that is cracked, pulling away, or missing. This is one of the highest-ROI maintenance tasks a homeowner can do — the $150–$300 cost of recaulking prevents water damage that can cost thousands to remediate.",
+                body: "Caulking has a lifespan of 5–10 years, and Metro East's freeze-thaw cycles accelerate its deterioration. Failed caulking around windows and exterior doors allows water infiltration that can lead to rot, mold, and drywall damage. Inspect caulking every spring and replace any that is cracked, pulling away, or missing. This is one of the highest-ROI maintenance tasks a homeowner can do — recaulking starts at about $300 and prevents water damage that can cost thousands to remediate.",
                 link: null
               },
               {
                 num: "3",
                 title: "Drywall Crack Monitoring and Repair",
-                body: "Metro East's clay-heavy soil causes foundation movement that shows up as diagonal cracks at window and door corners. Monitor these cracks annually — if they're growing, address them promptly. Small cracks (hairline to 1/8 inch) are cosmetic and can be repaired for $150–$200. Wider cracks (1/4 inch or more) may indicate more significant movement and warrant a professional assessment. Don't ignore cracks — they allow moisture infiltration and grow over time.",
+                body: "Metro East's clay-heavy soil causes foundation movement that shows up as diagonal cracks at window and door corners. Monitor these cracks annually — if they're growing, address them promptly. Small cracks (hairline to 1/8 inch) are cosmetic and can be repaired in one visit, from $300. Wider cracks (1/4 inch or more) may indicate more significant movement and warrant a professional assessment. Don't ignore cracks — they allow moisture infiltration and grow over time.",
                 link: { label: "Drywall repair service", href: "/handyman-services/drywall-repair/" }
               },
               {
