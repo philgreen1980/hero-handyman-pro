@@ -42,7 +42,7 @@ const faqSchema = {
       "name": "How much does drywall repair cost in O'Fallon, IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drywall repair in O'Fallon typically ranges from $150–$350 for small cosmetic repairs (nail pops, hairline cracks, small dents), $350–$850 for medium repairs (larger holes, damaged corners, multiple cracks), and $450–$1,500+ for ceiling repairs involving water damage, sagging drywall, or texture damage."
+        "text": "Drywall repair in O'Fallon typically ranges from $300–$450 for small cosmetic repairs (nail pops, hairline cracks, small dents), $450–$850 for medium repairs (larger holes, damaged corners, multiple cracks), and $1,100–$3,500 for ceiling repairs involving water damage, sagging drywall, or texture damage."
       }
     },
     {
@@ -91,7 +91,7 @@ const faqSchema = {
 const pricingCards = [
   {
     category: "Small Drywall Repairs",
-    range: "$150–$350",
+    range: "$300–$450",
     color: "bg-green-50 border-green-200",
     headerColor: "bg-green-600",
     examples: ["Nail pops", "Hairline cracks", "Small dents", "Anchor holes"],
@@ -99,7 +99,7 @@ const pricingCards = [
   },
   {
     category: "Medium Drywall Repairs",
-    range: "$350–$850",
+    range: "$450–$850",
     color: "bg-yellow-50 border-yellow-200",
     headerColor: "bg-yellow-600",
     examples: ["Larger holes", "Damaged corners", "Multiple cracks", "Partial wall repairs"],
@@ -107,7 +107,7 @@ const pricingCards = [
   },
   {
     category: "Ceiling Drywall Repairs",
-    range: "$450–$1,500+",
+    range: "$1,100–$3,500",
     color: "bg-red-50 border-red-200",
     headerColor: "bg-red-600",
     examples: ["Water-damaged ceilings", "Sagging drywall", "Plumbing leak damage", "Texture damage"],

@@ -49,7 +49,7 @@ export default function BellevilleHandyman() {
     },
     {
       q: "How much does handyman service cost in Belleville, IL?",
-      a: "Pricing depends on the scope of work. Minor repairs like drywall patches or door adjustments typically run $150\u2013$350. Larger projects like deck repair or door replacement are quoted individually. We always provide written estimates before starting any work."
+      a: "Pricing depends on the scope of work. Our minimum visit is $300, which covers up to two hours on site. Minor repairs like drywall patches or door adjustments typically run $300\u2013$450. Larger projects like deck repair or door replacement are quoted individually. We always provide written estimates before starting any work."
     },
     {
       q: "What are the most common repairs you do in Belleville?",

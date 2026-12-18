@@ -170,7 +170,7 @@ export default function DeckConstructionService() {
                 A typical build has a pressure-treated frame, composite or pressure-treated decking, a staircase to the yard, code-compliant railings, and a ledger board attached with through-bolts and flashing.
               </p>
               <p className="text-gray-700 font-semibold">
-                What it costs: at our typical $35-55 per square foot installed, a 12x16 deck runs about $6,700 to $10,600. Materials, height and railings move the price.
+                What it costs: our new decks start at about $10,500. Materials, height, railings and permits move the price, so we quote each deck individually.
               </p>
             </div>
 
@@ -182,7 +182,7 @@ export default function DeckConstructionService() {
               <ul className="space-y-2 text-gray-700 mb-4">
                 <li className="flex items-start">
                   <Check className="w-5 h-5 text-teal-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span><strong>Deck size:</strong> Typical costs are $35-55 per square foot installed</span>
+                  <span><strong>Deck size:</strong> New decks start at about $10,500, and larger decks cost more</span>
                 </li>
                 <li className="flex items-start">
                   <Check className="w-5 h-5 text-teal-600 mr-2 flex-shrink-0 mt-0.5" />

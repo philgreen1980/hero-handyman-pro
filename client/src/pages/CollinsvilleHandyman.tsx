@@ -50,7 +50,7 @@ export default function CollinsvilleHandyman() {
     },
     {
       question: "How much does handyman service cost in Collinsville, IL?",
-      answer: "Pricing depends on the scope of work. Minor repairs like drywall patches or door adjustments typically run $150\u2013$350. Larger projects like deck repair or door replacement are quoted individually. We always provide written estimates before starting any work."
+      answer: "Pricing depends on the scope of work. Our minimum visit is $300, which covers up to two hours on site. Minor repairs like drywall patches or door adjustments typically run $300\u2013$450. Larger projects like deck repair or door replacement are quoted individually. We always provide written estimates before starting any work."
     },
     {
       question: "What are the most common repairs you do in Collinsville?",
@@ -525,7 +525,7 @@ export default function CollinsvilleHandyman() {
             "name": "How much does a handyman cost in Collinsville, IL?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Most handyman jobs in Collinsville run between $150 and $500 depending on the scope. Simple repairs like drywall patching or door adjustments typically fall in the $150\u2013$250 range. We provide free estimates so you know the cost before any work begins."
+              "text": "Most handyman jobs in Collinsville run between $300 and $2,500 depending on scope. Our minimum visit is $300, which covers up to two hours on site. Larger projects like deck repair or exterior door replacement usually run $800–$4,500. We provide free estimates so you know the cost before any work begins."
             }
           },
           {

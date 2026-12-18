@@ -63,7 +63,7 @@ const faqSchema = {
       "name": "What should I do about drywall cracks in my Edwardsville home?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Diagonal cracks at window and door corners are very common in Edwardsville homes, especially in older neighborhoods where the clay-heavy soil causes more foundation movement. These are cosmetic in most cases and can be repaired for $150–$300 per location. Address them before they grow — wider cracks are more expensive to repair and can allow moisture infiltration."
+        "text": "Diagonal cracks at window and door corners are very common in Edwardsville homes, especially in older neighborhoods where the clay-heavy soil causes more foundation movement. These are cosmetic in most cases and can usually be repaired for $300–$450, and several cracks can often be done in one visit. Address them before they grow — wider cracks are more expensive to repair and can allow moisture infiltration."
       }
     },
     {
@@ -71,7 +71,7 @@ const faqSchema = {
       "name": "How much does a handyman cost in Edwardsville, IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Handyman rates in Edwardsville typically run $75–$125 per hour, or flat-rate project pricing for common repairs. A half-day visit (4 hours) to address multiple small repairs typically costs $250–$450. Hero Handyman Pro provides written estimates before starting any work so you know the total cost upfront."
+        "text": "Hero Handyman Pro prices by the project, with a $300 minimum visit that covers up to two hours on site. A half-day visit (4 hours) to address multiple small repairs typically costs $650–$750 in labor. Hero Handyman Pro provides written estimates before starting any work so you know the total cost upfront."
       }
     }
   ]
@@ -170,7 +170,7 @@ export default function EdwardsvilleHomeRepairs() {
             Edwardsville's clay-heavy soil expands and contracts significantly with moisture changes — more than sandy or loamy soil. This causes foundation movement that shows up as diagonal cracks at window and door corners, horizontal cracks along ceiling-wall joints, and vertical cracks near corners. These are cosmetic in most cases, but they need to be addressed before they grow.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            <Link href="/handyman-services/drywall-repair/" className="text-[#ff5b00] hover:underline font-medium">Drywall repair</Link> for settling cracks typically costs $150–$300 per location and takes 2–3 hours including texture matching and priming. The best time to address them is spring or early summer, before the humidity causes them to widen further.
+            <Link href="/handyman-services/drywall-repair/" className="text-[#ff5b00] hover:underline font-medium">Drywall repair</Link> for settling cracks typically costs $300–$450 and takes 2–3 hours including texture matching and priming. The best time to address them is spring or early summer, before the humidity causes them to widen further.
           </p>
 
           <h3 className="text-xl font-bold text-[#0b1220] mb-2 mt-6">Door Adjustments and Installation</h3>
@@ -178,7 +178,7 @@ export default function EdwardsvilleHomeRepairs() {
             Sticking and misaligned doors are a frequent repair call in Edwardsville, particularly in older homes where the door frames have shifted over decades of settling. Exterior doors are also affected by Edwardsville's humidity — wood frames absorb moisture in spring and summer, causing doors to bind or stick.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Most <Link href="/handyman-services/door-repair/" className="text-[#ff5b00] hover:underline font-medium">door repairs</Link> take 1–2 hours and cost $100–$250. If your exterior door is drafty or difficult to seal, addressing it before summer will also help with cooling costs.
+            Most <Link href="/handyman-services/door-repair/" className="text-[#ff5b00] hover:underline font-medium">door repairs</Link> take 1–2 hours and cost $300–$450. If your exterior door is drafty or difficult to seal, addressing it before summer will also help with cooling costs.
           </p>
 
           <h3 className="text-xl font-bold text-[#0b1220] mb-2 mt-6">Fixture and Ceiling Fan Installation</h3>

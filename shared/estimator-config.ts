@@ -8,9 +8,8 @@
 
 // ── BILLING RATES ─────────────────────────────────────────────────────────────
 export const BILLING_RATE_PER_HOUR = 175; // Customer-facing hourly rate ($)
-export const INTERNAL_LABOR_COST_PER_HOUR = 42; // Internal cost (not shown to customer)
-export const PROFIT_MULTIPLIER = 2.22; // Used when pricing from cost
-export const MINIMUM_BILLABLE_HOURS = 2; // Minimum charge = 2 hours
+export const MINIMUM_BILLABLE_HOURS = 2; // Minimum visit, includes setup and cleanup
+export const MINIMUM_PRICE = 300; // No estimate is shown below this ($)
 export const BILLING_BLOCK_HOURS = 4; // Round up to next 4-hr block after minimum
 
 // ── RANGE LOGIC ───────────────────────────────────────────────────────────────
@@ -154,7 +153,7 @@ export const PROJECT_TYPES: Record<ProjectTypeKey, ProjectTypeConfig> = {
   door_interior_replace: {
     label: "Interior Door Replacement",
     category: "Door Work",
-    baseHours: 4,
+    baseHours: 2,
     materialLow: 50,
     materialHigh: 150,
     description: "Replace interior door slab or pre-hung unit",
@@ -163,8 +162,8 @@ export const PROJECT_TYPES: Record<ProjectTypeKey, ProjectTypeConfig> = {
     label: "Exterior Door Replacement",
     category: "Door Work",
     baseHours: 8,
-    materialLow: 250,
-    materialHigh: 800,
+    materialLow: 200,
+    materialHigh: 1800,
     description: "Replace exterior entry door (pre-hung)",
   },
   tv_mount_standard: {
@@ -218,7 +217,7 @@ export const PROJECT_TYPES: Record<ProjectTypeKey, ProjectTypeConfig> = {
   ceiling_fan: {
     label: "Ceiling Fan Replacement",
     category: "Fixture Replacement",
-    baseHours: 3,
+    baseHours: 2,
     materialLow: 0,
     materialHigh: 0,
     description: "Replace existing ceiling fan (customer provides fan)",
@@ -258,7 +257,7 @@ export const PROJECT_TYPES: Record<ProjectTypeKey, ProjectTypeConfig> = {
   deck_repair: {
     label: "Deck Repair",
     category: "Deck & Exterior",
-    baseHours: 4,
+    baseHours: 8,
     materialLow: 100,
     materialHigh: 600,
     description: "Replace boards, fix rails, repair rot or structural damage",
@@ -320,6 +319,3 @@ export const COMPLEXITY_ADDERS: ComplexityAdder[] = [
 
 // Unknown condition contingency — widens range by this percentage
 export const UNKNOWN_CONDITION_CONTINGENCY = 0.15;
-
-// Setup + cleanup baseline added to every job
-export const SETUP_CLEANUP_HOURS = 1;

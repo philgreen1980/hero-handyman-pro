@@ -51,7 +51,7 @@ const faqSchema = {
       "name": "How much does drywall repair cost in Edwardsville or O'Fallon IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drywall repair in Metro East IL typically ranges from $75 for a small nail-hole patch up to $700+ for water-damaged sections requiring texture matching. Most common repairs (door-handle holes, anchor damage) run $150–$300."
+        "text": "Drywall repair in Metro East IL typically runs $300–$750 for patches. Water-damaged ceilings that need new drywall, texture and paint run $1,100–$3,500."
       }
     },
     {
@@ -59,7 +59,7 @@ const faqSchema = {
       "name": "What does deck repair cost in Metro East Illinois?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Deck board replacement and minor repairs typically cost $300–$800. Full deck restoration with new boards, rails, and staining ranges from $1,200–$2,500+. The cost depends on deck size, wood type, and extent of rot damage."
+        "text": "Deck board replacement and minor repairs typically cost $300–$850. Most larger deck repairs run $800–$4,500. The cost depends on deck size, wood type, and extent of rot damage."
       }
     },
     {
@@ -67,7 +67,7 @@ const faqSchema = {
       "name": "How much does door installation cost near me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Interior door installation in Metro East IL runs $150–$350 per door including labor. Exterior door installation (entry doors, storm doors) costs $300–$700+ depending on the door type and whether a new frame is needed."
+        "text": "Interior door installation in Metro East IL runs $300–$400 per door in labor. Replacing an exterior entry door, including the new door, costs $1,450–$3,500 depending on the door type and whether a new frame is needed."
       }
     },
     {
@@ -90,17 +90,17 @@ const faqSchema = {
 };
 
 const pricingTable = [
-  { service: "Drywall Repair (small hole)", low: "$75", high: "$150", notes: "Nail holes, anchors, small punctures" },
-  { service: "Drywall Repair (large hole)", low: "$250", high: "$450", notes: "Door handle damage, plumbing access" },
-  { service: "Drywall Water Damage", low: "$300", high: "$700+", notes: "Includes moisture check & texture match" },
-  { service: "Deck Board Replacement", low: "$300", high: "$800", notes: "Per section; includes materials" },
-  { service: "Full Deck Restoration", low: "$1,200", high: "$2,500+", notes: "New boards, rails, staining" },
-  { service: "Interior Door Installation", low: "$150", high: "$350", notes: "Per door, labor included" },
-  { service: "Exterior Door Installation", low: "$300", high: "$700+", notes: "Entry/storm doors, new frame if needed" },
-  { service: "Ceiling Fan Installation", low: "$100", high: "$250", notes: "Existing box; add $75–$150 for new box" },
-  { service: "Light Fixture Replacement", low: "$75", high: "$175", notes: "Standard ceiling or wall fixture" },
-  { service: "Half-Day Handyman (4 hrs)", low: "$250", high: "$450", notes: "Multiple small tasks in one visit" },
-  { service: "Full-Day Handyman (8 hrs)", low: "$450", high: "$800", notes: "Larger projects or punch lists" },
+  { service: "Drywall Repair (small hole)", low: "$300", high: "$450", notes: "Nail holes, anchors, small punctures" },
+  { service: "Drywall Repair (large hole)", low: "$300", high: "$750", notes: "Door handle damage, plumbing access" },
+  { service: "Water-Damaged Ceiling", low: "$1,100", high: "$3,500", notes: "Includes moisture check & texture match" },
+  { service: "Deck Board Replacement", low: "$300", high: "$850", notes: "Several boards; includes materials" },
+  { service: "Larger Deck Repair", low: "$800", high: "$4,500", notes: "Framing, stairs, railings" },
+  { service: "Interior Door Installation", low: "$300", high: "$400", notes: "Per door, labor" },
+  { service: "Exterior Door Replacement", low: "$1,450", high: "$3,500", notes: "Includes the new door and installation" },
+  { service: "Ceiling Fan Installation", low: "$300", high: "$400", notes: "One fan; extra fans in the same visit cost less" },
+  { service: "Light Fixture Replacement", low: "$300", high: "$400", notes: "Several fixtures can fit in one visit; standard ceiling or wall fixture" },
+  { service: "Half-Day Handyman (4 hrs)", low: "$650", high: "$750", notes: "Labor; multiple small tasks in one visit" },
+  { service: "Full-Day Handyman (8 hrs)", low: "$1,250", high: "$1,550", notes: "Labor; larger projects or punch lists" },
 ];
 
 function FAQItem({ question, answer }: { question: string; answer: string }) {
@@ -222,7 +222,7 @@ export default function HandymanCosts2026() {
 
           <h3 className="text-xl font-semibold text-[#0b1220] mb-2">Drywall Repair Edwardsville IL & O'Fallon IL</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Drywall repair is our most-requested service. Most jobs fall into two categories: small holes from door handles, anchors, or accidents ($75–$300), and larger repairs from water damage or renovation work ($300–$700+). The key cost driver is texture matching — getting the repaired area to blend seamlessly with your existing wall requires skill and the right materials. We always include texture matching in our quotes.
+            Drywall repair is our most-requested service. Most jobs fall into two categories: small holes from door handles, anchors, or accidents ($300–$750), and ceiling repairs from water damage ($1,100–$3,500). The key cost driver is texture matching — getting the repaired area to blend seamlessly with your existing wall requires skill and the right materials. We always include texture matching in our quotes.
           </p>
           <div className="my-4">
             <Link href="/handyman-services/drywall-repair/" onClick={() => trackCTAClick('Drywall Repair Blog Link', 'Blog Post Body')}>
@@ -232,7 +232,7 @@ export default function HandymanCosts2026() {
 
           <h3 className="text-xl font-semibold text-[#0b1220] mb-2 mt-6">Deck Repair O'Fallon IL & Edwardsville IL</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Metro East's weather — hot summers, cold winters, and spring moisture — is hard on wood decks. Board replacement and minor repairs typically run $300–$800. If you're dealing with significant rot in the joists or posts, a full restoration can reach $1,200–$2,500+. We always recommend addressing rot early: a $400 repair today prevents a $2,000 rebuild next year.
+            Metro East's weather — hot summers, cold winters, and spring moisture — is hard on wood decks. Board replacement and minor repairs typically run $300–$850. If you're dealing with significant rot in the joists or posts, expect $800–$4,500. We always recommend addressing rot early, because a small repair today can prevent a much larger one later.
           </p>
           <div className="my-4">
             <Link href="/handyman-services/deck-repair/" onClick={() => trackCTAClick('Deck Repair Blog Link', 'Blog Post Body')}>
@@ -242,7 +242,7 @@ export default function HandymanCosts2026() {
 
           <h3 className="text-xl font-semibold text-[#0b1220] mb-2 mt-6">Door Installation Near Me</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Interior door installation is straightforward when the rough opening is already in place — expect to pay $150–$350 per door including labor. Exterior doors are more involved, especially if the frame has rot or the door is pre-hung in a new location. Budget $300–$700+ for exterior work. We handle everything from storm doors to French doors to sliding patio doors.
+            Interior door installation is straightforward when the rough opening is already in place — expect to pay $300–$400 per door in labor. Exterior doors are more involved, especially if the frame has rot or the door is pre-hung in a new location. Budget $1,450–$3,500 to replace an exterior door, including the door itself. We handle everything from storm doors to French doors to sliding patio doors.
           </p>
           <div className="my-4">
             <Link href="/handyman-services/door-repair/" onClick={() => trackCTAClick('Door Repair Blog Link', 'Blog Post Body')}>
@@ -261,7 +261,7 @@ export default function HandymanCosts2026() {
             Our <Link href="/membership/" className="text-[#ff5b00] font-semibold hover:underline">Hero Membership Club</Link> takes this further: members save 15% on labor for every job, get priority scheduling, and skip the deposit for on-site visits. The membership covers its cost after about $650 of labor in a year.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Finally, don't wait. The most expensive handyman repair is always the one that was deferred too long. A $150 drywall patch ignored for a year of moisture intrusion becomes a $700 water-damage repair. A $400 deck board replacement ignored for two seasons becomes a full deck rebuild.
+            Finally, don't wait. The most expensive handyman repair is always the one that was deferred too long. A $300 caulk or patch job ignored for a year of moisture intrusion can become a $1,100+ ceiling repair. A $400 deck board replacement ignored for two seasons becomes a full deck rebuild.
           </p>
         </section>
 
@@ -304,27 +304,27 @@ export default function HandymanCosts2026() {
               {
                 job: "Small drywall patch",
                 detail: "A doorknob-size hole in a hallway wall, textured to match.",
-                cost: "$150–$350"
+                cost: "$300–$450"
               },
               {
                 job: "Deck board replacement",
                 detail: "Rotted boards replaced on an average-size pressure-treated deck with sound framing.",
-                cost: "$300–$800"
+                cost: "$300–$850"
               },
               {
                 job: "Interior door installation",
                 detail: "One interior door hung, including hardware and adjustment. Labor only.",
-                cost: "$150–$400"
+                cost: "$300–$400"
               },
               {
                 job: "Exterior trim rot repair",
                 detail: "Rotted fascia or window sills replaced and painted to match.",
-                cost: "$400–$1,000"
+                cost: "$400–$1,300"
               },
               {
                 job: "Half-day punch list",
                 detail: "Several small jobs in one visit, such as a fan swap, drywall patches and a sticking door.",
-                cost: "$250–$500"
+                cost: "$650–$750"
               }
             ].map((example, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-5 border border-gray-200">

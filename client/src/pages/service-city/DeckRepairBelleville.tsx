@@ -33,7 +33,7 @@ const faqSchema = {
       "name": "How much does deck repair cost in Belleville IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Deck repair in Belleville typically ranges from $200–$500 for board replacement, $400–$900 for railing repair or replacement, and $800–$2,500+ for structural repairs including ledger boards, posts, or stair stringers. Hero Handyman Pro provides free written estimates before any work begins."
+        "text": "Deck repair in Belleville typically ranges from $300–$850 for board replacement, $300–$800 per section for railing repair, and $800–$4,500 for structural repairs including ledger boards, posts, or stair stringers. Hero Handyman Pro provides free written estimates before any work begins."
       }
     },
     {

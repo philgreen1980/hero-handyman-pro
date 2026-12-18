@@ -223,7 +223,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   },
   "/handyman-pricing/": {
     title: "Handyman Pricing Guide for St. Louis & Metro East IL (2026)",
-    description: "Real handyman pricing for St. Louis & Metro East IL. Drywall repair from $150, deck repair from $300, ceiling fan from $125. Honest local pricing from Hero Handyman Pro.",
+    description: "Real handyman pricing for St. Louis & Metro East IL. Drywall repair from $300, deck repair from $300, ceiling fan about $300. Honest local pricing from Hero Handyman Pro.",
     h1: "Handyman Pricing Guide — St. Louis & Metro East (2026)",
     bodySnippet: "Hero Handyman Pro provides transparent handyman pricing for St. Louis, MO and Metro East Illinois. Drywall repair, deck repair, door installation, and more. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/handyman-pricing/",
@@ -1262,7 +1262,7 @@ export const seoRoutes: Record<string, RouteSeoDef> = {
   },
   "/blog/2026-handyman-costs-metro-east-il/": {
     title: "2026 Handyman Costs in Metro East IL – What to Expect",
-    description: "2026 handyman costs in Metro East IL: drywall repair from $150, deck repair from $300, ceiling fan install from $125. Real local pricing from Hero Handyman Pro.",
+    description: "2026 handyman costs in Metro East IL: drywall repair from $300, deck repair from $300, ceiling fan about $300. Real local pricing from Hero Handyman Pro.",
     h1: "2026 Handyman Costs in Metro East IL",
     bodySnippet: "Real handyman pricing for Metro East IL homeowners in 2026. Drywall repair, deck repair, door installation, and more. Hero Handyman Pro. Call 800-741-6056.",
     canonicalUrl: "https://www.herohandymanpro.com/blog/2026-handyman-costs-metro-east-il/",

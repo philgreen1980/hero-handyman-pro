@@ -206,7 +206,7 @@ export default function HomeRepairService() {
             <FAQAccordion faqs={[
               {
                 question: "What's the minimum job size you'll take on?",
-                answer: "We don't have a strict minimum, but we do have a minimum service call fee. Whether you have one small repair or a long punch list, we're happy to help. Many customers find it cost-effective to bundle several small tasks into one visit to maximize the value of the service call."
+                answer: "Our minimum visit is $300, which covers up to two hours on site. Whether you have one small repair or a long punch list, we're happy to help. Many customers find it cost-effective to bundle several small tasks into one visit to get the most out of it."
               },
               {
                 question: "Can you handle multiple types of repairs in one visit?",
@@ -214,7 +214,7 @@ export default function HomeRepairService() {
               },
               {
                 question: "How do you charge for punch list work?",
-                answer: "We typically charge by the hour for punch list work, with a minimum service call fee. For larger lists, we can provide a fixed-price estimate after reviewing all the items. We'll always give you a clear quote before starting work so there are no surprises."
+                answer: "We review your list and give you one fixed price. The minimum visit is $300. Most short lists run $300–$750, and longer ones run $1,300 or more. We'll always give you a clear quote before starting work so there are no surprises."
               },
               {
                 question: "Do you provide materials or do I need to buy them?",
@@ -248,14 +248,14 @@ export default function HomeRepairService() {
                 Once the plumbing is fixed, we cut out the damaged section, install new drywall, match the texture, and prime and paint. Homes built before about 1950 often have plaster, which takes more work to match.
               </p>
               <p className="text-gray-700 font-semibold">
-                What it costs: ceiling repairs with water damage typically run $450 to $1,500+, depending on the size of the area and the texture.
+                What it costs: ceiling repairs with water damage typically run $1,100 to $3,500, depending on the size of the area and the texture.
               </p>
             </div>
 
             <div className="bg-white p-8 rounded-lg shadow-md">
               <h3 className="text-2xl font-bold mb-4 text-teal-700">Home Repair Pricing Guide</h3>
               <p className="text-gray-700 mb-4">
-                General home repairs typically range from $200 to $1,500 depending on complexity. Here's what affects the cost:
+                General home repairs typically range from $300 to $2,500 depending on complexity. Here's what affects the cost:
               </p>
               <ul className="space-y-2 text-gray-700 mb-4">
                 <li className="flex items-start">

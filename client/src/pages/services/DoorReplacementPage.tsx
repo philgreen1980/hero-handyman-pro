@@ -129,7 +129,7 @@ export default function DoorReplacementPage() {
               {/* Interior Door Replacement */}
               <div className="bg-white rounded-lg p-6 border-2 border-gray-200 shadow-sm">
                 <h3 className="text-xl font-bold mb-2">Interior Doors</h3>
-                <div className="text-3xl font-bold text-teal-600 mb-4">$250-$600</div>
+                <div className="text-3xl font-bold text-teal-600 mb-4">$300-$600</div>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
@@ -156,7 +156,7 @@ export default function DoorReplacementPage() {
                   Most Popular
                 </div>
                 <h3 className="text-xl font-bold mb-2">Exterior Doors</h3>
-                <div className="text-3xl font-bold text-teal-600 mb-4">$500-$1,500</div>
+                <div className="text-3xl font-bold text-teal-600 mb-4">$1,450-$3,500</div>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
@@ -459,7 +459,7 @@ export default function DoorReplacementPage() {
         description="Professional door replacement for interior and exterior doors in St. Louis & Metro East. Same-day service available."
         serviceType="Door Replacement"
         areaServed="St. Louis"
-        priceRange="$250-$2000"
+        priceRange="$300-$3500"
         pageUrl="/services/door-replacement"
       />
       <FAQSchema 

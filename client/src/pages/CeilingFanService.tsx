@@ -20,12 +20,12 @@ export default function CeilingFanService() {
   ];
 
   const pricingRanges = [
-    { type: "Replace Existing Fan", range: "$100 – $200", note: "Existing wiring and fan-rated box in place" },
-    { type: "New Install (existing box)", range: "$150 – $250", note: "Existing fan-rated electrical box present" },
-    { type: "New Install (new box needed)", range: "$200 – $350", note: "Includes fan-rated box installation" },
+    { type: "Replace Existing Fan", range: "From $300", note: "Existing wiring and fan-rated box in place" },
+    { type: "New Install (existing box)", range: "From $300", note: "Existing fan-rated electrical box present" },
+    { type: "New Install (new box needed)", range: "$300 – $400", note: "Includes fan-rated box installation" },
     { type: "Install with New Wiring", range: "$300 – $600+", note: "Running new circuit from panel" },
-    { type: "High-Ceiling / Downrod Fan", range: "$175 – $350", note: "Vaulted or high ceilings, extra labor" },
-    { type: "Fan Repair / Troubleshoot", range: "$75 – $175", note: "Wobbling, noise, speed issues, remote pairing" },
+    { type: "High-Ceiling / Downrod Fan", range: "$300 – $450", note: "Vaulted or high ceilings, extra labor" },
+    { type: "Fan Repair / Troubleshoot", range: "From $300", note: "Wobbling, noise, speed issues, remote pairing" },
   ];
 
   const faqs = [
@@ -39,11 +39,11 @@ export default function CeilingFanService() {
     },
     {
       question: "How much does ceiling fan installation cost in St. Louis?",
-      answer: "Replacing an existing ceiling fan runs $100–$200 for labor. New installations with existing wiring are $150–$350. If new wiring is needed, costs start at $300+. We provide a firm written estimate before starting any work — no surprise charges."
+      answer: "Replacing one ceiling fan runs about $300 for labor, which is our minimum visit. Extra fans or small repairs done in the same visit cost much less than separate trips. If new wiring is needed, expect $300–$600 or more. We provide a firm written estimate before starting any work — no surprise charges."
     },
     {
       question: "Can you install a ceiling fan where there's only a light fixture?",
-      answer: "Yes, in most cases. We'll check whether the existing electrical box is fan-rated (most light fixture boxes are not). If it isn't, we install a fan-rated brace and box before mounting the fan. This adds about $50–$100 to the cost and 30–45 minutes to the job."
+      answer: "Yes, in most cases. We'll check whether the existing electrical box is fan-rated (most light fixture boxes are not). If it isn't, we install a fan-rated brace and box before mounting the fan. This adds about 30–45 minutes to the job, and we include it in your written price."
     },
     {
       question: "My ceiling fan wobbles — can you fix it?",
@@ -210,7 +210,7 @@ export default function CeilingFanService() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#0b1220] mb-4">Ceiling Fan Installation Cost in St. Louis</h2>
             <p className="text-[#4b5563] text-lg max-w-2xl mx-auto">
-              Transparent, upfront pricing — you'll know the cost before we start. These are labor-only ranges; fan cost is separate unless otherwise noted.
+              Transparent, upfront pricing — you'll know the cost before we start. These are labor-only ranges; fan cost is separate unless otherwise noted. Our minimum visit is $300, so it pays to have several fans or small repairs done at once.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">

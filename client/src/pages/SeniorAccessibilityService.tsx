@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     question: "How much do accessibility upgrades cost?",
-    answer: "Costs vary widely by project scope. A single grab bar installation runs $125–$250. A full bathroom accessibility package (grab bars, comfort-height toilet, lever handles, improved lighting) typically costs $600–$1,400. Threshold ramps and handrail additions range from $200–$600 per location. We provide a free, no-obligation quote after a brief consultation — either in person or by phone."
+    answer: "Costs vary widely by project scope. A single grab bar installation starts at $300, our minimum visit, and adding more bars in the same visit costs less per bar. A full bathroom accessibility package (grab bars, comfort-height toilet, lever handles, improved lighting) typically costs $600–$1,400. Threshold ramps and handrail additions range from $300–$600 per location. We provide a free, no-obligation quote after a brief consultation — either in person or by phone."
   },
   {
     question: "Do grab bars need to be installed in studs?",
@@ -41,12 +41,12 @@ const faqs = [
 ];
 
 const pricingRanges = [
-  { type: "Grab Bar Installation (single)", range: "$125 – $250", note: "Includes stud location, proper anchoring, and load testing" },
+  { type: "Grab Bar Installation (single)", range: "From $300", note: "Includes stud location, proper anchoring, and load testing" },
   { type: "Grab Bar Package (3 bars)", range: "$300 – $550", note: "Toilet, shower entry, and shower wall — most common bathroom package" },
   { type: "Comfort-Height Toilet", range: "$350 – $650", note: "Includes toilet supply, installation, and haul-away of old unit" },
-  { type: "Lever Door Handle (per door)", range: "$75 – $175", note: "Replaces round knobs with ADA-compliant lever handles" },
-  { type: "Threshold Ramp", range: "$150 – $400", note: "Aluminum or rubber ramp for doorway threshold transitions" },
-  { type: "Handrail Addition", range: "$250 – $600", note: "Stair or hallway handrail, properly anchored to wall studs" },
+  { type: "Lever Door Handle (per door)", range: "$75 – $175", note: "Priced as part of a visit; $300 minimum. Replaces round knobs with ADA-compliant lever handles" },
+  { type: "Threshold Ramp", range: "$300 – $400", note: "Aluminum or rubber ramp for doorway threshold transitions" },
+  { type: "Handrail Addition", range: "$300 – $600", note: "Stair or hallway handrail, properly anchored to wall studs" },
   { type: "Full Bathroom Package", range: "$600 – $1,400", note: "Grab bars, toilet, lever handles, and lighting — most common full upgrade" },
   { type: "Full-Home Assessment + Install", range: "$900 – $2,500", note: "All rooms, phased or same-day depending on scope" },
 ];
@@ -138,7 +138,7 @@ export default function SeniorAccessibilityService() {
             <div className="space-y-4">
               {[
                 { stat: "80%", label: "of senior falls happen in the bathroom", icon: ShieldCheck },
-                { stat: "$125", label: "starting cost for a properly installed grab bar", icon: DollarSign },
+                { stat: "$300", label: "starting cost for a properly installed grab bar", icon: DollarSign },
                 { stat: "2–4 hrs", label: "typical time for a full bathroom upgrade", icon: Check },
                 { stat: "90%", label: "of seniors prefer to age in their own home", icon: Heart },
               ].map((item, i) => (

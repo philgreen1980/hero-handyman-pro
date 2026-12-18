@@ -42,7 +42,7 @@ const faqSchema = {
       "name": "How much does window repair cost in O'Fallon, IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Window repair in O'Fallon typically ranges from $75–$250 for minor fixes (broken locks, hardware replacement, weatherstripping, balance repairs), $200–$600 for glass-related repairs (seal failure, foggy glass, cracked pane replacement), $400–$900 for sash or frame repair, and $500–$1,500+ per window for full single-window replacement. Whole-house window replacement is a separate larger project."
+        "text": "Window repair in O'Fallon typically ranges from $300–$450 for minor fixes (broken locks, hardware replacement, weatherstripping, a single balance repair), $300–$600 for glass-related repairs (seal failure, foggy glass, cracked pane replacement), $400–$900 for sash or frame repair, and $500–$1,700+ per window for full single-window replacement. Whole-house window replacement is a separate larger project."
       }
     },
     {
@@ -58,7 +58,7 @@ const faqSchema = {
       "name": "Is it cheaper to repair or replace a window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Repair is almost always cheaper for functional issues like broken hardware, failed weatherstripping, or a single foggy pane. Glass unit replacement (without replacing the frame) typically runs $200–$500 per window — far less than full window replacement at $500–$1,500+. Full replacement makes sense when the frame is rotted, the window is severely damaged, or you want to upgrade to higher-efficiency glass."
+        "text": "Repair is almost always cheaper for functional issues like broken hardware, failed weatherstripping, or a single foggy pane. Glass unit replacement (without replacing the frame) typically runs $300–$600 per window, usually less than full window replacement at $500–$1,700+. Full replacement makes sense when the frame is rotted, the window is severely damaged, or you want to upgrade to higher-efficiency glass."
       }
     },
     {
@@ -91,7 +91,7 @@ const faqSchema = {
 const pricingCards = [
   {
     category: "Minor Repairs",
-    range: "$75–$250",
+    range: "$300–$450",
     color: "bg-green-50 border-green-200",
     headerColor: "bg-green-600",
     examples: ["Broken lock or latch", "Balance/spring replacement", "Weatherstripping replacement", "Caulk and seal refresh"],
@@ -99,7 +99,7 @@ const pricingCards = [
   },
   {
     category: "Glass & Seal Repairs",
-    range: "$200–$600",
+    range: "$300–$600",
     color: "bg-yellow-50 border-yellow-200",
     headerColor: "bg-yellow-600",
     examples: ["Foggy/failed IGU seal replacement", "Single cracked pane replacement", "Double-pane glass unit swap", "Condensation between panes fix"],
@@ -107,7 +107,7 @@ const pricingCards = [
   },
   {
     category: "Sash, Frame & Full Replacement",
-    range: "$400–$1,500+",
+    range: "$400–$1,700+",
     color: "bg-red-50 border-red-200",
     headerColor: "bg-red-600",
     examples: ["Sash replacement (single window)", "Rotted frame repair or rebuild", "Full single window replacement", "Egress window upgrade"],
@@ -261,7 +261,7 @@ export default function WindowRepairCostOFallon() {
 
             <div className="border-l-4 border-[#ff5b00] pl-5">
               <h3 className="text-lg font-bold text-[#0b1220] mb-2">5. Frame Rot or Water Damage</h3>
-              <p className="text-gray-700 leading-relaxed">Wood rot in window frames is common in O'Fallon homes where original caulking has failed or gutters have overflowed repeatedly. Minor rot can be treated and filled; extensive rot requires frame replacement. Catching rot early dramatically reduces repair cost — a $150 caulk-and-seal job can prevent a $600+ frame repair later.</p>
+              <p className="text-gray-700 leading-relaxed">Wood rot in window frames is common in O'Fallon homes where original caulking has failed or gutters have overflowed repeatedly. Minor rot can be treated and filled; extensive rot requires frame replacement. Catching rot early dramatically reduces repair cost — a $300 caulk-and-seal visit can prevent a $600+ frame repair later.</p>
             </div>
           </div>
         </section>
@@ -352,8 +352,8 @@ export default function WindowRepairCostOFallon() {
             <p className="text-sm font-semibold text-[#ff5b00] uppercase tracking-wide mb-2">The work usually includes:</p>
             <ul className="space-y-2">
               {[
-                "Replacing failed insulated glass units (IGUs) to clear foggy panes: typically $200–$600",
-                "Replacing worn balance springs, locks or weatherstripping: typically $75–$250",
+                "Replacing failed insulated glass units (IGUs) to clear foggy panes: typically $300–$600",
+                "Replacing worn balance springs, locks or weatherstripping: typically from $300",
                 "Resealing exterior caulk to keep moisture out"
               ].map((step) => (
                 <li key={step} className="flex items-center gap-2 text-sm text-gray-200">

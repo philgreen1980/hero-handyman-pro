@@ -40,12 +40,12 @@ export default function DoorRepairService() {
   ];
 
   const pricingRanges = [
-    { type: "Door Adjustment / Rehang", range: "$75 – $200", note: "Sticking, sagging, or hard-to-close doors" },
-    { type: "Weatherstripping Replacement", range: "$100 – $250", note: "Drafts, energy loss, or worn seals" },
-    { type: "Interior Door Installation", range: "$150 – $400", note: "Pre-hung or slab door, labor only" },
-    { type: "Exterior Entry Door Install", range: "$300 – $700", note: "Labor only; door supplied by homeowner or us" },
-    { type: "Storm Door Installation", range: "$200 – $450", note: "Full installation including hardware" },
-    { type: "Door Frame Repair", range: "$200 – $600", note: "Rot, damage, or failed frame repair" },
+    { type: "Door Adjustment / Rehang", range: "$300 – $450", note: "Sticking, sagging, or hard-to-close doors" },
+    { type: "Weatherstripping Replacement", range: "From $300", note: "Drafts, energy loss, or worn seals" },
+    { type: "Interior Door Installation", range: "$300 – $400", note: "Pre-hung or slab door, labor only" },
+    { type: "Exterior Entry Door Replacement", range: "$1,450 – $3,500", note: "Includes the new door, installation and hardware" },
+    { type: "Storm Door Installation", range: "$300 – $450", note: "Labor; full installation including hardware" },
+    { type: "Door Frame Repair", range: "$300 – $600", note: "Rot, damage, or failed frame repair" },
   ];
 
   const faqs = [
@@ -63,7 +63,7 @@ export default function DoorRepairService() {
     },
     {
       question: "How much does door installation cost in St. Louis?",
-      answer: "Interior door installation (labor only) runs $150–$400. Exterior entry door installation is $300–$700 for labor. Storm door installation is $200–$450. Door adjustments for sticking or sagging start at $75. We provide a firm written estimate before starting any work."
+      answer: "Interior door installation (labor only) runs $300–$400. Replacing an exterior entry door, including the new door, is $1,450–$3,500. Storm door installation is $300–$450 for labor. Small door repairs such as sticking or sagging run $300–$450. We provide a firm written estimate before starting any work."
     },
     {
       question: "Can you fix a door that won't latch properly?",

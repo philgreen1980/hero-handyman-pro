@@ -72,7 +72,7 @@ export default function DeckRepairPage() {
                     <p className="text-gray-600 text-sm">Small fixes and maintenance</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$200-$500</div>
+                    <div className="text-2xl font-bold text-teal-600">$300-$800</div>
                     <div className="text-sm text-gray-500">Typical range</div>
                   </div>
                 </div>
@@ -104,7 +104,7 @@ export default function DeckRepairPage() {
                     <p className="text-gray-600 text-sm">Structural fixes and upgrades</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$500-$1,500</div>
+                    <div className="text-2xl font-bold text-teal-600">$800-$2,500</div>
                     <div className="text-sm text-gray-500">Typical range</div>
                   </div>
                 </div>
@@ -136,7 +136,7 @@ export default function DeckRepairPage() {
                     <p className="text-gray-600 text-sm">Extensive restoration work</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$1,500-$4,000</div>
+                    <div className="text-2xl font-bold text-teal-600">$2,500-$4,500</div>
                     <div className="text-sm text-gray-500">Typical range</div>
                   </div>
                 </div>
@@ -168,7 +168,7 @@ export default function DeckRepairPage() {
                     <p className="text-gray-600 text-sm">Full deck rebuild or overhaul</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$4,000+</div>
+                    <div className="text-2xl font-bold text-teal-600">$10,500+</div>
                     <div className="text-sm text-gray-500">Varies by size</div>
                   </div>
                 </div>

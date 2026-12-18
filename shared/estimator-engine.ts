@@ -12,7 +12,7 @@ import {
   MINIMUM_BILLABLE_HOURS,
   RANGE_SPREAD,
   ROUND_TO_NEAREST,
-  SETUP_CLEANUP_HOURS,
+  MINIMUM_PRICE,
   UNKNOWN_CONDITION_CONTINGENCY,
   PROJECT_TYPES,
   ProjectTypeKey,
@@ -77,15 +77,12 @@ export interface EstimateResult {
 export function calculateEstimate(inputs: EstimateInputs): EstimateResult {
   const config = PROJECT_TYPES[inputs.projectType];
 
-  // 1. Base hours
+  // 1. Base hours (setup and cleanup included)
   const baseHours = config.baseHours;
 
-  // 2. Add setup/cleanup
-  const setupHours = SETUP_CLEANUP_HOURS;
-
-  // 3. Add complexity hours (low and high separately)
-  const rawLow = baseHours + setupHours + inputs.complexityHoursLow;
-  const rawHigh = baseHours + setupHours + inputs.complexityHoursHigh;
+  // 2. Add complexity hours (low and high separately)
+  const rawLow = baseHours + inputs.complexityHoursLow;
+  const rawHigh = baseHours + inputs.complexityHoursHigh;
 
   // 4. Apply billing rounding
   const billableLow = applyBillingRounding(rawLow);
@@ -122,6 +119,9 @@ export function calculateEstimate(inputs: EstimateInputs): EstimateResult {
   priceLow = roundToNearest(priceLow, ROUND_TO_NEAREST);
   priceHigh = roundToNearest(priceHigh, ROUND_TO_NEAREST);
 
+  // Never show a price below the minimum visit
+  priceLow = Math.max(priceLow, MINIMUM_PRICE);
+
   // Ensure low < high after rounding
   if (priceLow >= priceHigh) priceHigh = priceLow + ROUND_TO_NEAREST;
 
@@ -138,11 +138,3 @@ export function calculateEstimate(inputs: EstimateInputs): EstimateResult {
     contingencyApplied,
   };
 }
-
-// ── VERIFICATION EXAMPLE (matches spec) ──────────────────────────────────────
-// Medium drywall + ceiling + texture + company materials
-// Base: 4h, ceiling: +2h, texture: +2h, setup: +1h = 9h raw
-// Round 9h → 12h billable
-// 12 × $175 = $2,100 labor + $50–$100 materials
-// Range: ($2,150 × 0.9) – ($2,200 × 1.1) ≈ $1,935 – $2,420 → rounds to $1,950 – $2,400
-// Spec says $1,950–$2,350 ✓ (close match; spec used $2,100 base without material)

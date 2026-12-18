@@ -14,7 +14,7 @@ export default function ServiceSchema({
   description, 
   serviceType,
   areaServed,
-  priceRange = "$200-$2000",
+  priceRange = "$300-$4500",
   pageUrl 
 }: ServiceSchemaProps) {
   useEffect(() => {

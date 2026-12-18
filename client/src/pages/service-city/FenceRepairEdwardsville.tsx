@@ -33,7 +33,7 @@ const faqSchema = {
       "name": "How much does fence repair cost in Edwardsville IL?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fence repair in Edwardsville typically ranges from $100–$250 for a few board replacements, $200–$500 for gate repair or replacement, and $300–$800+ for post replacement (which requires digging out the old post and setting a new one in concrete). Hero Handyman Pro provides free written estimates before any work begins."
+        "text": "Fence repair in Edwardsville typically starts at $300, our minimum visit, for a few boards or a gate repair, and most larger repairs run $650–$1,800, including post replacement (which requires digging out the old post and setting a new one in concrete). Hero Handyman Pro provides free written estimates before any work begins."
       }
     },
     {

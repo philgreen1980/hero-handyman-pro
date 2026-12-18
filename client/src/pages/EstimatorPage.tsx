@@ -47,17 +47,17 @@ const ESTIMATOR_SCHEMA = {
           "eligibleRegion": { "@type": "State", "name": "Illinois" },
           "availability": "https://schema.org/InStock",
           "priceSpecification": [
-            { "@type": "PriceSpecification", "name": "Small Drywall Patch", "minPrice": 375, "maxPrice": 450, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Medium Drywall Repair", "minPrice": 750, "maxPrice": 900, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Large Drywall Repair", "minPrice": 1400, "maxPrice": 1750, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Interior Door Repair", "minPrice": 375, "maxPrice": 500, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Interior Door Replacement", "minPrice": 750, "maxPrice": 900, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Exterior Door Replacement", "minPrice": 1650, "maxPrice": 2200, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Ceiling Fan Installation", "minPrice": 550, "maxPrice": 700, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Deck Repair", "minPrice": 800, "maxPrice": 1100, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "Fence Repair", "minPrice": 800, "maxPrice": 1100, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "General Handyman Half Day", "minPrice": 700, "maxPrice": 875, "priceCurrency": "USD" },
-            { "@type": "PriceSpecification", "name": "General Handyman Full Day", "minPrice": 1400, "maxPrice": 1750, "priceCurrency": "USD" }
+            { "@type": "PriceSpecification", "name": "Small Drywall Patch", "minPrice": 300, "maxPrice": 450, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Medium Drywall Repair", "minPrice": 650, "maxPrice": 900, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Large Drywall Repair", "minPrice": 1250, "maxPrice": 1800, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Interior Door Repair", "minPrice": 300, "maxPrice": 550, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Interior Door Replacement", "minPrice": 300, "maxPrice": 550, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Exterior Door Replacement", "minPrice": 1450, "maxPrice": 3500, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Ceiling Fan Installation", "minPrice": 300, "maxPrice": 400, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Deck Repair", "minPrice": 1250, "maxPrice": 2200, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "Fence Repair", "minPrice": 650, "maxPrice": 1450, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "General Handyman Half Day", "minPrice": 650, "maxPrice": 750, "priceCurrency": "USD" },
+            { "@type": "PriceSpecification", "name": "General Handyman Full Day", "minPrice": 1250, "maxPrice": 1550, "priceCurrency": "USD" }
           ]
         }
       ],

@@ -116,63 +116,63 @@ const faqSchema = {
 const pricingTable = [
   {
     service: "Drywall Repair",
-    low: "$150",
-    high: "$1,500+",
-    typical: "$250–$600",
-    notes: "Size, water damage, texture matching",
+    low: "$300",
+    high: "$3,500",
+    typical: "$300–$750",
+    notes: "Patch size, texture matching; ceilings cost more",
     link: "/blog/drywall-repair-cost-ofallon-il/",
   },
   {
     service: "Deck Repair",
-    low: "$200",
-    high: "$4,000+",
-    typical: "$400–$1,200",
+    low: "$300",
+    high: "$10,000+",
+    typical: "$800–$4,500",
     notes: "Board count, rot, structural damage",
     link: "/blog/deck-repair-cost-ofallon-il/",
   },
   {
     service: "Door Repair & Installation",
-    low: "$75",
-    high: "$2,500+",
-    typical: "$200–$900",
-    notes: "Hardware, frame rot, sticking, full replacement",
+    low: "$300",
+    high: "$3,500",
+    typical: "$300–$450",
+    notes: "Typical is a small repair; full exterior replacement is $1,450–$3,500",
     link: "/blog/door-repair-cost-ofallon-il/",
   },
   {
     service: "Window Repair",
-    low: "$75",
-    high: "$1,500+",
-    typical: "$200–$600",
+    low: "$300",
+    high: "$1,700+",
+    typical: "$300–$1,200",
     notes: "Failed seals, foggy glass, hardware, frame rot",
     link: "/blog/window-repair-cost-ofallon-il/",
   },
   {
     service: "Ceiling Fan Installation",
-    low: "$125",
-    high: "$400",
-    typical: "$150–$250",
-    notes: "Existing box, wiring complexity, height",
+    low: "$300",
+    high: "$600+",
+    typical: "About $300",
+    notes: "One fan on existing wiring; new wiring costs more",
     link: "/handyman-services/ceiling-fan-installation/",
   },
   {
     service: "Fence Repair",
-    low: "$150",
-    high: "$2,000+",
-    typical: "$300–$800",
+    low: "$300",
+    high: "$3,200+",
+    typical: "$650–$1,800",
     notes: "Post replacement, panel count, material",
     link: "/handyman-services/fence-repair/",
   },
   {
     service: "Exterior Carpentry / Wood Rot",
-    low: "$200",
+    low: "$300",
     high: "$3,000+",
-    typical: "$400–$1,000",
+    typical: "$400–$1,300",
     notes: "Extent of rot, material, painting",
     link: "/handyman-services/exterior-carpentry/",
   },
   {
     service: "Interior Trim & Finish Work",
-    low: "$150",
+    low: "$300",
     high: "$1,500",
     typical: "$300–$700",
     notes: "Linear footage, profile complexity, painting",
@@ -180,17 +180,17 @@ const pricingTable = [
   },
   {
     service: "Faucet / Fixture Repair",
-    low: "$100",
+    low: "$300",
     high: "$500",
-    typical: "$125–$300",
+    typical: "$300–$400",
     notes: "Fixture type, shutoff access, supply lines",
     link: "/handyman-services/faucet-install-and-repair/",
   },
   {
     service: "General Punch List (per visit)",
-    low: "$150",
-    high: "$600",
-    typical: "$200–$400",
+    low: "$300",
+    high: "$1,300+",
+    typical: "$300–$750",
     notes: "Number of tasks, materials needed",
     link: "/handyman-services/home-repair-services/",
   },
@@ -201,7 +201,7 @@ const typicalJobs = [
     title: "Water-Damaged Ceiling Repair",
     description:
       "We remove the damaged drywall, treat the framing, install new drywall, match the texture and prime it. Size, texture and painting drive the price.",
-    cost: "$450–$1,500+",
+    cost: "$1,100–$3,500",
     time: "One to two visits",
     icon: <Home className="h-5 w-5 text-teal-600" />,
   },
@@ -209,7 +209,7 @@ const typicalJobs = [
     title: "Deck Board Replacement",
     description:
       "We replace rotted boards with matching pressure-treated lumber and re-secure loose fasteners. If we find rot in the framing, we show you before going further.",
-    cost: "$300–$800",
+    cost: "$300–$850",
     time: "Usually one day",
     icon: <Hammer className="h-5 w-5 text-teal-600" />,
   },
@@ -217,7 +217,7 @@ const typicalJobs = [
     title: "Interior Door Installation",
     description:
       "We install a pre-hung or slab door, shim it plumb, and adjust the hardware. The price is for labor on one door.",
-    cost: "$150–$400 per door",
+    cost: "$300–$400 per door",
     time: "Usually one visit",
     icon: <Wrench className="h-5 w-5 text-teal-600" />,
   },
@@ -225,8 +225,8 @@ const typicalJobs = [
     title: "Punch List Before a Home Sale",
     description:
       "Drywall patches, door adjustments, caulking, a fan swap, a leaky faucet and trim touch-up, handled together in one visit where possible.",
-    cost: "$500–$900",
-    time: "Full day",
+    cost: "$700–$1,300+",
+    time: "Half to full day",
     icon: <CheckCircle className="h-5 w-5 text-teal-600" />,
   },
 ];
@@ -709,8 +709,7 @@ export default function PricingHub() {
                 Typical Price Ranges by Service
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
-                These are real ranges based on jobs we've completed in the St.
-                Louis and Metro East area. Your project may fall anywhere in
+                These ranges are based on jobs we've completed in the St. Louis and Metro East area. Our minimum visit is $300, which covers up to two hours on site. Your project may fall anywhere in
                 this range depending on the factors above.
               </p>
             </div>
@@ -1097,8 +1096,8 @@ export default function PricingHub() {
                 One thing we hear often: "I tried to fix it myself and made it
                 worse." The most expensive repairs we do are the ones where a
                 homeowner started a project, got stuck, and then called us. The
-                original repair would have cost $200. By the time we arrive,
-                it's $450. If you have any doubt, call us first — the estimate
+                original repair would have cost $300. By the time we arrive,
+                it's $600. If you have any doubt, call us first — the estimate
                 is free, and we'll tell you honestly whether it's a reasonable
                 DIY project or not.
               </p>
@@ -1158,49 +1157,49 @@ export default function PricingHub() {
                   title: "Drywall Repair Cost",
                   desc: "Patches, water damage, ceiling repair, texture matching",
                   href: "/blog/drywall-repair-cost-ofallon-il/",
-                  range: "$150–$1,500+",
+                  range: "$300–$3,500",
                   available: true,
                 },
                 {
                   title: "Deck Repair Cost",
                   desc: "Board replacement, rot repair, railings, staining",
                   href: "/blog/deck-repair-cost-ofallon-il/",
-                  range: "$200–$4,000+",
+                  range: "$300–$10,000+",
                   available: true,
                 },
                 {
                   title: "Door Repair & Installation Cost",
                   desc: "Hardware, sticking doors, frame rot, full entry door replacement",
                   href: "/blog/door-repair-cost-ofallon-il/",
-                  range: "$75–$2,500+",
+                  range: "$300–$3,500",
                   available: true,
                 },
                 {
                   title: "Window Repair Cost",
                   desc: "Foggy glass, failed seals, broken hardware, frame rot",
                   href: "/blog/window-repair-cost-ofallon-il/",
-                  range: "$75–$1,500+",
+                  range: "$300–$1,700+",
                   available: true,
                 },
                 {
                   title: "Fence Repair Cost",
                   desc: "Post replacement, panel repair, gate adjustment",
                   href: "/handyman-services/fence-repair/",
-                  range: "$150–$2,000+",
+                  range: "$300–$3,200+",
                   available: true,
                 },
                 {
                   title: "Ceiling Fan Installation Cost",
                   desc: "New install, replacement, wiring, height",
                   href: "/handyman-services/ceiling-fan-installation/",
-                  range: "$125–$400",
+                  range: "$300–$600+",
                   available: true,
                 },
                 {
                   title: "Exterior Carpentry Cost",
                   desc: "Wood rot repair, fascia, soffits, trim replacement",
                   href: "/carpentry-services/",
-                  range: "$200–$3,000+",
+                  range: "$300–$3,000+",
                   available: true,
                 },
               ].map((guide) => (

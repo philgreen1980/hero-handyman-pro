@@ -25,14 +25,13 @@ import {
    ───────────────────────────────────────────── */
 
 const rangeData = [
-  { service: "Drywall Patch", low: 150, high: 850 },
-  { service: "Deck Repair", low: 200, high: 1500 },
-  { service: "Door Repair", low: 125, high: 600 },
-  { service: "Fence Repair", low: 200, high: 1200 },
-  { service: "Ceiling Fan", low: 150, high: 350 },
-  { service: "Trim/Carpentry", low: 200, high: 900 },
-  { service: "Drywall (Full)", low: 800, high: 3500 },
-  { service: "Deck Build", low: 3000, high: 12000 },
+  { service: "Drywall Patch", low: 300, high: 750 },
+  { service: "Deck Repair", low: 800, high: 4500 },
+  { service: "Small Door Repair", low: 300, high: 450 },
+  { service: "Fence Repair", low: 650, high: 1800 },
+  { service: "Exterior Door", low: 1450, high: 3500 },
+  { service: "Exterior Trim/Rot", low: 400, high: 1300 },
+  { service: "Ceiling Repair", low: 1100, high: 3500 },
 ];
 
 // Recharts doesn't natively support floating bars, so we encode as [low, high]
@@ -76,12 +75,14 @@ export function PriceRangeChart() {
         <BarChart
           layout="vertical"
           data={rangeChartData}
-          margin={{ top: 4, right: 60, left: 110, bottom: 4 }}
+          margin={{ top: 4, right: 60, left: 4, bottom: 4 }}
         >
           <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#e5e7eb" />
           <XAxis
             type="number"
-            tickFormatter={(v) => `$${(v / 1000).toFixed(0)}k`}
+            domain={[0, 5000]}
+            ticks={[0, 2500, 5000]}
+            tickFormatter={(v) => `$${v.toLocaleString()}`}
             tick={{ fontSize: 11, fill: "#6b7280" }}
             axisLine={false}
             tickLine={false}
@@ -114,7 +115,7 @@ export function PriceRangeChart() {
         </BarChart>
       </ResponsiveContainer>
       <p className="text-xs text-center text-gray-400 mt-2">
-        * Deck Build shown at 1/3 scale for readability. Full range: $3,000–$12,000.
+        New decks start at about $10,500 and are quoted individually.
       </p>
     </div>
   );
@@ -126,12 +127,12 @@ export function PriceRangeChart() {
    ───────────────────────────────────────────── */
 
 const complexData = [
-  { service: "Drywall", standard: 250, complex: 1200 },
-  { service: "Deck Repair", standard: 350, complex: 2200 },
-  { service: "Door Repair", standard: 200, complex: 550 },
-  { service: "Fence Repair", standard: 300, complex: 1000 },
-  { service: "Ceiling Fan", standard: 175, complex: 325 },
-  { service: "Trim Work", standard: 300, complex: 800 },
+  { service: "Drywall", standard: 300, complex: 2450 },
+  { service: "Deck Repair", standard: 800, complex: 4500 },
+  { service: "Door Repair", standard: 300, complex: 1460 },
+  { service: "Fence Repair", standard: 650, complex: 1800 },
+  { service: "Ceiling Fan", standard: 300, complex: 600 },
+  { service: "Exterior Trim", standard: 400, complex: 1300 },
 ];
 
 interface ComplexTooltipProps {
@@ -211,7 +212,7 @@ export function StandardVsComplexChart() {
         </BarChart>
       </ResponsiveContainer>
       <p className="text-xs text-center text-gray-400 mt-2">
-        Example midpoint estimates — your project may vary. Free estimates available.
+        Example prices — your project may vary. Free estimates available.
       </p>
     </div>
   );

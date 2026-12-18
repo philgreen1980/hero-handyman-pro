@@ -41,7 +41,7 @@ const posts = [
     slug: "/blog/drywall-repair-cost-ofallon-il/",
     date: "May 2026",
     excerpt:
-      "Small repairs run $150–$350, medium repairs $350–$850, and ceiling repairs $450–$1,500+. This guide covers what drives drywall repair costs in O'Fallon and the Metro East area — water damage, texture matching, ceiling vs wall, and painting — plus a real local project example and warning signs to watch for.",
+      "Small repairs run $300–$450, medium repairs $450–$850, and ceiling repairs $1,100–$3,500. This guide covers what drives drywall repair costs in O'Fallon and the Metro East area — water damage, texture matching, ceiling vs wall, and painting — plus warning signs to watch for.",
     tags: ["Pricing", "O'Fallon IL", "Drywall"],
   },
   {
@@ -49,7 +49,7 @@ const posts = [
     slug: "/blog/deck-repair-cost-ofallon-il/",
     date: "May 2026",
     excerpt:
-      "Minor deck repairs run $200–$500, moderate repairs $500–$1,500, and major structural repairs $1,500–$4,000+. This guide covers what drives deck repair costs in O'Fallon — rot extent, structural vs surface damage, wood type, and railing complexity — plus a real local project example and a repair vs replacement decision guide.",
+      "Minor deck repairs run $300–$850, moderate repairs $800–$2,500, and major structural repairs $2,500–$4,500+. This guide covers what drives deck repair costs in O'Fallon — rot extent, structural vs surface damage, wood type, and railing complexity — plus a repair vs replacement decision guide.",
     tags: ["Pricing", "O'Fallon IL", "Deck Repair"],
   },
   {
@@ -57,7 +57,7 @@ const posts = [
     slug: "/blog/door-repair-cost-ofallon-il/",
     date: "May 2026",
     excerpt:
-      "Minor door repairs run $75–$200, hardware and frame repairs $200–$900, and full entry door replacement $800–$2,500+. This guide covers what drives door repair costs in O'Fallon — frame rot, foundation settling, exterior vs interior doors — plus a real local project example and a repair vs replacement decision guide.",
+      "Minor door repairs run $300–$450, hardware and frame repairs $300–$900, and full entry door replacement $1,450–$3,500. This guide covers what drives door repair costs in O'Fallon — frame rot, foundation settling, exterior vs interior doors — plus a repair vs replacement decision guide.",
     tags: ["Pricing", "O'Fallon IL", "Door Repair"],
   },
   {
@@ -65,7 +65,7 @@ const posts = [
     slug: "/blog/window-repair-cost-ofallon-il/",
     date: "May 2026",
     excerpt:
-      "Minor window repairs run $75–$250, glass seal replacements $200–$600, and full window replacement $500–$1,500+ per window. This guide covers what drives window repair costs in O'Fallon — failed IGU seals, frame rot, hardware wear — plus a real local project example showing how targeted repairs saved a homeowner $3,000+ vs full replacement.",
+      "Minor window repairs start at $300, glass seal replacements run $300–$600, and full window replacement $500–$1,700+ per window. This guide covers what drives window repair costs in O'Fallon — failed IGU seals, frame rot, hardware wear — plus when a targeted repair makes more sense than full replacement.",
     tags: ["Pricing", "O'Fallon IL", "Window Repair"],
   },
   {
@@ -142,28 +142,28 @@ export default function BlogIndex() {
               {
                 title: "Drywall Repair Cost",
                 subtitle: "O'Fallon IL · 2026",
-                range: "$150 – $1,500+",
+                range: "$300 – $3,500",
                 href: "/blog/drywall-repair-cost-ofallon-il/",
                 desc: "Small holes, water damage, ceiling repairs, and texture matching.",
               },
               {
                 title: "Deck Repair Cost",
                 subtitle: "O'Fallon IL · 2026",
-                range: "$200 – $4,000+",
+                range: "$300 – $4,500+",
                 href: "/blog/deck-repair-cost-ofallon-il/",
                 desc: "Board replacement, railing repair, structural rot, and full rebuilds.",
               },
               {
                 title: "Door Repair Cost",
                 subtitle: "O'Fallon IL · 2026",
-                range: "$75 – $2,500+",
+                range: "$300 – $3,500",
                 href: "/blog/door-repair-cost-ofallon-il/",
                 desc: "Sticking doors, broken hardware, frame rot, and entry door replacement.",
               },
               {
                 title: "Window Repair Cost",
                 subtitle: "O'Fallon IL · 2026",
-                range: "$75 – $1,500+",
+                range: "$300 – $1,700+",
                 href: "/blog/window-repair-cost-ofallon-il/",
                 desc: "Foggy glass, failed seals, broken hardware, and full window replacement.",
               },

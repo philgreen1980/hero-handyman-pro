@@ -58,7 +58,7 @@ export default function StLouisHandyman() {
     },
     {
       question: "How much does a handyman cost in St. Louis?",
-      answer: "Small repairs (1–2 hours) typically run $100–$250. Half-day jobs are $250–$500. Full-day projects are $500–$900. Specific services like deck repair ($300–$2,500+) or drywall repair ($75–$700+) vary based on scope. We provide a firm, written estimate before starting any work — no surprise charges."
+      answer: "Small repairs (up to 2 hours) typically run $300–$400. Half-day jobs are $650–$750 and full-day projects are $1,250–$1,550 in labor. Specific services like deck repair ($800–$4,500) or drywall patches ($300–$750) vary based on scope. We provide a firm, written estimate before starting any work — no surprise charges."
     },
     {
       question: "Do you serve all of St. Louis city and county?",
@@ -478,7 +478,7 @@ export default function StLouisHandyman() {
               <div className="bg-[#f9fafb] rounded-2xl p-6 border border-[#e5e7eb] hover:border-[#ff5b00] hover:shadow-md transition-all cursor-pointer group h-full">
                 <div className="text-[#ff5b00] text-xs font-bold uppercase tracking-wide mb-2">Cost Guide</div>
                 <h3 className="text-lg font-bold text-[#0b1220] mb-2 group-hover:text-[#ff5b00] transition-colors">How Much Does Drywall Repair Cost?</h3>
-                <p className="text-[#4b5563] text-sm">Pricing tiers from $150 to $1,500+ with real Metro East project examples.</p>
+                <p className="text-[#4b5563] text-sm">Pricing tiers from $300 to $3,500, with typical Metro East jobs.</p>
               </div>
             </Link>
             <Link href="/blog/deck-repair-cost-ofallon-il/">

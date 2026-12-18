@@ -72,18 +72,18 @@ export default function DoorInstallationPage() {
                     <p className="text-gray-600 text-sm">Bedroom, bathroom, closet doors</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$200-$500</div>
+                    <div className="text-2xl font-bold text-teal-600">$300-$500</div>
                     <div className="text-sm text-gray-500">Per door</div>
                   </div>
                 </div>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Hollow core door: $200-$300</span>
+                    <span className="text-sm">Hollow core door: $300-$350</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Solid core door: $300-$400</span>
+                    <span className="text-sm">Solid core door: $350-$400</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
@@ -104,22 +104,22 @@ export default function DoorInstallationPage() {
                     <p className="text-gray-600 text-sm">Front, back, and side entry doors</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$400-$1,200</div>
+                    <div className="text-2xl font-bold text-teal-600">$1,450-$3,500</div>
                     <div className="text-sm text-gray-500">Per door</div>
                   </div>
                 </div>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Steel entry door: $400-$700</span>
+                    <span className="text-sm">Steel entry door: from $1,450</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Fiberglass door: $600-$900</span>
+                    <span className="text-sm">Fiberglass door: $1,450-$3,500</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Wood entry door: $800-$1,200</span>
+                    <span className="text-sm">Wood entry door: quoted individually</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
@@ -136,14 +136,14 @@ export default function DoorInstallationPage() {
                     <p className="text-gray-600 text-sm">Added protection and ventilation</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-2xl font-bold text-teal-600">$250-$600</div>
+                    <div className="text-2xl font-bold text-teal-600">$300-$800</div>
                     <div className="text-sm text-gray-500">Per door</div>
                   </div>
                 </div>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-sm">Basic storm door: $250-$350</span>
+                    <span className="text-sm">Basic storm door: from $300</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" />

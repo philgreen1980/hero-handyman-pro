@@ -78,7 +78,7 @@ export default function HandymanServicePackages() {
       icon: CheckCircle2,
       title: "Honey-Do List Knockout",
       microGuide: "Best for multiple small projects",
-      valueAnchor: "Individual handyman visits often cost $150+ per task",
+      valueAnchor: "Our individual visits start at $300",
       mostPopular: true,
       pricing: {
         tiers: [

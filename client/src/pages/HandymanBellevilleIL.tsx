@@ -10,7 +10,7 @@ export default function HandymanBellevilleIL() {
   const faqs = [
     {
       q: "How much does a handyman cost in Belleville, IL?",
-      a: "Most handyman jobs in Belleville run between $150 and $500 depending on the scope. Simple repairs like drywall patching or door adjustments typically fall in the $150–$250 range. Larger projects like deck board replacement or full door installation are usually $300–$600+. We provide free estimates so you know the cost before any work begins.",
+      a: "Most handyman jobs in Belleville run between $300 and $2,500 depending on scope. Our minimum visit is $300, which covers up to two hours on site. Larger projects like deck repair or exterior door replacement usually run $800–$4,500. We provide free estimates so you know the cost before any work begins.",
     },
     {
       q: "Do you offer same-day handyman service in Belleville?",

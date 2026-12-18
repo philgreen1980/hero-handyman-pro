@@ -47,7 +47,7 @@ const faqSchema = {
       "name": "How much does deck repair cost in Metro East Illinois?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Deck board replacement and minor repairs typically cost $300–$800. Railing repair or replacement runs $200–$600 per section. Full deck restoration with new boards, rails, and staining ranges from $1,200–$2,500+. The cost depends on deck size, wood type, and extent of damage."
+        "text": "Deck board replacement and minor repairs typically cost $300–$850. Railing repair or replacement runs $300–$800 per section. Most larger deck repairs run $800–$4,500. The cost depends on deck size, wood type, and extent of damage."
       }
     },
     {
@@ -177,7 +177,7 @@ export default function DeckRepairSigns() {
             Building codes in Illinois require deck railings to withstand a 200-pound lateral load. If your railing doesn't feel like it could handle that, it doesn't meet code — which matters both for safety and for home sale inspections.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            We regularly repair and replace deck railings in O'Fallon, Edwardsville, Belleville, and surrounding communities. Railing repair typically costs $200–$600 per section depending on the extent of the damage and the material.
+            We regularly repair and replace deck railings in O'Fallon, Edwardsville, Belleville, and surrounding communities. Railing repair typically costs $300–$800 per section depending on the extent of the damage and the material.
           </p>
         </section>
 
