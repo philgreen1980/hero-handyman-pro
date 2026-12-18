@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Hammer, Phone, ArrowRight, CheckCircle, Star } from "lucide-react";
+import { MapPin, Hammer, Phone, ArrowRight, CheckCircle } from "lucide-react";
 import SEO from "@/components/SEO";
 import { useSeoRoute } from '@/hooks/useSeoRoute';
 const projects = [
@@ -203,11 +203,6 @@ export default function Projects() {
                       </Badge>
                       <span className="text-xs text-muted-foreground">{project.date}</span>
                     </div>
-                  </div>
-                  <div className="flex gap-0.5 shrink-0">
-                    {[1, 2, 3, 4, 5].map((s) => (
-                      <Star key={s} className="h-4 w-4 fill-secondary text-secondary" />
-                    ))}
                   </div>
                 </div>
 
